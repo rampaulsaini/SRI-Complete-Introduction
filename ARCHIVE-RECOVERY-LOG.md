@@ -271,3 +271,13 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - This is a new explanatory composition, not a recovered original transcript and not evidence of a live SRI agricultural service, laboratory, sensor network or AI agriculture product.
 - No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
 - Post-commit re-fetch verification is pending.
+
+
+## Part 165 — Materials Science, Advanced Materials and Materials Engineering — 22 दिसंबर 2026
+
+- Added `parts/PART-165.md` as a new Hindi educational composition covering atomic bonding, crystalline/amorphous structures, material families, mechanical/thermal/electrical/optical properties, corrosion, alloys, semiconductors, nanomaterials, processing, testing, safety and life-cycle assessment.
+- Added `assets/diagrams/part-165-materials-science.svg` and embedded it with a repository-relative Markdown image path.
+- Added Part 165 to `SERIES-INDEX.csv` and linked it from README; the incomplete-archive notice remains explicit.
+- This is a new explanatory composition, not a recovered original transcript and not evidence of a live SRI materials laboratory, certified testing facility or industrial production operation.
+- No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
+- Post-commit re-fetch verification is pending.
