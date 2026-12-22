@@ -34,13 +34,15 @@
 
 ## वर्तमान संरक्षण स्थिति
 
-**भाग 1–115 का पूर्ण संरक्षण अभी नहीं हुआ है।** अभी भाग 113, 114 और 115 की normalized transcriptions उपलब्ध हैं। भाग 1–112 के मूल पाठ की पुनर्प्राप्ति बाकी है।
+**भाग 1–145 का पूर्ण संरक्षण अभी नहीं हुआ है।** सत्यापित Markdown भागों में 113–115, 141, 144 और 145 शामिल हैं। भाग 144 और 145 में repository के स्थानीय SVG चित्र Markdown के भीतर एम्बेड हैं। भाग 1–112 के मूल पाठ की पुनर्प्राप्ति बाकी है; भाग 116–143 में भी जिन फ़ाइलों की पुष्टि नहीं है, उन्हें संरक्षित नहीं माना जाएगा।
 
-सटीक स्थिति और भागवार गणना के लिए [ARCHIVE-STATUS.md](ARCHIVE-STATUS.md) तथा [SERIES-INDEX.csv](SERIES-INDEX.csv) देखें। certificate/licence/authority दस्तावेज़ों की सूची के लिए [AUTHORITY-DOCUMENT-REGISTER.md](AUTHORITY-DOCUMENT-REGISTER.md) देखें।
+सटीक स्थिति और भागवार गणना के लिए [ARCHIVE-STATUS.md](ARCHIVE-STATUS.md) तथा [SERIES-INDEX.csv](SERIES-INDEX.csv) देखें। चित्र-सहित लेखन के नियम [VISUAL-STANDARD.md](VISUAL-STANDARD.md) में हैं। certificate/licence/authority दस्तावेज़ों की सूची के लिए [AUTHORITY-DOCUMENT-REGISTER.md](AUTHORITY-DOCUMENT-REGISTER.md) देखें।
 
 ## संरचना
 
 - `parts/` — प्रत्येक परिचय-भाग का Markdown पाठ।
+- `assets/diagrams/` — भागवार SVG चित्र और व्याख्यात्मक आरेख।
+- `VISUAL-STANDARD.md` — सभी भागों के लिए चित्र, alt text, caption और सत्यापन का मानक।
 - `SERIES-INDEX.csv` — क्रमांक, शीर्षक और संरक्षण स्थिति।
 - `ARCHIVE-STATUS.md` — वर्तमान संरक्षण गणना।
 - `ARCHIVE-RECOVERY-LOG.md` — स्रोत-पुनर्प्राप्ति और संरक्षण कार्य का रिकॉर्ड।
