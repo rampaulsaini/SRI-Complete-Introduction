@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-labelledby="t d">
+<title id="t">स्वचालन कार्यप्रवाह के मुख्य चरण</title><desc id="d">इनपुट और ट्रिगर नियमों तक जाते हैं। नियम प्रोसेसर कार्रवाई करता है और परिणाम लॉगिंग तथा निगरानी में दर्ज होता है।</desc>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3z" fill="#4263a5"/></marker></defs>
+<rect width="1200" height="540" rx="28" fill="#f7f9fc"/><text x="600" y="55" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#172b4d">स्वचालन कार्यप्रवाह: इनपुट से सत्यापित परिणाम तक</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<rect x="45" y="190" width="180" height="110" rx="16" fill="#dbeafe" stroke="#4263a5" stroke-width="3"/><text x="135" y="235" font-size="23" font-weight="700" fill="#172b4d">Input</text><text x="135" y="268" font-size="17" fill="#334e78">जानकारी</text>
+<rect x="275" y="190" width="180" height="110" rx="16" fill="#e0e7ff" stroke="#5964b4" stroke-width="3"/><text x="365" y="235" font-size="23" font-weight="700" fill="#172b4d">Trigger</text><text x="365" y="268" font-size="17" fill="#334e78">घटना</text>
+<rect x="505" y="190" width="180" height="110" rx="16" fill="#ffedd5" stroke="#c17a25" stroke-width="3"/><text x="595" y="235" font-size="23" font-weight="700" fill="#714313">Rules</text><text x="595" y="268" font-size="17" fill="#714313">निर्णय नियम</text>
+<rect x="735" y="190" width="180" height="110" rx="16" fill="#dcfce7" stroke="#26845b" stroke-width="3"/><text x="825" y="235" font-size="23" font-weight="700" fill="#174b35">Action</text><text x="825" y="268" font-size="17" fill="#28664b">कार्य निष्पादन</text>
+<rect x="965" y="190" width="190" height="110" rx="16" fill="#f3e8ff" stroke="#8957b5" stroke-width="3"/><text x="1060" y="235" font-size="23" font-weight="700" fill="#553079">Output</text><text x="1060" y="268" font-size="17" fill="#553079">परिणाम</text>
+</g>
+<g stroke="#4263a5" stroke-width="4" fill="none" marker-end="url(#a)"><path d="M225 245 H265"/><path d="M455 245 H495"/><path d="M685 245 H725"/><path d="M915 245 H955"/></g>
+<rect x="300" y="385" width="600" height="85" rx="18" fill="#e0f2fe" stroke="#3182a8" stroke-width="2"/><text x="600" y="420" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#164e63">Logging + Monitoring</text><text x="600" y="450" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#164e63">किसने, कब, क्या किया — परिणाम और त्रुटि का रिकॉर्ड</text>
+<path d="M1060 300 V350 H600 V375" fill="none" stroke="#3182a8" stroke-width="3" marker-end="url(#a)"/>
+</svg>
