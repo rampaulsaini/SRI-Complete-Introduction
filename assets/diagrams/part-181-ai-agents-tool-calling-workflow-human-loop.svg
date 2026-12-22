@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">AI Agent, tool calling और human approval workflow</title>
+<desc id="desc">उपयोगकर्ता लक्ष्य agent orchestrator को देता है। planner अनुमत tools चुनता है, policy और permission gate जाँचता है, फिर executor tool चलाता है। परिणाम verifier जाँचता है। संवेदनशील बाहरी कार्रवाई से पहले human approval gate है। नीचे audit, limits, monitoring और kill switch जैसे नियंत्रण हैं।</desc>
+<defs>
+ <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3 Z" fill="#315b85"/></marker>
+ <style>
+ .h{font:700 29px sans-serif;fill:#17324d}.sub{font:16px sans-serif;fill:#43566b}
+ .b{fill:#f1f6fb;stroke:#315b85;stroke-width:2;rx:15}
+ .g{fill:#eef8f2;stroke:#397553;stroke-width:2;rx:15}
+ .y{fill:#fff7e7;stroke:#9a7434;stroke-width:2;rx:15}
+ .r{fill:#fff0ef;stroke:#a34b45;stroke-width:2;rx:15}
+ .t{font:700 18px sans-serif;fill:#17324d;text-anchor:middle}
+ .s{font:14px sans-serif;fill:#43566b;text-anchor:middle}
+ .a{stroke:#315b85;stroke-width:3;fill:none;marker-end:url(#arrow)}
+ .d{stroke:#9a7434;stroke-width:2;stroke-dasharray:7 6;fill:none}
+ </style>
+</defs>
+<rect width="1200" height="760" fill="#fff"/>
+<text x="600" y="48" class="h" text-anchor="middle">AI Agent: योजना, अनुमति, कार्रवाई और सत्यापन</text>
+<text x="600" y="76" class="sub" text-anchor="middle">Tool calling के साथ नियंत्रित workflow — शैक्षिक architecture</text>
+<rect x="35" y="135" width="150" height="90" class="b"/>
+<text x="110" y="171" class="t">उपयोगकर्ता</text><text x="110" y="198" class="s">लक्ष्य / अनुरोध</text>
+<rect x="225" y="135" width="175" height="90" class="b"/>
+<text x="312" y="171" class="t">Agent Planner</text><text x="312" y="198" class="s">चरण / अगला कदम</text>
+<rect x="440" y="135" width="175" height="90" class="y"/>
+<text x="527" y="171" class="t">Policy Gate</text><text x="527" y="198" class="s">Schema / Permission</text>
+<rect x="655" y="135" width="165" height="90" class="g"/>
+<text x="737" y="171" class="t">Tool Executor</text><text x="737" y="198" class="s">अनुमत call</text>
+<rect x="860" y="135" width="150" height="90" class="b"/>
+<text x="935" y="171" class="t">Tool / API</text><text x="935" y="198" class="s">वास्तविक result</text>
+<rect x="1050" y="135" width="120" height="90" class="g"/>
+<text x="1110" y="171" class="t">Verifier</text><text x="1110" y="198" class="s">जाँच</text>
+<path d="M185 180 H225 M400 180 H440 M615 180 H655 M820 180 H860 M1010 180 H1050" class="a"/>
+<rect x="430" y="315" width="255" height="105" class="y"/>
+<text x="557" y="355" class="t">Human Approval Gate</text><text x="557" y="384" class="s">संवेदनशील action की अनुमति</text>
+<path d="M527 225 V270 H557 V315" class="d"/>
+<path d="M685 367 H735 V270 H737 V225" class="a"/>
+<rect x="790" y="315" width="250" height="105" class="r"/>
+<text x="915" y="355" class="t">External Side Effect</text><text x="915" y="384" class="s">संदेश / record / transaction</text>
+<path d="M685 367 H790" class="a"/>
+<rect x="80" y="315" width="250" height="105" class="b"/>
+<text x="205" y="355" class="t">उत्तर / स्थिति</text><text x="205" y="384" class="s">पूर्ण / रुका / समीक्षा आवश्यक</text>
+<path d="M1110 225 V270 H205 V315" class="a"/>
+<rect x="55" y="500" width="1090" height="190" class="b"/>
+<text x="600" y="540" class="t">हर चरण पर लागू सुरक्षा और संचालन नियंत्रण</text>
+<rect x="85" y="570" width="220" height="80" class="g"/>
+<text x="195" y="601" class="t">Least Privilege</text><text x="195" y="626" class="s">न्यूनतम अधिकार</text>
+<rect x="350" y="570" width="220" height="80" class="y"/>
+<text x="460" y="601" class="t">Limits &amp; Idempotency</text><text x="460" y="626" class="s">सीमा / duplicate रोक</text>
+<rect x="615" y="570" width="220" height="80" class="g"/>
+<text x="725" y="601" class="t">Audit &amp; Monitoring</text><text x="725" y="626" class="s">रिकॉर्ड / निगरानी</text>
+<rect x="880" y="570" width="220" height="80" class="r"/>
+<text x="990" y="601" class="t">Stop / Recovery</text><text x="990" y="626" class="s">Kill switch / वापसी</text>
+<path d="M305 610 H350 M570 610 H615 M835 610 H880" class="a"/>
+<text x="600" y="730" class="sub" text-anchor="middle">Agent का प्रस्ताव कार्रवाई नहीं है; executor result और verification आवश्यक हैं।</text>
+</svg>
