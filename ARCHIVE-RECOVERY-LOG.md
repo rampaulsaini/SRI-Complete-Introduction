@@ -149,3 +149,12 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - Added Part 152 to SERIES-INDEX.csv and linked it from README.
 - This is a new explanatory composition, not a recovered original transcript and not evidence of a live SRI integration deployment.
 - No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
+
+
+## Part 153 — Database Management and Data Storage — 22 December 2026
+
+- Added parts/PART-153.md as a new Hindi educational article covering DBMS fundamentals, relational schema, SQL/CRUD, normalization, ACID, concurrency, indexing, NoSQL models, partitioning, replication, backup/restore, RPO/RTO, security, migrations, monitoring and AI data stores.
+- Added assets/diagrams/part-153-database-management-storage.svg and embedded it with a repository-relative Markdown image path.
+- Added Part 153 to SERIES-INDEX.csv and linked it from README.
+- This is a new explanatory composition, not a recovered original transcript and not evidence of a live SRI database deployment.
+- No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
