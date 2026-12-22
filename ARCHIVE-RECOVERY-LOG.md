@@ -140,3 +140,12 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - Added Part 151 to SERIES-INDEX.csv and linked it from README.
 - This is a new explanatory composition, not a recovered original transcript and not evidence of a live SRI governance deployment.
 - No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
+
+
+## Part 152 — Data Architecture and Integration — 22 December 2026
+
+- Added parts/PART-152.md as a new Hindi educational article covering architecture layers, integration patterns, APIs, ETL/ELT, schemas, storage choices, reliability, consistency, security, observability and AI/ML data flows.
+- Added assets/diagrams/part-152-data-architecture-integration.svg and embedded it with a repository-relative Markdown image path.
+- Added Part 152 to SERIES-INDEX.csv and linked it from README.
+- This is a new explanatory composition, not a recovered original transcript and not evidence of a live SRI integration deployment.
+- No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
