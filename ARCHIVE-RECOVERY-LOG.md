@@ -281,3 +281,12 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - This is a new explanatory composition, not a recovered original transcript and not evidence of a live SRI materials laboratory, certified testing facility or industrial production operation.
 - No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
 - Post-commit re-fetch verification is pending.
+
+## Part 166 — Manufacturing Science, Industrial Production and Quality Engineering — 22 दिसंबर 2026
+
+- Added `parts/PART-166.md` as a new Hindi educational composition covering manufacturing systems, product lifecycle, manufacturing processes, CNC/PLC/SCADA, production planning, supply chains, QA/QC, SPC, Lean, Six Sigma, reliability, safety, sustainability and Industry 4.0/5.0.
+- Added `assets/diagrams/part-166-manufacturing-quality.svg` and embedded it with a repository-relative Markdown image path.
+- Added Part 166 to `SERIES-INDEX.csv` and linked it from README; the incomplete-archive notice remains explicit.
+- This is a new explanatory composition, not a recovered original transcript and not evidence of an active SRI factory, industrial production operation, quality certification or testing facility.
+- No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
+- Post-commit re-fetch verification is pending.
