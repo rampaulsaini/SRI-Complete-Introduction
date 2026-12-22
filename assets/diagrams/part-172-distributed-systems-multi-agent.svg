@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">वितरित प्रणालियाँ और बहु-एजेंट संचालन</title>
+<desc id="desc">कई एजेंट नोड संदेशों और घटनाओं के माध्यम से समन्वय करते हैं। साझा कार्य-समन्वय और डेटा सेवाएँ उपलब्ध हैं, जबकि मानव पर्यवेक्षण, सुरक्षा और शासन सभी घटकों पर लागू होते हैं।</desc>
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#476b91"/></marker>
+  <style>
+    .bg{fill:#f5f8fc}.panel{fill:#fff;stroke:#9bb1c8;stroke-width:2}.agent{fill:#e7f1fb;stroke:#3e6f9f;stroke-width:2}.service{fill:#edf6ef;stroke:#4c8660;stroke-width:2}.human{fill:#fff3d9;stroke:#b48732;stroke-width:2}.safety{fill:#f8e9e9;stroke:#a85d5d;stroke-width:2}.line{stroke:#476b91;stroke-width:3;fill:none;marker-end:url(#arrow)}.dash{stroke-dasharray:8 7}.h1{font:700 28px sans-serif;fill:#18324d}.h2{font:700 20px sans-serif;fill:#18324d}.p{font:16px sans-serif;fill:#29445e}.small{font:14px sans-serif;fill:#38536d}
+  </style>
+</defs>
+<rect class="bg" width="1200" height="760" rx="22"/>
+<text x="600" y="48" text-anchor="middle" class="h1">वितरित प्रणाली: एजेंट, संदेश, समन्वय और निगरानी</text>
+<rect x="55" y="85" width="1090" height="510" rx="20" class="panel"/>
+<text x="85" y="120" class="h2">एजेंट नेटवर्क और साझा सेवाएँ</text>
+<rect x="95" y="165" width="250" height="105" rx="15" class="agent"/>
+<text x="220" y="198" text-anchor="middle" class="h2">एजेंट A</text><text x="220" y="228" text-anchor="middle" class="p">अवलोकन • योजना • कार्य</text>
+<rect x="475" y="165" width="250" height="105" rx="15" class="agent"/>
+<text x="600" y="198" text-anchor="middle" class="h2">एजेंट B</text><text x="600" y="228" text-anchor="middle" class="p">अवलोकन • योजना • कार्य</text>
+<rect x="855" y="165" width="250" height="105" rx="15" class="agent"/>
+<text x="980" y="198" text-anchor="middle" class="h2">एजेंट C</text><text x="980" y="228" text-anchor="middle" class="p">अवलोकन • योजना • कार्य</text>
+<path d="M345 217 H465" class="line"/><path d="M725 217 H845" class="line"/>
+<path d="M980 270 V325 H220 V280" class="line dash"/>
+<text x="600" y="312" text-anchor="middle" class="small">संदेश / घटनाएँ / स्थिति अपडेट</text>
+<rect x="145" y="355" width="390" height="110" rx="15" class="service"/>
+<text x="340" y="390" text-anchor="middle" class="h2">संदेश एवं इवेंट परत</text>
+<text x="340" y="420" text-anchor="middle" class="p">Queue • Publish/Subscribe • API</text>
+<text x="340" y="445" text-anchor="middle" class="small">पहचान • संस्करण • क्रम • पुनःप्रयास</text>
+<rect x="665" y="355" width="390" height="110" rx="15" class="service"/>
+<text x="860" y="390" text-anchor="middle" class="h2">समन्वय एवं साझा डेटा</text>
+<text x="860" y="420" text-anchor="middle" class="p">कार्य-वितरण • स्थिति • इतिहास</text>
+<text x="860" y="445" text-anchor="middle" class="small">संगति • संघर्ष-समाधान • ऑडिट</text>
+<path d="M220 270 V345" class="line"/><path d="M600 270 V345" class="line"/><path d="M980 270 V345" class="line"/>
+<path d="M535 410 H655" class="line"/>
+<rect x="400" y="495" width="400" height="75" rx="14" class="human"/>
+<text x="600" y="525" text-anchor="middle" class="h2">मानव पर्यवेक्षण</text><text x="600" y="550" text-anchor="middle" class="p">स्वीकृति • रोक • हस्तक्षेप • जवाबदेही</text>
+<path d="M600 465 V485" class="line"/>
+<rect x="55" y="625" width="1090" height="85" rx="16" class="safety"/>
+<text x="600" y="658" text-anchor="middle" class="h2">सभी स्तरों पर सुरक्षा और शासन</text>
+<text x="600" y="686" text-anchor="middle" class="p">पहचान एवं न्यूनतम अनुमति • सुरक्षित संचार • निगरानी • परीक्षण • पुनर्प्राप्ति</text>
+<path d="M600 595 V615" class="line dash"/>
+</svg>
