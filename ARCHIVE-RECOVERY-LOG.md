@@ -15,3 +15,16 @@
 ## Next recovery action
 
 Retrieve the original complete texts for Parts 1–112 from their source conversations or user-provided exports, verify numbering and titles, then add each original file and update `SERIES-INDEX.csv`.
+
+
+## Scope clarification and status record — 22 December 2026
+
+- Updated `README.md` to link the main SRI website at https://shirmani-research-institute-shirmani.onrender.com and explain that this repository is a separate archive for the introduction series.
+- Clarified that Heart View and Automission are separate SRI workstreams and are not interchangeable with this archive.
+- Clarified that the series has an open-ended range and may continue to 2000 or beyond; 200 is not a fixed ceiling.
+- Added `ARCHIVE-STATUS.md` with the current count: 3 normalized transcriptions (Parts 113–115), 14 source-located but not retrieved (Parts 51–55, 60–64, 109–112), and 98 not recovered (Parts 1–50, 56–59, 65–108).
+- Verification: README, archive status, and all three available part files (113–115) were fetched successfully from the public repository after the updates.
+- No Automission schedule/configuration, Heart View implementation, main SRI website, production service, or deployment was changed.
+- Full preservation of Parts 1–115 remains incomplete. No missing original text was fabricated.
+- README update commit: `c86babbe39cb3704b63032e7d7e203ba125a9c8e`.
+- Archive status commit: `d2cf24247f60145704d1ecb021517f91b6533459`.
