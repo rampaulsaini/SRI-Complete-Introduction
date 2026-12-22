@@ -245,3 +245,16 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - SVG चित्र लेख में repository-relative Markdown path से एम्बेड है।
 - यह नया व्याख्यात्मक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI knowledge graph या expert-system deployment का प्रमाण नहीं।
 - भाग 1–157 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
+
+
+## Part 158 — Cognitive Architectures, Planning and Autonomous Decision Systems — 22 दिसंबर 2026
+
+| फ़ाइल | स्थिति |
+|---|---|
+| parts/PART-158.md | जोड़ी गई; GitHub से पुनः-fetch करके सत्यापन किया जाना है |
+| assets/diagrams/part-158-cognitive-architectures-planning-autonomy.svg | जोड़ा गया; GitHub से पुनः-fetch करके सत्यापन किया जाना है |
+
+- लेख में cognitive architecture, perception, world model, memory, attention, ACT-R, SOAR, goals, planning, search, decision theory, autonomous/multi-agent systems, reinforcement learning, human oversight, safety और validation शामिल हैं।
+- SVG चित्र लेख में repository-relative Markdown path से एम्बेड है।
+- यह नया व्याख्यात्मक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI autonomous-agent deployment का प्रमाण नहीं।
+- भाग 1–158 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
