@@ -70,3 +70,13 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - Workflow diagram: `assets/diagrams/part-141-automation-workflow.svg`.
 - Human-approval diagram: `assets/diagrams/part-141-human-approval.svg`.
 - Relative paths and asset existence were verified by fetching the Markdown and both SVG files from GitHub.
+
+
+## Part 146 — Universal Cybersecurity Science
+
+| फ़ाइल | स्थिति |
+|---|---|
+| `parts/PART-146.md` | commit किया गया; पुनः-fetch सत्यापन लंबित |
+| `assets/diagrams/part-146-cia-triad.svg` | commit किया गया |
+| `assets/diagrams/part-146-security-lifecycle.svg` | commit किया गया |
+
