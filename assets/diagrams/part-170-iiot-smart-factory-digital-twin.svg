@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+<title id="title">IIoT स्मार्ट फैक्टरी और डिजिटल ट्विन का संरचनात्मक चित्र</title>
+<desc id="desc">चित्र में मशीनों और सेंसर से डेटा संग्रह, औद्योगिक नेटवर्क, एज गेटवे, सुरक्षित डेटा मंच, विश्लेषण और डिजिटल ट्विन तक प्रवाह दिखाया गया है। नीचे सुरक्षा, मानव निगरानी और शासन की परतें हैं।</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#315b78"/></marker></defs>
+<rect width="1200" height="780" fill="#f7fafc"/>
+<text x="600" y="55" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="bold" fill="#17324d">स्मार्ट फैक्टरी: भौतिक उत्पादन से डिजिटल निर्णय तक</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<rect x="55" y="115" width="230" height="170" rx="18" fill="#e8f1f7" stroke="#547f9c" stroke-width="3"/>
+<text x="170" y="155" font-size="23" font-weight="bold" fill="#17324d">भौतिक संयंत्र</text>
+<text x="170" y="195" font-size="18" fill="#24465d">मशीनें • मोटर</text><text x="170" y="225" font-size="18" fill="#24465d">सेंसर • PLC</text><text x="170" y="255" font-size="18" fill="#24465d">उत्पादन प्रक्रिया</text>
+<rect x="345" y="115" width="230" height="170" rx="18" fill="#eaf4ed" stroke="#679477" stroke-width="3"/>
+<text x="460" y="155" font-size="23" font-weight="bold" fill="#244b32">औद्योगिक नेटवर्क</text>
+<text x="460" y="195" font-size="18" fill="#315b3d">Fieldbus / Ethernet</text><text x="460" y="225" font-size="18" fill="#315b3d">प्रोटोकॉल गेटवे</text><text x="460" y="255" font-size="18" fill="#315b3d">समय-मुद्रा / पहचान</text>
+<rect x="635" y="115" width="230" height="170" rx="18" fill="#fff2df" stroke="#b58a50" stroke-width="3"/>
+<text x="750" y="155" font-size="23" font-weight="bold" fill="#60451f">Edge Computing</text>
+<text x="750" y="195" font-size="18" fill="#60451f">स्थानीय फ़िल्टर</text><text x="750" y="225" font-size="18" fill="#60451f">तेज़ प्रतिक्रिया</text><text x="750" y="255" font-size="18" fill="#60451f">ऑफ़लाइन सहनशीलता</text>
+<rect x="925" y="115" width="220" height="170" rx="18" fill="#eeeafa" stroke="#887bb0" stroke-width="3"/>
+<text x="1035" y="155" font-size="23" font-weight="bold" fill="#3d315f">डेटा मंच</text>
+<text x="1035" y="195" font-size="18" fill="#493e68">Historian / Lake</text><text x="1035" y="225" font-size="18" fill="#493e68">विश्लेषण / AI</text><text x="1035" y="255" font-size="18" fill="#493e68">रिपोर्ट / KPI</text>
+</g>
+<g stroke="#315b78" stroke-width="4" fill="none" marker-end="url(#arrow)"><path d="M285 200 H340"/><path d="M575 200 H630"/><path d="M865 200 H920"/></g>
+<rect x="170" y="365" width="860" height="175" rx="20" fill="#fff" stroke="#9aabb9" stroke-width="2"/>
+<text x="600" y="405" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#17324d">डिजिटल ट्विन और निर्णय सहायता</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<rect x="210" y="435" width="220" height="75" rx="12" fill="#e8f1f7" stroke="#547f9c" stroke-width="2"/><text x="320" y="465" font-size="19" font-weight="bold" fill="#17324d">भौतिक मॉडल</text><text x="320" y="490" font-size="15" fill="#24465d">उपकरण / प्रक्रिया</text>
+<rect x="490" y="435" width="220" height="75" rx="12" fill="#eeeafa" stroke="#887bb0" stroke-width="2"/><text x="600" y="465" font-size="19" font-weight="bold" fill="#3d315f">डिजिटल मॉडल</text><text x="600" y="490" font-size="15" fill="#493e68">स्थिति / व्यवहार</text>
+<rect x="770" y="435" width="220" height="75" rx="12" fill="#eaf4ed" stroke="#679477" stroke-width="2"/><text x="880" y="465" font-size="19" font-weight="bold" fill="#244b32">मानव निर्णय</text><text x="880" y="490" font-size="15" fill="#315b3d">योजना / समीक्षा</text>
+</g>
+<g stroke="#315b78" stroke-width="3" fill="none" marker-end="url(#arrow)"><path d="M430 472 H485"/><path d="M710 472 H765"/></g>
+<text x="600" y="605" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="bold" fill="#17324d">सभी परतों में लागू नियंत्रण</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<rect x="55" y="635" width="250" height="95" rx="14" fill="#f7e5e5" stroke="#b66d6d" stroke-width="2"/><text x="180" y="675" font-size="19" font-weight="bold" fill="#542626">साइबर सुरक्षा</text><text x="180" y="705" font-size="16" fill="#663d3d">विभाजन • पहुँच नियंत्रण</text>
+<rect x="335" y="635" width="250" height="95" rx="14" fill="#e8f1f7" stroke="#547f9c" stroke-width="2"/><text x="460" y="675" font-size="19" font-weight="bold" fill="#17324d">डेटा गुणवत्ता</text><text x="460" y="705" font-size="16" fill="#24465d">सटीकता • समय • संदर्भ</text>
+<rect x="615" y="635" width="250" height="95" rx="14" fill="#eaf4ed" stroke="#679477" stroke-width="2"/><text x="740" y="675" font-size="19" font-weight="bold" fill="#244b32">मानव निगरानी</text><text x="740" y="705" font-size="16" fill="#315b3d">अनुमोदन • जवाबदेही</text>
+<rect x="895" y="635" width="250" height="95" rx="14" fill="#fff2df" stroke="#b58a50" stroke-width="2"/><text x="1020" y="675" font-size="19" font-weight="bold" fill="#60451f">सुरक्षा व उपलब्धता</text><text x="1020" y="705" font-size="16" fill="#60451f">बैकअप • पुनर्प्राप्ति</text>
+</g></svg>
