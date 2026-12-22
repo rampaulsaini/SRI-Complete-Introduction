@@ -123,3 +123,16 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - Markdown में स्थानीय चित्र का relative path मौजूद है और संबंधित SVG repository से सफलतापूर्वक fetch हुई।
 - यह नया व्याख्यात्मक लेख है; किसी पुराने अनुपलब्ध मूल भाग की पुनर्प्राप्ति नहीं।
 - इस जोड़ से भाग 1–155 या पूरी श्रृंखला के संरक्षण का दावा नहीं किया जाता।
+
+
+## Part 149 — Universal Access Control and Authorization Science
+
+| फ़ाइल | स्थिति |
+|---|---|
+| `parts/PART-149.md` | GitHub से पुनः-fetch करके सत्यापित |
+| `assets/diagrams/part-149-access-control-flow.svg` | GitHub से पुनः-fetch करके सत्यापित |
+
+- नया व्याख्यात्मक लेख: पहुँच नियंत्रण मॉडल, RBAC/ABAC/ReBAC, least privilege, PDP/PEP, tenant isolation और परीक्षण।
+- चित्र Markdown में relative path से एम्बेड है।
+- यह नया शैक्षिक लेख है, किसी अनुपलब्ध पुराने मूल भाग की पुनर्प्राप्ति नहीं।
+- यह किसी सक्रिय SRI access-control deployment का प्रमाण नहीं है।
