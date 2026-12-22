@@ -2,7 +2,8 @@
 
 ## Preservation statuses
 
-- `ORIGINAL_TEXT_PRESERVED`: complete original part text is present in its numbered file.
+- `ORIGINAL_TEXT_PRESERVED`: verified complete original part text is present in its numbered file.
+- `NORMALIZED_TRANSCRIPTION`: content transferred from an available conversation response with formatting or wording normalized; not claimed to be byte-for-byte verbatim.
 - `SOURCE_LOCATED_NOT_RETRIEVED`: prior conversation/source is known to exist, but exact full text has not yet been recovered into this repository.
 - `SOURCE_NOT_RECOVERED`: no complete original source is currently available to the archive workflow.
 - `PARTIAL_TEXT_ONLY`: only excerpts or summaries are available; not a complete original.
