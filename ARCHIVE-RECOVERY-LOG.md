@@ -315,3 +315,13 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - This is a new explanatory composition, not a recovered original transcript and not evidence of an active SRI industrial control system, SCADA/PLC network, OT security service or certification.
 - No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
 - Post-commit re-fetch verification is pending.
+
+
+## Part 169 — Industrial Robotics, Machine Vision, Automated Inspection and Intelligent Manufacturing Systems — 22 दिसंबर 2026
+
+- Added `parts/PART-169.md` as a new Hindi educational composition covering industrial robot types, kinematics, end effectors, machine vision, cameras/lighting, image processing, AI inspection, quality metrics, robot-vision integration, human-robot collaboration, safety, digital twins, data governance and lifecycle cost.
+- Added `assets/diagrams/part-169-industrial-robotics-machine-vision.svg` with accessible title/description and embedded it using a repository-relative Markdown image path.
+- Added Part 169 to `SERIES-INDEX.csv` and linked it from README; the incomplete-archive notice remains explicit.
+- This is a new explanatory composition, not a recovered original transcript and not evidence of an active SRI robotic production facility, machine-vision line, inspection laboratory or certification.
+- No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
+- Post-commit re-fetch verification is pending.
