@@ -76,3 +76,13 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - Added two topic-specific SVG diagrams: CIA Triad and cybersecurity lifecycle.
 - Both diagrams are embedded in the Markdown with repository-relative paths.
 - Post-commit re-fetch verification completed: Markdown and both SVG assets were fetched successfully, and both relative image paths were confirmed.
+
+
+## Parts 113–115 visual enhancement — 22 दिसंबर 2026
+
+- Added one local explanatory SVG to each of the existing normalized transcriptions:
+  - Part 113: learning cycle.
+  - Part 114: economic activity cycle.
+  - Part 115: separation of powers in governance.
+- Re-fetched each Markdown file and its SVG asset from GitHub; all three relative paths resolve to existing repository files.
+- The diagrams are new editorial learning aids, not claims about historical images in the original chats.
