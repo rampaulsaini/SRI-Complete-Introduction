@@ -223,3 +223,11 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - This is a new explanatory composition, not a recovered original transcript and not evidence of a live SRI autonomous vehicle or transport deployment.
 - No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
 - Post-commit re-fetch verification is pending.
+
+
+### Part 160 post-commit verification — 22 दिसंबर 2026
+
+- Re-fetched `parts/PART-160.md`, its referenced SVG, `SERIES-INDEX.csv`, `README.md`, `ARCHIVE-STATUS.md` and this recovery log from the repository default branch.
+- Confirmed the article's relative image path resolves to `assets/diagrams/part-160-autonomous-vehicles-intelligent-transport.svg`; the SVG has an `<svg>` root and descriptive title/description.
+- Confirmed Part 160 is listed in the index and linked from README; README continues to state that Parts 1–160 are not fully preserved.
+- Updated the Part 160 status entries to verified. This is a new educational composition, not a recovered original transcript and not evidence of a live SRI autonomous-vehicle or transport deployment.
