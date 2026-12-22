@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-labelledby="t d">
+<title id="t">एज और क्लाउड कंप्यूटिंग की तुलना</title><desc id="d">एज कंप्यूटिंग स्रोत के पास कम विलंब वाले कार्य करती है, जबकि क्लाउड व्यापक क्षमता और केंद्रीकृत प्रबंधन देता है। दोनों का संयोजन सामान्य है।</desc>
+<rect width="1200" height="540" rx="28" fill="#f8fafc"/><text x="600" y="55" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#172b4d">एज और क्लाउड: अलग भूमिकाएँ, संयुक्त उपयोग</text>
+<g font-family="Arial,sans-serif">
+<rect x="65" y="110" width="490" height="330" rx="22" fill="#ecfdf5" stroke="#26845b" stroke-width="3"/><text x="310" y="160" text-anchor="middle" font-size="29" font-weight="700" fill="#174b35">एज कंप्यूटिंग</text>
+<text x="110" y="215" font-size="20" fill="#174b35">• डेटा स्रोत के निकट प्रसंस्करण</text><text x="110" y="260" font-size="20" fill="#174b35">• कम नेटवर्क विलंब की संभावना</text><text x="110" y="305" font-size="20" fill="#174b35">• स्थानीय निर्णय और फ़िल्टरिंग</text><text x="110" y="350" font-size="20" fill="#174b35">• सीमित स्थानीय संसाधन</text><text x="110" y="395" font-size="20" fill="#174b35">• उपकरण प्रबंधन चुनौतीपूर्ण</text>
+<rect x="645" y="110" width="490" height="330" rx="22" fill="#eff6ff" stroke="#4263a5" stroke-width="3"/><text x="890" y="160" text-anchor="middle" font-size="29" font-weight="700" fill="#172b4d">क्लाउड कंप्यूटिंग</text>
+<text x="690" y="215" font-size="20" fill="#172b4d">• केंद्रीकृत और बड़े संसाधन</text><text x="690" y="260" font-size="20" fill="#172b4d">• व्यापक डेटा विश्लेषण</text><text x="690" y="305" font-size="20" fill="#172b4d">• साझा सेवाओं का प्रबंधन</text><text x="690" y="350" font-size="20" fill="#172b4d">• नेटवर्क पर निर्भरता</text><text x="690" y="395" font-size="20" fill="#172b4d">• डेटा ट्रांसफर लागत संभव</text>
+</g>
+<rect x="330" y="465" width="540" height="48" rx="14" fill="#fef3c7" stroke="#c17a25" stroke-width="2"/><text x="600" y="496" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#714313">Hybrid Edge–Cloud: सही कार्य सही स्थान पर</text>
+</svg>
