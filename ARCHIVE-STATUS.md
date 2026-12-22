@@ -639,8 +639,8 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 
 | फ़ाइल | प्रारंभिक संरक्षण |
 |---|---|
-| parts/PART-186.md | नया शैक्षिक लेख; अंतिम GitHub blob SHA अंतिम सत्यापन के बाद दर्ज होगा |
-| assets/diagrams/part-186-ai-agent-reliability-disaster-recovery.svg | नया accessible SVG चित्र; अंतिम GitHub blob SHA अंतिम सत्यापन के बाद दर्ज होगा |
+| parts/PART-186.md | अंतिम GitHub blob SHA: `ce1f9f8e234ef0193d3230d746f79d1e034ca105` |
+| assets/diagrams/part-186-ai-agent-reliability-disaster-recovery.svg | अंतिम GitHub blob SHA: `c953df39bc11d7dfe8511dcce5bdd8a1a8b07098` |
 
 - लेख reliability, failure domains, timeout/retry/backoff, idempotency, circuit breaker, bulkhead, graceful degradation, durable queue, checkpoint, failover, backup/restore, RTO/RPO, SLI/SLO, chaos testing और incident response समझाता है।
 - SVG में accessible title/description हैं और लेख में relative Markdown image path से एम्बेड है।
@@ -648,3 +648,8 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - भाग 1–186 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
 - कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
 - प्रारंभिक लेख और SVG commit हो चुके हैं; अंतिम छह-फ़ाइल पुनः-fetch तथा नौ जाँचें अभी शेष हैं।
+
+
+- अंतिम metadata snapshot: SERIES-INDEX.csv `e1b6890f0c49543ee3a1c8eca0fb53a13e596690`; README.md `771bd83e372f455cd0abef8da813e8593fab5b4b`.
+- अंतिम छह-फ़ाइल GitHub पुनः-fetch से नौ जाँचें सफल: लेख शीर्षक, relative SVG path, SVG root, accessible title/description, index row, README link, incomplete-archive notice, Archive Status entry और Recovery Log entry।
+- अंतिम सत्यापन तिथि: 23 दिसंबर 2026।
