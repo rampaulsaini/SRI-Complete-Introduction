@@ -106,3 +106,12 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - Added Part 148 to `SERIES-INDEX.csv` and linked it from README.
 - The article is a new explanatory composition, not a recovered original transcript. The diagram is explanatory and does not prove any active SRI identity system.
 - No Automission, Heart View, production deployment, customer outreach, payment flow or live SRI identity system was changed or activated.
+
+
+## Part 149 — Access Control and Authorization — 22 December 2026
+
+- Added `parts/PART-149.md` as a new Hindi educational article covering access-control models, roles, permissions, least privilege, privileged access, API authorization, tenant isolation, policy enforcement, audit and validation.
+- Added `assets/diagrams/part-149-access-control-flow.svg` and embedded it with a repository-relative Markdown image path.
+- Added Part 149 to `SERIES-INDEX.csv` and linked it from README.
+- Archive status records the new article as an explanatory composition, not a recovered original transcript or proof of a live SRI deployment.
+- Post-commit verification will be recorded after fetching both content files and metadata from GitHub.
