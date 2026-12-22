@@ -277,8 +277,8 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 
 | फ़ाइल | स्थिति |
 |---|---|
-| parts/PART-160.md | जोड़ी गई; GitHub से पुनः-fetch करके सत्यापन किया जाना है |
-| assets/diagrams/part-160-autonomous-vehicles-intelligent-transport.svg | जोड़ा गया; GitHub से पुनः-fetch करके सत्यापन किया जाना है |
+| parts/PART-160.md | GitHub से पुनः-fetch करके सत्यापित |
+| assets/diagrams/part-160-autonomous-vehicles-intelligent-transport.svg | GitHub से पुनः-fetch करके सत्यापित |
 
 - लेख में automation levels, vehicle architecture, sensors, perception, localization, HD maps, prediction, planning, control, ITS, V2X, functional safety, SOTIF, cybersecurity, privacy, human factors और validation शामिल हैं।
 - SVG चित्र लेख में repository-relative Markdown path से एम्बेड है।
