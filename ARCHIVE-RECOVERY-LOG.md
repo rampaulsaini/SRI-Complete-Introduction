@@ -356,3 +356,12 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - This is a new explanatory composition, not a recovered original transcript and not evidence of an active SRI multi-agent platform, industrial agent network, autonomous robot fleet or certification.
 - No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
 - Post-commit verification completed on 22 December 2026: re-fetched the article, SVG, index, README, archive status and recovery log from GitHub; all nine checks passed (article title, relative SVG path, SVG root, accessible SVG title/description, index row, README link, incomplete-archive notice, archive-status entry and recovery-log entry). Article blob SHA: `bb5f55a81ec3456423fdf891b9c4932dc941cf34`; SVG blob SHA: `9781c6770c3829637ea420d43bb219c054bb2fed`. The final verification record was committed and re-fetched.
+
+## Part 173 — Trustworthy AI, AI Governance, Model Risk and Assurance of Autonomous Systems — 22 दिसंबर 2026
+
+- Added `parts/PART-173.md` as a new Hindi educational composition covering trustworthy AI, governance, lifecycle risk, model risk, data quality, fairness, transparency, generative AI risks, autonomous-system assurance, human control, security, monitoring, vendor review and relevant standards/frameworks.
+- Added `assets/diagrams/part-173-trustworthy-ai-governance.svg` with accessible title/description and embedded it using a repository-relative Markdown image path.
+- Added Part 173 to `SERIES-INDEX.csv` and linked it from README; updated the incomplete-archive notice to Parts 1–173.
+- This is a new explanatory composition, not a recovered original transcript and not evidence of an active SRI AI Management System, independent model-audit service, certified compliance or customer-deployed autonomous AI system.
+- No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
+- Post-commit re-fetch verification is in progress.
