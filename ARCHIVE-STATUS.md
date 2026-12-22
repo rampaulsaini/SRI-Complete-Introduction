@@ -403,3 +403,17 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - यह नया शैक्षिक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI रोबोटिक उत्पादन सुविधा, मशीन विज़न लाइन, निरीक्षण प्रयोगशाला या प्रमाणन का प्रमाण नहीं।
 - भाग 1–169 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
 - लेख, SVG, index, README, archive status और recovery log को GitHub से पुनः-fetch करके जाँचा गया; सभी नौ सत्यापन जाँच सफल रहीं।
+
+
+## Part 170 — Industrial Internet of Things, Smart Factory, Digital Twin and Connected Production Systems — 22 दिसंबर 2026
+
+| फ़ाइल | स्थिति |
+|---|---|
+| parts/PART-170.md | जोड़ी गई; पुनः-fetch सत्यापन लंबित |
+| assets/diagrams/part-170-iiot-smart-factory-digital-twin.svg | जोड़ा गया; पुनः-fetch सत्यापन लंबित |
+
+- लेख में IIoT architecture, sensors, industrial protocols, edge/cloud, digital twin, predictive maintenance, OEE, energy, data governance, OT security, resilience, human oversight और standards शामिल हैं।
+- SVG चित्र लेख में repository-relative Markdown path से एम्बेड है।
+- यह नया शैक्षिक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI स्मार्ट फैक्टरी, IIoT नेटवर्क, डिजिटल ट्विन सेवा या प्रमाणन का प्रमाण नहीं।
+- भाग 1–170 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
+- पुनः-fetch सत्यापन लंबित।
