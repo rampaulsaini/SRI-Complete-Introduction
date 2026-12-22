@@ -80,3 +80,8 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 | `assets/diagrams/part-146-cia-triad.svg` | commit किया गया |
 | `assets/diagrams/part-146-security-lifecycle.svg` | commit किया गया |
 
+
+- Part 146 Markdown blob SHA: `ded0b1892a787eb90baba329f420d493c49afe89`.
+- CIA Triad SVG blob SHA: `a6b7e5abf31bf28f07c1953a50728224166d657f`.
+- Security lifecycle SVG blob SHA: `a1b61fd3d30737faa0ab7f47ea9dc18629c63ca3`.
+- दोनों relative image paths और संबंधित assets को GitHub से पुनः-fetch करके सत्यापित किया गया।
