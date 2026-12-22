@@ -254,7 +254,9 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - Added Part 162 to `SERIES-INDEX.csv` and linked it from README; the incomplete-archive notice remains explicit.
 - This is a new explanatory composition, not a recovered original transcript and not evidence of a live SRI energy plant, smart grid, battery product or certified energy service.
 - No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
-- Post-commit re-fetch verification is pending.
+- Re-fetched all six repository files after commit; all nine verification checks passed (article title, relative SVG path, SVG root, accessible SVG title/description, index row, README link, incomplete-archive notice, archive-status entry and recovery-log entry).
+- Verified article blob SHA: `a3dc1935c57c10422298627c70aed54d6596daf7`.
+- Verified SVG blob SHA: `992880dd325fe2a8833aed831599bc18e75e9f2d`.
 
 
 ## Part 163 — Environmental Science, Climate Systems, Ecology and Sustainability — 22 दिसंबर 2026
