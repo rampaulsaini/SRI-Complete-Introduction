@@ -115,3 +115,13 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - Added Part 149 to `SERIES-INDEX.csv` and linked it from README.
 - Archive status records the new article as an explanatory composition, not a recovered original transcript or proof of a live SRI deployment.
 - Post-commit verification will be recorded after fetching both content files and metadata from GitHub.
+
+
+## Part 150 — Data Privacy and Protection — 22 December 2026
+
+- Added `parts/PART-150.md` as a new Hindi educational article on data privacy, data protection, lifecycle controls, minimization, lawful processing concepts, encryption, pseudonymization, anonymization, retention, rights requests, breach response, impact assessment and AI privacy.
+- Added `assets/diagrams/part-150-data-privacy-lifecycle.svg` and embedded it using a repository-relative Markdown image path.
+- Added Part 150 to `SERIES-INDEX.csv` with status `NORMALIZED_TRANSCRIPTION` and linked it from README.
+- This is a new explanatory composition, not a recovered original transcript and not evidence that SRI has deployed these controls.
+- No Automission, Heart View, production deployment, customer outreach, pricing, payment flow or live SRI data-protection system was changed or activated.
+- File-level verification details are recorded after the post-commit re-fetch below.
