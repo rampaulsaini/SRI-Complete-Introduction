@@ -462,3 +462,13 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - This is a new explanatory composition, not a recovered original transcript and not evidence of an active SRI identity provider, secrets manager, workload identity, OAuth/OIDC, mTLS or production authorization gateway.
 - No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
 - Final GitHub re-fetch completed: all nine checks passed across article, SVG, index, README, Archive Status and Recovery Log. Article blob SHA: `183ceb732c0e1b27ebf18743bd132e674e92992a`; SVG blob SHA: `9590df05fddef80e12501b982e97f70da6bd3d47`. The Archive Status verification entry was committed, and this Recovery Log update records the final verification sequence. No production deployment or external communication was performed.
+
+
+## Part 184 — AI Agent Memory, Context Management, State Persistence and Long-Term Knowledge Systems — 22 दिसंबर 2026
+
+- Added `parts/PART-184.md` as a new Hindi educational composition covering context windows, memory types, retrieval, provenance, durable state, consistency, privacy, tenant isolation, memory poisoning, correction, expiry, deletion and evaluation.
+- Added `assets/diagrams/part-184-ai-agent-memory-context-persistence.svg` with accessible title/description and embedded it using a repository-relative Markdown image path.
+- Added Part 184 to `SERIES-INDEX.csv` and linked it from README; updated the incomplete-archive notice to Parts 1–184.
+- This is a new explanatory composition, not a recovered original transcript and not evidence of an active SRI production memory database, vector store, persistent agent state or automated deletion service.
+- No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
+- Initial GitHub commits are complete; final six-file re-fetch and nine checks remain pending.
