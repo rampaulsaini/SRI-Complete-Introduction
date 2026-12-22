@@ -60,3 +60,11 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - SERIES-INDEX में 116–145 जोड़े गए। जिन भागों की फ़ाइल सत्यापित नहीं है उन्हें `NOT_YET_ARCHIVED` रखा गया; 141, 144 और 145 को उपलब्ध Markdown transcription के रूप में दर्ज किया गया।
 - भाग 1–112 के मूल पाठ की अनुपलब्धता यथावत है। नए चित्रों को ऐतिहासिक मूल चित्र नहीं कहा गया।
 - भाग 142 और 143 की फ़ाइलें इस जाँच में नहीं मिलीं। भाग 1–155 का पूर्ण संरक्षण या दृश्य पूर्णता दावा नहीं किया जाता।
+
+
+## Part 141 visual enhancement — 22 December 2026
+
+- Updated `parts/PART-141.md` with two embedded explanatory SVG diagrams: automation workflow and risk-based human approval.
+- Added `assets/diagrams/part-141-automation-workflow.svg` and `assets/diagrams/part-141-human-approval.svg`.
+- Re-fetched the Markdown and both SVG files from GitHub; both relative paths and assets were verified.
+- README now links directly to Parts 141, 144 and 145 as recent illustrated examples.
