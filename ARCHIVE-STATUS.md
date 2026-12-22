@@ -180,3 +180,16 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - SVG चित्र Markdown में repository-relative path से एम्बेड है।
 - यह नया व्याख्यात्मक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और SRI में किसी live integration platform के सक्रिय होने का प्रमाण नहीं।
 - भाग 1–152 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
+
+
+## Part 153 — Database Management and Data Storage — 22 दिसंबर 2026
+
+| फ़ाइल | स्थिति |
+|---|---|
+| parts/PART-153.md | जोड़ी गई; post-commit पुनः-fetch सत्यापन दर्ज |
+| assets/diagrams/part-153-database-management-storage.svg | जोड़ा गया; post-commit पुनः-fetch सत्यापन दर्ज |
+
+- लेख में DBMS, relational schema, SQL/CRUD, normalization, ACID, concurrency, indexes, NoSQL, partitioning, replication, backup/restore, RPO/RTO, security, migration, monitoring और AI data stores शामिल हैं।
+- SVG चित्र Markdown में repository-relative path से एम्बेड है।
+- यह नया व्याख्यात्मक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI database deployment का प्रमाण नहीं।
+- भाग 1–153 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
