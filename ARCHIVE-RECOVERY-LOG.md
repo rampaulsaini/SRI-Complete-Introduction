@@ -442,3 +442,13 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - Initial post-commit verification is pending final metadata refresh and six-file re-fetch.
 
 - Final post-commit verification: all six files (article, SVG, index, README, Archive Status and Recovery Log) were fetched from GitHub and all nine checks passed. Article blob SHA: `611f09a500fc246436f85917ec1142db234ce114`; SVG blob SHA: `18af708f8e849781793fde4a11357af11f9a0d44`. The Archive Status verification entry was committed, and this Recovery Log update records the final verification sequence. No production deployment or external communication was performed.
+
+
+## Part 182 — AI Agent Security, Permission Boundaries, Sandboxing and Autonomous System Governance — 22 दिसंबर 2026
+
+- Added `parts/PART-182.md` as a new Hindi educational composition covering threat modeling, least privilege, permission boundaries, sandboxing, tool gateways, human approval, prompt injection, privacy, audit, autonomy levels, multi-agent security, testing, incident response and governance.
+- Added `assets/diagrams/part-182-ai-agent-security-governance.svg` with accessible title/description and embedded it using a repository-relative Markdown image path.
+- Added Part 182 to `SERIES-INDEX.csv` and linked it from README; updated the incomplete-archive notice to Parts 1–182.
+- This is a new explanatory composition, not a recovered original transcript and not evidence of an active SRI agent, sandbox, permission gateway, security audit, certification or production control.
+- No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
+- Initial verification: six GitHub files will be re-fetched; final blob SHAs and all nine validation checks will be recorded after that verification.
