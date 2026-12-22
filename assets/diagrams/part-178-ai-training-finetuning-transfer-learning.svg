@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">AI मॉडल प्रशिक्षण, fine-tuning और अनुकूलन जीवनचक्र</title>
+<desc id="desc">डेटा और उद्देश्य से शुरू होकर pretrained मॉडल या प्रशिक्षण विधि, fine-tuning और अनुकूलन, स्वतंत्र मूल्यांकन तथा deployment निर्णय तक जाने वाला शैक्षिक प्रवाह। सुरक्षा, अधिकार, पुनरुत्पादकता और लागत नियंत्रण पूरे जीवनचक्र में लागू हैं।</desc>
+<defs>
+  <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#334155"/></marker>
+  <style>
+    .h{font:700 28px sans-serif;fill:#0f172a}.t{font:600 19px sans-serif;fill:#0f172a}.s{font:16px sans-serif;fill:#334155}.box{fill:#f8fafc;stroke:#475569;stroke-width:2;rx:16}.control{fill:#eff6ff;stroke:#2563eb;stroke-width:2;rx:14}.arrow{stroke:#334155;stroke-width:3;fill:none;marker-end:url(#arrow)}
+  </style>
+</defs>
+<rect width="1200" height="720" fill="#ffffff"/>
+<text x="600" y="52" text-anchor="middle" class="h">AI मॉडल प्रशिक्षण से उपयोग तक</text>
+<rect x="55" y="110" width="235" height="130" class="box"/>
+<text x="172" y="150" text-anchor="middle" class="t">डेटा + उद्देश्य</text>
+<text x="172" y="180" text-anchor="middle" class="s">अधिकार, गुणवत्ता,</text><text x="172" y="204" text-anchor="middle" class="s">लेबल और task</text>
+<rect x="345" y="110" width="235" height="130" class="box"/>
+<text x="462" y="150" text-anchor="middle" class="t">आधार मॉडल / विधि</text>
+<text x="462" y="180" text-anchor="middle" class="s">Pretrained model</text><text x="462" y="204" text-anchor="middle" class="s">या learning strategy</text>
+<rect x="635" y="110" width="235" height="130" class="box"/>
+<text x="752" y="150" text-anchor="middle" class="t">अनुकूलन</text>
+<text x="752" y="180" text-anchor="middle" class="s">Fine-tuning, LoRA,</text><text x="752" y="204" text-anchor="middle" class="s">quantization आदि</text>
+<rect x="925" y="110" width="220" height="130" class="box"/>
+<text x="1035" y="150" text-anchor="middle" class="t">मूल्यांकन</text>
+<text x="1035" y="180" text-anchor="middle" class="s">स्वतंत्र test, सुरक्षा,</text><text x="1035" y="204" text-anchor="middle" class="s">गुणवत्ता और लागत</text>
+<path d="M290 175 H335 M580 175 H625 M870 175 H915" class="arrow"/>
+<rect x="450" y="330" width="300" height="110" class="control"/>
+<text x="600" y="372" text-anchor="middle" class="t">Release gate</text>
+<text x="600" y="402" text-anchor="middle" class="s">PASS / सुधार / रोकें</text>
+<path d="M1035 240 V285 H750 V380" class="arrow"/>
+<rect x="850" y="500" width="295" height="100" class="box"/>
+<text x="997" y="540" text-anchor="middle" class="t">Inference / deployment</text>
+<text x="997" y="570" text-anchor="middle" class="s">केवल स्वीकृत होने पर</text>
+<path d="M750 385 H820 V550 H840" class="arrow"/>
+<rect x="55" y="500" width="690" height="100" class="control"/>
+<text x="400" y="540" text-anchor="middle" class="t">पूरे जीवनचक्र में लागू नियंत्रण</text>
+<text x="400" y="570" text-anchor="middle" class="s">गोपनीयता • डेटा/मॉडल अधिकार • सुरक्षा • पुनरुत्पादकता • ऊर्जा और लागत</text>
+<path d="M600 440 V490" class="arrow"/>
+<text x="600" y="660" text-anchor="middle" class="s">शैक्षिक आरेख — किसी सक्रिय SRI प्रशिक्षण या उत्पादन प्रणाली का प्रमाण नहीं</text>
+</svg>
