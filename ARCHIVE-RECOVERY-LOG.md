@@ -194,3 +194,12 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - Added Part 157 to SERIES-INDEX.csv and linked it from README.
 - This is a new explanatory composition, not a recovered original transcript and not evidence of a live SRI knowledge graph, expert system or autonomous decision deployment.
 - No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
+
+
+## Part 158 — Cognitive Architectures, Planning and Autonomous Decision Systems — 22 दिसंबर 2026
+
+- Added parts/PART-158.md as a new Hindi educational composition covering cognitive architecture, perception, world models, memory, attention, ACT-R, SOAR, goals, planning, search, decision theory, autonomous and multi-agent systems, reinforcement learning, human oversight, safety and validation.
+- Added assets/diagrams/part-158-cognitive-architectures-planning-autonomy.svg and embedded it with a repository-relative Markdown image path.
+- Added Part 158 to SERIES-INDEX.csv and linked it from README.
+- This is a new explanatory composition, not a recovered original transcript and not evidence of a live SRI autonomous-agent deployment.
+- No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
