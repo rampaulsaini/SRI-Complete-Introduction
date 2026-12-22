@@ -470,3 +470,16 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - यह नया शैक्षिक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI सुरक्षित AI अवसंरचना, प्रमाणित गोपनीयता सेवा, स्वतंत्र red-team सुविधा या production model registry का प्रमाण नहीं।
 - भाग 1–174 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
 - लेख, SVG, index, README, archive status और recovery log को GitHub से पुनः-fetch करके जाँचा गया; सभी नौ सत्यापन जाँच सफल रहीं।
+
+## Part 175 — AI Infrastructure Scalability, GPU/Cloud Resource Management, Energy Efficiency and Sustainable Computing — 22 दिसंबर 2026
+
+| फ़ाइल | स्थिति |
+|---|---|
+| parts/PART-175.md | GitHub से पुनः-fetch करके सत्यापित; blob SHA `34005cc0253ca3a74d4a4ed14f45f36e5fd069e6` |
+| assets/diagrams/part-175-ai-infrastructure-sustainable-computing.svg | GitHub से पुनः-fetch करके सत्यापित; blob SHA `e9238fa46404ba84609fa58f639597e6713a9d96` |
+
+- लेख में AI compute, GPU memory, distributed training, storage/network, cloud/on-premises विकल्प, TCO, benchmarking, ऊर्जा/कार्बन प्रभाव, दक्षता, scheduling, fault tolerance और observability शामिल हैं।
+- SVG चित्र लेख में repository-relative Markdown path से एम्बेड है।
+- यह नया शैक्षिक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI GPU cluster, data centre, production AI compute platform या प्रमाणित ऊर्जा दक्षता का प्रमाण नहीं।
+- भाग 1–175 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
+- अंतिम post-commit सत्यापन अभी जारी है।
