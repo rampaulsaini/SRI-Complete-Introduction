@@ -85,3 +85,14 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - CIA Triad SVG blob SHA: `a6b7e5abf31bf28f07c1953a50728224166d657f`.
 - Security lifecycle SVG blob SHA: `a1b61fd3d30737faa0ab7f47ea9dc18629c63ca3`.
 - दोनों relative image paths और संबंधित assets को GitHub से पुनः-fetch करके सत्यापित किया गया।
+
+
+## चित्र-सहित पूर्ववर्ती भाग 113–115 — 22 दिसंबर 2026
+
+| भाग | विषय | चित्र स्थिति |
+|---|---|---|
+| 113 | Universal Education Science | 1 स्थानीय SVG चित्र; Markdown और SVG पुनः-fetch सत्यापित |
+| 114 | Universal Economics | 1 स्थानीय SVG चित्र; Markdown और SVG पुनः-fetch सत्यापित |
+| 115 | Universal Political Science | 1 स्थानीय SVG चित्र; Markdown और SVG पुनः-fetch सत्यापित |
+
+ये चित्र मौजूदा normalized transcription में व्याख्यात्मक शिक्षण-सहायता के रूप में जोड़े गए हैं; इन्हें ऐतिहासिक मूल चित्र नहीं कहा गया है।
