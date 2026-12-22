@@ -509,3 +509,16 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - यह नया शैक्षिक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI data pipeline, audited dataset या प्रमाणित governance व्यवस्था का प्रमाण नहीं।
 - भाग 1–177 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
 - लेख, SVG, index, README, archive status और recovery log को GitHub से पुनः-fetch करके जाँचा गया; सभी नौ सत्यापन जाँच सफल रहीं।
+
+## Part 178 — AI Model Training Strategies, Fine-tuning, Transfer Learning and Model Optimization — 22 दिसंबर 2026
+
+| फ़ाइल | स्थिति |
+|---|---|
+| parts/PART-178.md | प्रारंभिक commit के बाद SHA दर्ज किया जाएगा |
+| assets/diagrams/part-178-ai-training-finetuning-transfer-learning.svg | प्रारंभिक commit के बाद SHA दर्ज किया जाएगा |
+
+- लेख में learning paradigms, training pipeline, loss/optimizer, overfitting, transfer learning, full/parameter-efficient fine-tuning, hyperparameter search, distributed training, quantization/pruning/distillation, reproducibility, evaluation, privacy, cost और deployment readiness शामिल हैं।
+- SVG चित्र लेख में repository-relative Markdown path से एम्बेड है।
+- यह नया शैक्षिक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI training cluster, trained model, fine-tuning pipeline या production deployment का प्रमाण नहीं।
+- भाग 1–178 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
+- अंतिम GitHub re-fetch और नौ जाँचों का परिणाम नीचे सत्यापन पूर्ण होने पर दर्ज किया जाएगा।
