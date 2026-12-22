@@ -598,3 +598,18 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
 
 - अंतिम GitHub पुनः-fetch: 22 दिसंबर 2026। Article, SVG, index, README, Archive Status और Recovery Log की सभी नौ जाँच सफल रहीं (article title, relative SVG path, SVG root, accessible SVG title/description, index row, README link, incomplete-archive notice, Archive Status entry और Recovery Log entry)। Article blob SHA: `183ceb732c0e1b27ebf18743bd132e674e92992a`; SVG blob SHA: `9590df05fddef80e12501b982e97f70da6bd3d47`. अंतिम Recovery Log update के बाद सभी छह फ़ाइलें फिर से fetch करके जाँची गईं।
+
+
+## Part 184 — AI Agent Memory, Context Management, State Persistence and Long-Term Knowledge Systems — 22 दिसंबर 2026
+
+| फ़ाइल | स्थिति |
+|---|---|
+| parts/PART-184.md | नया शैक्षिक लेख; अंतिम GitHub blob SHA अंतिम सत्यापन के बाद दर्ज होगा |
+| assets/diagrams/part-184-ai-agent-memory-context-persistence.svg | नया accessible SVG चित्र; अंतिम GitHub blob SHA अंतिम सत्यापन के बाद दर्ज होगा |
+
+- लेख context window, short-term/working/episodic/semantic/procedural memory, retrieval, provenance, durable state, checkpoint, idempotency, consistency, privacy, retention, tenant isolation, memory poisoning, correction, expiry, deletion और evaluation समझाता है।
+- SVG चित्र लेख में repository-relative Markdown path से एम्बेड है; उसमें accessible title और description मौजूद हैं।
+- यह नया शैक्षिक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI production memory database, vector store, persistent agent state या automated deletion service का प्रमाण नहीं।
+- भाग 1–184 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
+- कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+- प्रारंभिक GitHub लेख और SVG commit हो चुके हैं। छह फ़ाइलों का अंतिम पुनः-fetch और नौ जाँचें अभी शेष हैं।
