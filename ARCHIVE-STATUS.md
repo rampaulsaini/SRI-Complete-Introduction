@@ -167,3 +167,16 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - SVG चित्र Markdown में relative path से एम्बेड है।
 - यह नया व्याख्यात्मक लेख है, मूल पुराने भाग की पुनर्प्राप्ति नहीं और SRI में सक्रिय डेटा शासन प्रणाली का प्रमाण नहीं।
 - भाग 1–151 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
+
+
+## Part 152 — Universal Data Architecture and Integration Science — 22 दिसंबर 2026
+
+| फ़ाइल | स्थिति |
+|---|---|
+| parts/PART-152.md | जोड़ी गई; post-commit पुनः-fetch सत्यापन दर्ज |
+| assets/diagrams/part-152-data-architecture-integration.svg | जोड़ा गया; post-commit पुनः-fetch सत्यापन दर्ज |
+
+- लेख में architecture layers, integration patterns, API, ETL/ELT, schema, storage, lake/warehouse, reliability, consistency, security, observability और AI/ML pipelines शामिल हैं।
+- SVG चित्र Markdown में repository-relative path से एम्बेड है।
+- यह नया व्याख्यात्मक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और SRI में किसी live integration platform के सक्रिय होने का प्रमाण नहीं।
+- भाग 1–152 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
