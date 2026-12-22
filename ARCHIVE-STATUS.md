@@ -44,7 +44,7 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 
 | भाग | Markdown फ़ाइल | चित्र स्थिति |
 |---|---|---|
-| 141 — Universal Automation Science | सत्यापित | चित्र-सहित स्थिति अभी अलग से जाँची जानी है |
+| 141 — Universal Automation Science | सत्यापित | 2 स्थानीय SVG चित्र जोड़े; Markdown और दोनों SVG पुनः-fetch जाँच के बाद सत्यापित |
 | 144 — Universal Distributed Systems | सत्यापित | 3 स्थानीय SVG चित्र संदर्भित; तीनों फ़ाइलें fetch करके जाँची गईं |
 | 145 — Universal Edge Computing | सत्यापित | 2 स्थानीय SVG चित्र संदर्भित; दोनों फ़ाइलें commit के बाद fetch करके जाँची गईं |
 
@@ -62,3 +62,11 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - Overview SVG: `assets/diagrams/part-145-edge-computing-overview.svg` — blob SHA `97b8df332d92af35c9b4d33abe0cbee2c4419c68`.
 - Edge-vs-cloud SVG: `assets/diagrams/part-145-edge-vs-cloud.svg` — blob SHA `7d7311287bb73e379886a8d1653128904d00f189`.
 - दोनों relative Markdown image paths को पढ़ा गया और संबंधित SVG files repository से दोबारा fetch हुईं।
+
+
+### Part 141 visual verification
+
+- Markdown: `parts/PART-141.md` — updated to embed two local SVG diagrams.
+- Workflow diagram: `assets/diagrams/part-141-automation-workflow.svg`.
+- Human-approval diagram: `assets/diagrams/part-141-human-approval.svg`.
+- Relative paths and asset existence were verified by fetching the Markdown and both SVG files from GitHub.
