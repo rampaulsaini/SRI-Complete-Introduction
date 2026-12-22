@@ -271,3 +271,16 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - SVG चित्र लेख में repository-relative Markdown path से एम्बेड है।
 - यह नया व्याख्यात्मक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI robotics/ROS deployment का प्रमाण नहीं।
 - भाग 1–159 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
+
+
+## Part 160 — Autonomous Vehicles, Intelligent Transportation and Navigation — 22 दिसंबर 2026
+
+| फ़ाइल | स्थिति |
+|---|---|
+| parts/PART-160.md | जोड़ी गई; GitHub से पुनः-fetch करके सत्यापन किया जाना है |
+| assets/diagrams/part-160-autonomous-vehicles-intelligent-transport.svg | जोड़ा गया; GitHub से पुनः-fetch करके सत्यापन किया जाना है |
+
+- लेख में automation levels, vehicle architecture, sensors, perception, localization, HD maps, prediction, planning, control, ITS, V2X, functional safety, SOTIF, cybersecurity, privacy, human factors और validation शामिल हैं।
+- SVG चित्र लेख में repository-relative Markdown path से एम्बेड है।
+- यह नया व्याख्यात्मक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI autonomous vehicle या transport deployment का प्रमाण नहीं।
+- भाग 1–160 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
