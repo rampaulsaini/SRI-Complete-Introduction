@@ -43,6 +43,7 @@
 - [भाग 141 — सार्वभौमिक स्वचालन विज्ञान](parts/PART-141.md)
 - [भाग 144 — सार्वभौमिक वितरित प्रणालियाँ](parts/PART-144.md)
 - [भाग 145 — सार्वभौमिक एज कंप्यूटिंग](parts/PART-145.md)
+- [भाग 146 — सार्वभौमिक साइबर सुरक्षा विज्ञान](parts/PART-146.md)
 
 इन भागों के व्याख्यात्मक SVG चित्र लेख के भीतर एम्बेड हैं। प्रत्येक भाग की वास्तविक दृश्य स्थिति [ARCHIVE-STATUS.md](ARCHIVE-STATUS.md) में दर्ज है। certificate/licence/authority दस्तावेज़ों की सूची के लिए [AUTHORITY-DOCUMENT-REGISTER.md](AUTHORITY-DOCUMENT-REGISTER.md) देखें।
 
