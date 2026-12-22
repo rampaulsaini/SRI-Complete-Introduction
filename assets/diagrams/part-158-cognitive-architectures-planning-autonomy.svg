@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">संज्ञानात्मक आर्किटेक्चर, योजना और स्वायत्त निर्णय</title><desc id="desc">पर्यावरण से अनुभूति, स्मृति, लक्ष्य और योजना तक, फिर सीमित कार्रवाई, प्रतिक्रिया और मानव निगरानी का चक्र।</desc>
+<defs><style>text{font-family:Arial,sans-serif;fill:#172033}.h{font-size:30px;font-weight:700}.b{font-size:22px;font-weight:700}.s{font-size:18px}.n{font-size:16px}.bx{stroke:#52657d;stroke-width:2}.blue{fill:#e7f0ff;stroke:#3769a8}.green{fill:#e6f5ed;stroke:#36815d}.gold{fill:#fff3d8;stroke:#a77922}.purple{fill:#f0eaff;stroke:#7454a8}.gray{fill:#f3f6fa;stroke:#65758b}.arr{stroke:#52657d;stroke-width:3;fill:none;marker-end:url(#m)}</style><marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L0 6L9 3z" fill="#52657d"/></marker></defs>
+<rect x="15" y="15" width="1170" height="770" rx="24" fill="#fff" stroke="#c8d1dc" stroke-width="2"/>
+<text x="600" y="58" text-anchor="middle" class="h">संज्ञानात्मक प्रणाली: अनुभव से नियंत्रित कार्रवाई तक</text>
+<text x="600" y="91" text-anchor="middle" class="s">Perception • Memory • Goals • Planning • Action • Feedback</text>
+<rect x="55" y="145" width="180" height="115" rx="15" class="bx gray"/><text x="145" y="184" text-anchor="middle" class="b">पर्यावरण</text><text x="145" y="218" text-anchor="middle" class="s">स्थिति • संकेत</text>
+<rect x="285" y="145" width="180" height="115" rx="15" class="bx blue"/><text x="375" y="184" text-anchor="middle" class="b">अनुभूति</text><text x="375" y="218" text-anchor="middle" class="s">Perception</text>
+<rect x="515" y="145" width="180" height="115" rx="15" class="bx purple"/><text x="605" y="184" text-anchor="middle" class="b">स्मृति</text><text x="605" y="218" text-anchor="middle" class="s">Memory</text>
+<rect x="745" y="145" width="180" height="115" rx="15" class="bx gold"/><text x="835" y="184" text-anchor="middle" class="b">लक्ष्य</text><text x="835" y="218" text-anchor="middle" class="s">Goals</text>
+<rect x="975" y="145" width="180" height="115" rx="15" class="bx green"/><text x="1065" y="184" text-anchor="middle" class="b">योजना</text><text x="1065" y="218" text-anchor="middle" class="s">Planning</text>
+<path d="M235 202H280M465 202H510M695 202H740M925 202H970" class="arr"/>
+<rect x="340" y="360" width="235" height="130" rx="16" class="bx blue"/><text x="457" y="400" text-anchor="middle" class="b">निर्णय चयन</text><text x="457" y="438" text-anchor="middle" class="s">विकल्प • लागत • जोखिम</text><text x="457" y="465" text-anchor="middle" class="n">नीति और सीमाएँ</text>
+<rect x="665" y="360" width="235" height="130" rx="16" class="bx green"/><text x="782" y="400" text-anchor="middle" class="b">नियंत्रित कार्रवाई</text><text x="782" y="438" text-anchor="middle" class="s">अनुमति • निष्पादन</text><text x="782" y="465" text-anchor="middle" class="n">सीमित अधिकार</text>
+<path d="M1065 260V315H457V355M575 425H660" class="arr"/>
+<rect x="945" y="360" width="200" height="130" rx="16" class="bx gold"/><text x="1045" y="400" text-anchor="middle" class="b">प्रतिक्रिया</text><text x="1045" y="438" text-anchor="middle" class="s">परिणाम • त्रुटि</text><text x="1045" y="465" text-anchor="middle" class="n">नई स्थिति</text>
+<path d="M900 425H940M1045 490V550H605V495" class="arr"/>
+<rect x="115" y="585" width="970" height="120" rx="18" class="bx purple"/><text x="600" y="628" text-anchor="middle" class="b">मानव पर्यवेक्षण और सुरक्षा-परत</text><text x="600" y="665" text-anchor="middle" class="s">स्पष्ट अधिकार • अनुमोदन • रोक/रद्द • ऑडिट • गोपनीयता • आपातकालीन नियंत्रण</text>
+<path d="M782 490V565" class="arr"/>
+<text x="600" y="750" text-anchor="middle" class="n">स्वायत्तता का स्तर जोखिम, अधिकार और सत्यापित क्षमता के अनुसार सीमित हो।</text>
+</svg>
