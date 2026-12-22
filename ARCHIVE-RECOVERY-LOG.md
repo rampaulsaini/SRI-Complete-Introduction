@@ -49,3 +49,14 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - Added these findings as source references and explicit limitations in `AUTHORITY-DOCUMENT-REGISTER.md` (commit `0560d691f79768ed37f6cbf0aaab4b93cfaa11bb`). No generated certificate, private document, legal authority record or source file was copied into this archive.
 - The new archive's root `LICENSE` remains MIT. No licence change was made. Proprietary SRI documents must not be copied into this public repository until the rights holder resolves the licence scope and approves the public copy.
 - No Heart View implementation, Automission schedule/runtime, main SRI website, production service, deployment or payment system was changed.
+
+
+## चित्र-सहित श्रृंखला मानक और भाग 144–145 — 22 दिसंबर 2026
+
+- भाग 144 की `parts/PART-144.md` फ़ाइल सत्यापित की गई। उसमें तीन स्थानीय SVG चित्रों के relative paths हैं; तीनों referenced SVG files repository से fetch की गईं।
+- भाग 145 के लिए `parts/PART-145.md` तथा दो SVG diagrams `assets/diagrams/part-145-edge-computing-overview.svg` और `assets/diagrams/part-145-edge-vs-cloud.svg` जोड़े गए।
+- `VISUAL-STANDARD.md` बनाया गया: हर भाग में विषयानुसार overview visual, उपयोगी supporting diagrams, हिन्दी alt text/captions, local repository paths और post-commit verification की अपेक्षा।
+- README में visual standard और नए भागों की स्थिति का संदर्भ जोड़ा गया।
+- SERIES-INDEX में 116–145 जोड़े गए। जिन भागों की फ़ाइल सत्यापित नहीं है उन्हें `NOT_YET_ARCHIVED` रखा गया; 141, 144 और 145 को उपलब्ध Markdown transcription के रूप में दर्ज किया गया।
+- भाग 1–112 के मूल पाठ की अनुपलब्धता यथावत है। नए चित्रों को ऐतिहासिक मूल चित्र नहीं कहा गया।
+- भाग 142 और 143 की फ़ाइलें इस जाँच में नहीं मिलीं। भाग 1–155 का पूर्ण संरक्षण या दृश्य पूर्णता दावा नहीं किया जाता।
