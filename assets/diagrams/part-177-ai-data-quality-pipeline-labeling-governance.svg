@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+<title id="title">AI डेटा गुणवत्ता और पाइपलाइन शासन</title>
+<desc id="desc">डेटा स्रोत और अनुमति से ingestion, validation, cleaning, labeling, versioned datasets और model training/evaluation तक का प्रवाह। हर चरण पर privacy, lineage, access control, audit और monitoring लागू हैं।</desc>
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3Z" fill="#496b8a"/></marker><style>
+.bg{fill:#f4f7fb}.panel{fill:#fff;stroke:#9eb2c6;stroke-width:2}.blue{fill:#e9f1fb;stroke:#527da7;stroke-width:2}.purple{fill:#f0ebfa;stroke:#8067a8;stroke-width:2}.green{fill:#eaf4ed;stroke:#5e896a;stroke-width:2}.gold{fill:#fff3df;stroke:#b18a42;stroke-width:2}.line{fill:none;stroke:#496b8a;stroke-width:3;marker-end:url(#arr)}.dash{stroke-dasharray:8 7}.h{font:700 27px sans-serif;fill:#19344e}.sh{font:700 18px sans-serif;fill:#203e59}.t{font:15px sans-serif;fill:#34516b}.s{font:13px sans-serif;fill:#49647b}</style></defs>
+<rect class="bg" width="1200" height="780" rx="24"/>
+<text x="600" y="48" text-anchor="middle" class="h">AI डेटा गुणवत्ता: स्रोत से विश्वसनीय dataset तक</text>
+<rect x="40" y="80" width="1120" height="390" rx="20" class="panel"/>
+<text x="70" y="115" class="sh">डेटा पाइपलाइन के चरण</text>
+<rect x="65" y="155" width="175" height="110" rx="14" class="blue"/><text x="152" y="190" text-anchor="middle" class="sh">स्रोत और अधिकार</text><text x="152" y="220" text-anchor="middle" class="t">Provenance</text><text x="152" y="243" text-anchor="middle" class="s">Purpose • Permission</text>
+<rect x="280" y="155" width="175" height="110" rx="14" class="blue"/><text x="367" y="190" text-anchor="middle" class="sh">Ingestion</text><text x="367" y="220" text-anchor="middle" class="t">Schema • Integrity</text><text x="367" y="243" text-anchor="middle" class="s">Quarantine • Source</text>
+<rect x="495" y="155" width="175" height="110" rx="14" class="gold"/><text x="582" y="190" text-anchor="middle" class="sh">Validation</text><text x="582" y="220" text-anchor="middle" class="t">Missing • Duplicate</text><text x="582" y="243" text-anchor="middle" class="s">Range • Consistency</text>
+<rect x="710" y="155" width="175" height="110" rx="14" class="purple"/><text x="797" y="190" text-anchor="middle" class="sh">Cleaning / Labeling</text><text x="797" y="220" text-anchor="middle" class="t">Guidelines • Review</text><text x="797" y="243" text-anchor="middle" class="s">Agreement • Adjudication</text>
+<rect x="925" y="155" width="175" height="110" rx="14" class="green"/><text x="1012" y="190" text-anchor="middle" class="sh">Dataset Versions</text><text x="1012" y="220" text-anchor="middle" class="t">Lineage • Data cards</text><text x="1012" y="243" text-anchor="middle" class="s">Train • Eval snapshots</text>
+<path d="M240 210 H270 M455 210 H485 M670 210 H700 M885 210 H915" class="line"/>
+<rect x="220" y="335" width="310" height="95" rx="14" class="blue"/><text x="375" y="370" text-anchor="middle" class="sh">Model Training</text><text x="375" y="400" text-anchor="middle" class="t">Approved training data • Reproducible runs</text>
+<rect x="670" y="335" width="310" height="95" rx="14" class="green"/><text x="825" y="370" text-anchor="middle" class="sh">Evaluation और Monitoring</text><text x="825" y="400" text-anchor="middle" class="t">Held-out data • Drift • Quality evidence</text>
+<path d="M1012 265 V300 H375 V325 M530 382 H660" class="line"/>
+<rect x="40" y="505" width="1120" height="220" rx="20" class="panel"/>
+<text x="70" y="540" class="sh">हर चरण पर लागू शासन और नियंत्रण</text>
+<rect x="70" y="575" width="235" height="95" rx="13" class="gold"/><text x="187" y="612" text-anchor="middle" class="sh">गोपनीयता</text><text x="187" y="640" text-anchor="middle" class="t">Minimize • Retain • Delete</text>
+<rect x="340" y="575" width="235" height="95" rx="13" class="blue"/><text x="457" y="612" text-anchor="middle" class="sh">Traceability</text><text x="457" y="640" text-anchor="middle" class="t">Versions • Audit trail</text>
+<rect x="610" y="575" width="235" height="95" rx="13" class="purple"/><text x="727" y="612" text-anchor="middle" class="sh">समीक्षा</text><text x="727" y="640" text-anchor="middle" class="t">Experts • Label quality</text>
+<rect x="880" y="575" width="235" height="95" rx="13" class="green"/><text x="997" y="612" text-anchor="middle" class="sh">सुरक्षा और निगरानी</text><text x="997" y="640" text-anchor="middle" class="t">Access • Alerts • Recovery</text>
+<path d="M600 470 V495" class="line dash"/>
+<text x="600" y="705" text-anchor="middle" class="s">डेटा की गुणवत्ता उपयोग के उद्देश्य, जोखिम और प्रमाण के आधार पर तय होती है।</text>
+</svg>
