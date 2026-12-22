@@ -96,3 +96,12 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 | 115 | Universal Political Science | 1 स्थानीय SVG चित्र; Markdown और SVG पुनः-fetch सत्यापित |
 
 ये चित्र मौजूदा normalized transcription में व्याख्यात्मक शिक्षण-सहायता के रूप में जोड़े गए हैं; इन्हें ऐतिहासिक मूल चित्र नहीं कहा गया है।
+
+
+## Part 147 — Universal Cryptography Science
+
+| फ़ाइल | स्थिति |
+|---|---|
+| `parts/PART-147.md` | commit किया गया; पुनः-fetch सत्यापन लंबित |
+| `assets/diagrams/part-147-encryption-decryption.svg` | commit किया गया |
+
