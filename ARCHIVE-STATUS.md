@@ -457,3 +457,16 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - यह नया शैक्षिक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI AI Management System, स्वतंत्र मॉडल ऑडिट सेवा, प्रमाणित अनुपालन या ग्राहक-तैनात स्वायत्त AI प्रणाली का प्रमाण नहीं।
 - भाग 1–173 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
 - लेख, SVG, index, README, archive status और recovery log को GitHub से पुनः-fetch करके जाँचा गया; सभी नौ सत्यापन जाँच सफल रहीं।
+
+## Part 174 — AI Safety Engineering, Privacy-Enhancing Technologies, Secure Model Operations and Responsible AI Infrastructure — 22 दिसंबर 2026
+
+| फ़ाइल | स्थिति |
+|---|---|
+| parts/PART-174.md | GitHub से पुनः-fetch करके सत्यापित; blob SHA `fd4b613196a113458b36df20915e927af4b7b314` |
+| assets/diagrams/part-174-ai-safety-privacy-secure-ops.svg | GitHub से पुनः-fetch करके सत्यापित; blob SHA `a37024927e9c56e4766e994269202e9f89cdd7cd` |
+
+- लेख में AI threat modeling, prompt injection के रक्षात्मक नियंत्रण, least privilege, supply-chain सुरक्षा, PETs, differential privacy, federated learning, सुरक्षित मॉडल संचालन, क्लाउड/कंटेनर सुरक्षा, परीक्षण, incident response और संबंधित मानक शामिल हैं।
+- SVG चित्र लेख में repository-relative Markdown path से एम्बेड है।
+- यह नया शैक्षिक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI सुरक्षित AI अवसंरचना, प्रमाणित गोपनीयता सेवा, स्वतंत्र red-team सुविधा या production model registry का प्रमाण नहीं।
+- भाग 1–174 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
+- अंतिम post-commit सत्यापन अभी जारी है।
