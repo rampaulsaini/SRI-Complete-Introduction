@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+<title id="title">डिजिटल पहचान, प्रमाणीकरण और अनुमति निर्धारण</title>
+<desc id="desc">पहचान पंजीकरण से प्रमाणीकरण, फिर नीति आधारित अनुमति और संरक्षित संसाधन तक पहुँच का प्रवाह।</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eff6ff"/><stop offset="1" stop-color="#f5f3ff"/></linearGradient>
+  <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M1 1 L10 6 L1 11" fill="none" stroke="#475569" stroke-width="2"/></marker>
+  <style>
+    .h{font:700 30px sans-serif;fill:#0f172a}.sub{font:18px sans-serif;fill:#334155}
+    .box{fill:#fff;stroke:#64748b;stroke-width:2.5;rx:20}
+    .t{font:700 23px sans-serif;fill:#0f172a}.d{font:17px sans-serif;fill:#334155}
+    .line{stroke:#475569;stroke-width:4;fill:none;marker-end:url(#arrow)}
+    .note{font:16px sans-serif;fill:#475569}
+  </style>
+</defs>
+<rect width="1200" height="680" rx="28" fill="url(#bg)"/>
+<text x="600" y="58" text-anchor="middle" class="h">डिजिटल पहचान से सुरक्षित पहुँच तक</text>
+<text x="600" y="91" text-anchor="middle" class="sub">Identity → Authentication → Authorization → Resource</text>
+
+<rect x="55" y="190" width="235" height="220" class="box"/>
+<circle cx="172" cy="250" r="34" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<circle cx="172" cy="239" r="11" fill="#2563eb"/><path d="M148 278 Q172 250 196 278" fill="none" stroke="#2563eb" stroke-width="8" stroke-linecap="round"/>
+<text x="172" y="320" text-anchor="middle" class="t">पहचान</text>
+<text x="172" y="350" text-anchor="middle" class="d">कौन है?</text>
+<text x="172" y="377" text-anchor="middle" class="d">खाता • ID • गुण</text>
+
+<path d="M292 300 H350" class="line"/>
+<rect x="360" y="190" width="235" height="220" class="box"/>
+<circle cx="477" cy="250" r="34" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<path d="M461 250 L473 262 L495 237" fill="none" stroke="#15803d" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="477" y="320" text-anchor="middle" class="t">प्रमाणीकरण</text>
+<text x="477" y="350" text-anchor="middle" class="d">क्या प्रमाण सही है?</text>
+<text x="477" y="377" text-anchor="middle" class="d">पासकी • MFA • कुंजी</text>
+
+<path d="M597 300 H655" class="line"/>
+<rect x="665" y="190" width="235" height="220" class="box"/>
+<circle cx="782" cy="250" r="34" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<path d="M782 226 L803 235 V252 Q803 269 782 280 Q761 269 761 252 V235 Z" fill="none" stroke="#b45309" stroke-width="5"/>
+<text x="782" y="320" text-anchor="middle" class="t">अनुमति</text>
+<text x="782" y="350" text-anchor="middle" class="d">क्या कर सकता है?</text>
+<text x="782" y="377" text-anchor="middle" class="d">भूमिका • नीति • अधिकार</text>
+
+<path d="M902 300 H960" class="line"/>
+<rect x="970" y="190" width="175" height="220" class="box"/>
+<rect x="1030" y="226" width="55" height="45" rx="7" fill="#ede9fe" stroke="#7c3aed" stroke-width="3"/>
+<path d="M1042 226 V215 Q1057 193 1073 215 V226" fill="none" stroke="#7c3aed" stroke-width="5"/>
+<text x="1057" y="320" text-anchor="middle" class="t">संसाधन</text>
+<text x="1057" y="350" text-anchor="middle" class="d">स्वीकृत पहुँच</text>
+<text x="1057" y="377" text-anchor="middle" class="d">डेटा • सेवा • API</text>
+
+<rect x="110" y="475" width="980" height="105" rx="18" fill="#fff" stroke="#94a3b8" stroke-width="2"/>
+<text x="600" y="515" text-anchor="middle" class="t">सुरक्षा की अतिरिक्त परतें</text>
+<text x="600" y="550" text-anchor="middle" class="d">न्यूनतम अधिकार • Session expiry • Audit log • खाता पुनर्प्राप्ति • गोपनीयता</text>
+<text x="600" y="635" text-anchor="middle" class="note">व्याख्यात्मक मॉडल — किसी विशेष उत्पाद या सक्रिय SRI deployment का प्रमाण नहीं</text>
+</svg>
