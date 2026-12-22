@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">विनिर्माण एवं गुणवत्ता अभियांत्रिकी का जीवनचक्र</title>
+<desc id="desc">आवश्यकता और डिज़ाइन से सामग्री, उत्पादन, गुणवत्ता जाँच, पैकेजिंग, वितरण और ग्राहक प्रतिक्रिया तक का चक्र; नीचे सुरक्षा, डेटा, रखरखाव और सततता के सहायक आधार।</desc>
+<defs><style>
+text{font-family:Arial,'Noto Sans Devanagari',sans-serif;fill:#172b4d}.head{font-size:30px;font-weight:700}.sub{font-size:20px}.node{fill:#eef4ff;stroke:#4263a5;stroke-width:3}.support{fill:#eef8f1;stroke:#39835b;stroke-width:3}.arrow{stroke:#526b91;stroke-width:4;fill:none;marker-end:url(#arr)}.small{font-size:18px}
+</style><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6" fill="#526b91"/></marker></defs>
+<rect width="1200" height="760" rx="26" fill="#fbfcff"/>
+<text x="600" y="55" text-anchor="middle" class="head">विनिर्माण से ग्राहक तक: नियंत्रित उत्पादन चक्र</text>
+<g>
+<rect class="node" x="55" y="130" width="235" height="115" rx="18"/><text x="172" y="175" text-anchor="middle" class="head">1. आवश्यकता</text><text x="172" y="210" text-anchor="middle" class="sub">ग्राहक / उपयोग</text>
+<rect class="node" x="350" y="130" width="235" height="115" rx="18"/><text x="467" y="175" text-anchor="middle" class="head">2. डिज़ाइन</text><text x="467" y="210" text-anchor="middle" class="sub">मानक / विनिर्देश</text>
+<rect class="node" x="645" y="130" width="235" height="115" rx="18"/><text x="762" y="175" text-anchor="middle" class="head">3. तैयारी</text><text x="762" y="210" text-anchor="middle" class="sub">सामग्री / योजना</text>
+<rect class="node" x="940" y="130" width="205" height="115" rx="18"/><text x="1042" y="175" text-anchor="middle" class="head">4. उत्पादन</text><text x="1042" y="210" text-anchor="middle" class="sub">प्रक्रिया / मशीन</text>
+<path class="arrow" d="M290 187 H345"/><path class="arrow" d="M585 187 H640"/><path class="arrow" d="M880 187 H935"/>
+<rect class="node" x="940" y="365" width="205" height="115" rx="18"/><text x="1042" y="410" text-anchor="middle" class="head">5. गुणवत्ता</text><text x="1042" y="445" text-anchor="middle" class="sub">परीक्षण / स्वीकृति</text>
+<rect class="node" x="645" y="365" width="235" height="115" rx="18"/><text x="762" y="410" text-anchor="middle" class="head">6. पैकेजिंग</text><text x="762" y="445" text-anchor="middle" class="sub">पहचान / संरक्षण</text>
+<rect class="node" x="350" y="365" width="235" height="115" rx="18"/><text x="467" y="410" text-anchor="middle" class="head">7. वितरण</text><text x="467" y="445" text-anchor="middle" class="sub">लॉजिस्टिक्स / डिलीवरी</text>
+<rect class="node" x="55" y="365" width="235" height="115" rx="18"/><text x="172" y="410" text-anchor="middle" class="head">8. प्रतिक्रिया</text><text x="172" y="445" text-anchor="middle" class="sub">सेवा / सुधार</text>
+<path class="arrow" d="M1042 245 V360"/><path class="arrow" d="M940 422 H885"/><path class="arrow" d="M645 422 H590"/><path class="arrow" d="M350 422 H295"/>
+<path class="arrow" d="M172 365 V285 H172 V250"/>
+</g>
+<rect class="support" x="90" y="565" width="1020" height="115" rx="20"/>
+<text x="600" y="610" text-anchor="middle" class="head">हर चरण के नीचे चलने वाले साझा नियंत्रण</text>
+<text x="600" y="650" text-anchor="middle" class="sub">सुरक्षा • गुणवत्ता डेटा • रखरखाव • कौशल • साइबर सुरक्षा • ऊर्जा एवं पर्यावरणीय सततता</text>
+</svg>
