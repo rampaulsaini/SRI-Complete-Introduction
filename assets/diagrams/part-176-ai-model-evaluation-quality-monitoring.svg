@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">AI मॉडल मूल्यांकन और निरंतर गुणवत्ता निगरानी</title>
+<desc id="desc">आवश्यकताओं और मूल्यांकन डेटा से परीक्षण, मेट्रिक्स, मानव समीक्षा और रिलीज़ गेट तक का प्रवाह; तैनाती के बाद drift, प्रदर्शन और सुरक्षा की निगरानी तथा feedback और rollback का चक्र।</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3Z" fill="#496b8a"/></marker><style>
+.bg{fill:#f4f7fb}.card{fill:#fff;stroke:#9db1c5;stroke-width:2}.blue{fill:#e9f1fb;stroke:#527da7;stroke-width:2}.purple{fill:#f0ebfa;stroke:#8067a8;stroke-width:2}.green{fill:#eaf4ed;stroke:#5e8a6a;stroke-width:2}.gold{fill:#fff4df;stroke:#b28a42;stroke-width:2}.line{fill:none;stroke:#496b8a;stroke-width:3;marker-end:url(#arrow)}.dash{stroke-dasharray:8 7}.head{font:700 28px sans-serif;fill:#18334d}.sub{font:700 19px sans-serif;fill:#203e59}.txt{font:16px sans-serif;fill:#34516c}.sm{font:14px sans-serif;fill:#49647c}</style></defs>
+<rect width="1200" height="760" rx="24" class="bg"/>
+<text x="600" y="48" text-anchor="middle" class="head">AI मॉडल मूल्यांकन से निरंतर निगरानी तक</text>
+<rect x="40" y="78" width="1120" height="275" rx="20" class="card"/>
+<text x="70" y="112" class="sub">तैनाती से पहले: मूल्यांकन और रिलीज़ निर्णय</text>
+<rect x="70" y="150" width="190" height="115" rx="14" class="blue"/>
+<text x="165" y="184" text-anchor="middle" class="sub">आवश्यकताएँ</text><text x="165" y="213" text-anchor="middle" class="txt">उद्देश्य • जोखिम</text><text x="165" y="239" text-anchor="middle" class="sm">सफलता मानदंड</text>
+<rect x="315" y="150" width="190" height="115" rx="14" class="blue"/>
+<text x="410" y="184" text-anchor="middle" class="sub">मूल्यांकन डेटा</text><text x="410" y="213" text-anchor="middle" class="txt">Coverage • Labels</text><text x="410" y="239" text-anchor="middle" class="sm">Leakage जाँच</text>
+<rect x="560" y="150" width="190" height="115" rx="14" class="purple"/>
+<text x="655" y="184" text-anchor="middle" class="sub">मॉडल परीक्षण</text><text x="655" y="213" text-anchor="middle" class="txt">Metrics • Robustness</text><text x="655" y="239" text-anchor="middle" class="sm">Safety • Fairness</text>
+<rect x="805" y="150" width="145" height="115" rx="14" class="gold"/>
+<text x="877" y="184" text-anchor="middle" class="sub">मानव समीक्षा</text><text x="877" y="213" text-anchor="middle" class="txt">Rubric</text><text x="877" y="239" text-anchor="middle" class="sm">Evidence</text>
+<rect x="995" y="150" width="135" height="115" rx="14" class="green"/>
+<text x="1062" y="184" text-anchor="middle" class="sub">Release</text><text x="1062" y="213" text-anchor="middle" class="txt">Gate</text><text x="1062" y="239" text-anchor="middle" class="sm">Approve / Hold</text>
+<path d="M260 208 H305 M505 208 H550 M750 208 H795 M950 208 H985" class="line"/>
+<rect x="40" y="390" width="1120" height="300" rx="20" class="card"/>
+<text x="70" y="425" class="sub">तैनाती के बाद: संचालन, निगरानी और सुधार</text>
+<rect x="85" y="470" width="210" height="110" rx="14" class="green"/>
+<text x="190" y="504" text-anchor="middle" class="sub">AI सेवा</text><text x="190" y="534" text-anchor="middle" class="txt">Requests • Outputs</text><text x="190" y="557" text-anchor="middle" class="sm">Versioned system</text>
+<rect x="365" y="470" width="220" height="110" rx="14" class="blue"/>
+<text x="475" y="504" text-anchor="middle" class="sub">निरंतर निगरानी</text><text x="475" y="534" text-anchor="middle" class="txt">Latency • Errors</text><text x="475" y="557" text-anchor="middle" class="sm">Drift • Safety • Cost</text>
+<rect x="655" y="470" width="210" height="110" rx="14" class="gold"/>
+<text x="760" y="504" text-anchor="middle" class="sub">जाँच और समीक्षा</text><text x="760" y="534" text-anchor="middle" class="txt">Alerts • Sampling</text><text x="760" y="557" text-anchor="middle" class="sm">Human assessment</text>
+<rect x="935" y="470" width="190" height="110" rx="14" class="purple"/>
+<text x="1030" y="504" text-anchor="middle" class="sub">सुधार निर्णय</text><text x="1030" y="534" text-anchor="middle" class="txt">Fix • Rollback</text><text x="1030" y="557" text-anchor="middle" class="sm">Re-evaluate</text>
+<path d="M295 525 H355 M585 525 H645 M865 525 H925" class="line"/>
+<path d="M1030 580 V625 H475 V590" class="line dash"/>
+<text x="750" y="650" text-anchor="middle" class="sm">Feedback और नए प्रमाण अगले मूल्यांकन चक्र को सूचित करते हैं</text>
+<path d="M1062 265 V365 H190 V460" class="line dash"/>
+<text x="600" y="730" text-anchor="middle" class="sm">सभी चरणों में: गोपनीयता • सुरक्षा • जवाबदेही • दस्तावेज़ीकरण</text>
+</svg>
