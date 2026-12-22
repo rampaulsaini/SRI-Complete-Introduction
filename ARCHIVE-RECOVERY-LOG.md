@@ -401,3 +401,12 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - This is a new explanatory composition, not a recovered original transcript and not evidence of an active SRI data pipeline, audited dataset or certified governance system.
 - No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
 - Post-commit verification completed on 22 December 2026: re-fetched the article, SVG, index, README, archive status and recovery log from GitHub; all nine checks passed (article title, relative SVG path, SVG root, accessible SVG title/description, index row, README link, incomplete-archive notice, archive-status entry and recovery-log entry). Article blob SHA: `15c07afc270404077ba0344de32b608d38f27690`; SVG blob SHA: `ad1f27058098f383532d68243f9acb959f79cf64`. The final verification record was committed and re-fetched.
+
+## Part 178 — AI Model Training Strategies, Fine-tuning, Transfer Learning and Model Optimization — 22 दिसंबर 2026
+
+- Added `parts/PART-178.md` as a new Hindi educational composition covering learning paradigms, training pipeline, optimization, transfer learning, fine-tuning, PEFT, reproducibility, evaluation, privacy and deployment considerations.
+- Added `assets/diagrams/part-178-ai-training-finetuning-transfer-learning.svg` with accessible title/description and embedded it using a repository-relative Markdown image path.
+- Added Part 178 to `SERIES-INDEX.csv` and linked it from README; updated the incomplete-archive notice to Parts 1–178.
+- This is a new explanatory composition, not a recovered original transcript and not evidence of an active SRI training cluster, trained model, fine-tuning pipeline or production deployment.
+- No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
+- Final post-commit verification is pending.
