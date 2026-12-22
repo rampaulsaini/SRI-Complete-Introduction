@@ -616,3 +616,18 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 
 
 - अंतिम GitHub पुनः-fetch: 22 दिसंबर 2026। Article, SVG, index, README, Archive Status और Recovery Log की सभी नौ जाँचें प्रारंभिक अंतिम-जाँच में सफल रहीं। Article blob SHA: `bd828d9e6f0a136ea69f9660379029dc61810bfd`; SVG blob SHA: `b80ec9229f3598551f143460153aefd66a9c3343`. Index blob SHA: `8f30a4cdd8c1e8ee637b2d8e182dc94f7f120191`; README blob SHA: `64f67e5e0eb88e5e3acab16238f6de07ce42a6ab`. इस स्थिति-प्रविष्टि और Recovery Log के अंतिम update के बाद सभी छह फ़ाइलें फिर से fetch करके जाँची जाएँगी।
+
+
+## Part 185 — AI Agent Observability, Tracing, Logging, Monitoring and Performance Optimization — 23 दिसंबर 2026
+
+| फ़ाइल | स्थिति |
+|---|---|
+| parts/PART-185.md | नया शैक्षिक लेख; अंतिम GitHub blob SHA अंतिम सत्यापन के बाद दर्ज होगा |
+| assets/diagrams/part-185-ai-agent-observability-tracing-monitoring.svg | नया accessible SVG चित्र; अंतिम GitHub blob SHA अंतिम सत्यापन के बाद दर्ज होगा |
+
+- लेख monitoring और observability का अंतर, logs, metrics, distributed traces, spans, structured logging, latency percentiles, AI task-quality metrics, sampling, SLI/SLO/SLA, bottleneck analysis, cost optimization, incident response और telemetry privacy समझाता है।
+- SVG चित्र लेख में repository-relative Markdown path से एम्बेड है; उसमें accessible title और description मौजूद हैं।
+- यह नया शैक्षिक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI production tracing platform, centralized log service, metrics backend, alerting system या AI performance dashboard का प्रमाण नहीं।
+- भाग 1–185 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
+- कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+- प्रारंभिक GitHub लेख और SVG commit हो चुके हैं। छह फ़ाइलों का अंतिम पुनः-fetch और नौ जाँचें अभी शेष हैं।
