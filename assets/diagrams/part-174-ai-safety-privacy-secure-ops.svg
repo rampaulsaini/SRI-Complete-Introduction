@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+<title id="title">AI सुरक्षा, गोपनीयता और सुरक्षित मॉडल संचालन</title>
+<desc id="desc">डेटा और मॉडल स्रोत से सुरक्षित विकास, गोपनीयता-संरक्षण तकनीकें, नियंत्रित टूल और तैनाती, निरंतर निगरानी तथा घटना प्रतिक्रिया तक AI सुरक्षा की परतें। मानव शासन और जवाबदेही सभी चरणों पर लागू हैं।</desc>
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3Z" fill="#456b91"/></marker>
+<style>
+.bg{fill:#f5f8fc}.panel{fill:#fff;stroke:#9db2c7;stroke-width:2}.data{fill:#e8f1fb;stroke:#4776a2;stroke-width:2}.privacy{fill:#edf6ef;stroke:#548768;stroke-width:2}.secure{fill:#f0ecfa;stroke:#8067a8;stroke-width:2}.human{fill:#fff3d9;stroke:#b48732;stroke-width:2}.incident{fill:#f8e9e9;stroke:#a85d5d;stroke-width:2}.line{stroke:#456b91;stroke-width:3;fill:none;marker-end:url(#arr)}.dash{stroke-dasharray:8 7}.h1{font:700 28px sans-serif;fill:#18324d}.h2{font:700 19px sans-serif;fill:#18324d}.p{font:16px sans-serif;fill:#29445e}.small{font:14px sans-serif;fill:#38536d}
+</style></defs>
+<rect class="bg" width="1200" height="780" rx="24"/>
+<text x="600" y="48" text-anchor="middle" class="h1">AI सुरक्षा और गोपनीयता: सुरक्षित संचालन की परतें</text>
+<rect x="45" y="80" width="1110" height="510" rx="22" class="panel"/>
+<text x="75" y="115" class="h2">डेटा से संचालन तक सुरक्षा नियंत्रण</text>
+<rect x="80" y="155" width="230" height="105" rx="15" class="data"/>
+<text x="195" y="190" text-anchor="middle" class="h2">डेटा और मॉडल</text><text x="195" y="220" text-anchor="middle" class="p">स्रोत • अधिकार • संस्करण</text><text x="195" y="242" text-anchor="middle" class="small">Provenance / Registry</text>
+<rect x="360" y="155" width="230" height="105" rx="15" class="privacy"/>
+<text x="475" y="190" text-anchor="middle" class="h2">गोपनीयता PETs</text><text x="475" y="220" text-anchor="middle" class="p">Minimize • DP • Encryption</text><text x="475" y="242" text-anchor="middle" class="small">जोखिम के अनुसार चयन</text>
+<rect x="640" y="155" width="230" height="105" rx="15" class="secure"/>
+<text x="755" y="190" text-anchor="middle" class="h2">सुरक्षित विकास</text><text x="755" y="220" text-anchor="middle" class="p">Threat Model • Testing</text><text x="755" y="242" text-anchor="middle" class="small">Least Privilege</text>
+<rect x="920" y="155" width="230" height="105" rx="15" class="secure"/>
+<text x="1035" y="190" text-anchor="middle" class="h2">नियंत्रित तैनाती</text><text x="1035" y="220" text-anchor="middle" class="p">Release • Rollback</text><text x="1035" y="242" text-anchor="middle" class="small">सीमित टूल अधिकार</text>
+<path d="M310 207 H350" class="line"/><path d="M590 207 H630" class="line"/><path d="M870 207 H910" class="line"/>
+<rect x="220" y="345" width="330" height="105" rx="15" class="data"/>
+<text x="385" y="380" text-anchor="middle" class="h2">निरंतर निगरानी</text><text x="385" y="410" text-anchor="middle" class="p">Drift • Logs • Alerts</text><text x="385" y="432" text-anchor="middle" class="small">सुरक्षा और गुणवत्ता संकेत</text>
+<rect x="650" y="345" width="330" height="105" rx="15" class="incident"/>
+<text x="815" y="380" text-anchor="middle" class="h2">घटना प्रतिक्रिया</text><text x="815" y="410" text-anchor="middle" class="p">Contain • Investigate • Recover</text><text x="815" y="432" text-anchor="middle" class="small">Rollback • सुधार • पुनःपरीक्षण</text>
+<path d="M1035 260 V300 H385 V335" class="line"/>
+<path d="M550 397 H640" class="line"/>
+<path d="M815 345 V300 H195 V270" class="line dash"/>
+<rect x="145" y="500" width="910" height="65" rx="14" class="human"/>
+<text x="600" y="528" text-anchor="middle" class="h2">सभी चरणों में मानव शासन और जवाबदेही</text>
+<text x="600" y="552" text-anchor="middle" class="p">पहचान • अनुमति • समीक्षा • आपात रोक • ऑडिट</text>
+<path d="M600 450 V490" class="line"/>
+<rect x="45" y="625" width="1110" height="105" rx="18" class="panel"/>
+<text x="600" y="660" text-anchor="middle" class="h2">मुख्य सिद्धांत</text>
+<text x="600" y="690" text-anchor="middle" class="p">न्यूनतम डेटा • न्यूनतम अधिकार • सत्यापित घटक • सुरक्षित परिवर्तन</text>
+<text x="600" y="714" text-anchor="middle" class="p">निरंतर परीक्षण • स्पष्ट जवाबदेही • प्रमाण-आधारित सुधार</text>
+<path d="M600 590 V615" class="line dash"/>
+</svg>
