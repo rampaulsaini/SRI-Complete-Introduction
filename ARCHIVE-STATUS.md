@@ -395,10 +395,11 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 
 | फ़ाइल | स्थिति |
 |---|---|
-| parts/PART-169.md | जोड़ी गई; post-commit re-fetch सत्यापन लंबित |
-| assets/diagrams/part-169-industrial-robotics-machine-vision.svg | जोड़ा गया; post-commit re-fetch सत्यापन लंबित |
+| parts/PART-169.md | GitHub से पुनः-fetch करके सत्यापित; blob SHA `14f08efdb3e954e9d1640523e01f03a278b2668a` |
+| assets/diagrams/part-169-industrial-robotics-machine-vision.svg | GitHub से पुनः-fetch करके सत्यापित; blob SHA `0942954f12e15db6496faab8c0bce9b2602eb2a8` |
 
 - लेख में औद्योगिक रोबोट के प्रकार, गति और निर्देशांक, end effectors, कैमरा/लेंस/प्रकाश, मशीन विज़न, छवि विश्लेषण, AI निरीक्षण, गुणवत्ता माप, रोबोट-विज़न एकीकरण, मानव–रोबोट सहयोग, सुरक्षा, डिजिटल ट्विन, डेटा शासन और जीवनचक्र लागत शामिल हैं।
 - SVG चित्र लेख में repository-relative Markdown path से एम्बेड है।
 - यह नया शैक्षिक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI रोबोटिक उत्पादन सुविधा, मशीन विज़न लाइन, निरीक्षण प्रयोगशाला या प्रमाणन का प्रमाण नहीं।
 - भाग 1–169 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
+- लेख, SVG, index, README, archive status और recovery log को GitHub से पुनः-fetch करके जाँचा गया; सभी नौ सत्यापन जाँच सफल रहीं।
