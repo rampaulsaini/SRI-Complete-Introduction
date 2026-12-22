@@ -409,8 +409,8 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 
 | फ़ाइल | स्थिति |
 |---|---|
-| parts/PART-170.md | जोड़ी गई; पुनः-fetch सत्यापन लंबित |
-| assets/diagrams/part-170-iiot-smart-factory-digital-twin.svg | जोड़ा गया; पुनः-fetch सत्यापन लंबित |
+| parts/PART-170.md | GitHub से पुनः-fetch करके सत्यापित; blob SHA `c05c1920e95d2d0eb3e4c966c2e297bd8e14cc22` |
+| assets/diagrams/part-170-iiot-smart-factory-digital-twin.svg | GitHub से पुनः-fetch करके सत्यापित; blob SHA `89256f32bb035ed93d7be171692180129a74e92c` |
 
 - लेख में IIoT architecture, sensors, industrial protocols, edge/cloud, digital twin, predictive maintenance, OEE, energy, data governance, OT security, resilience, human oversight और standards शामिल हैं।
 - SVG चित्र लेख में repository-relative Markdown path से एम्बेड है।
