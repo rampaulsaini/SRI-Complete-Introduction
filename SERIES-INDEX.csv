@@ -49,20 +49,20 @@ part,title,status,file
 048,"Title/source pending recovery",SOURCE_NOT_RECOVERED,parts/PART-048.md
 049,"Title/source pending recovery",SOURCE_NOT_RECOVERED,parts/PART-049.md
 050,"Title/source pending recovery",SOURCE_NOT_RECOVERED,parts/PART-050.md
-051,"Data Warehousing, BI, Data Analytics and Revenue Intelligence",SOURCE_LOCATED_NOT_RETRIEVED,parts/PART-051.md
-052,"AI Governance and Responsible AI",SOURCE_LOCATED_NOT_RETRIEVED,parts/PART-052.md
-053,"Blockchain and Decentralized Trust",SOURCE_LOCATED_NOT_RETRIEVED,parts/PART-053.md
-054,"IoT and Intelligent Infrastructure",SOURCE_LOCATED_NOT_RETRIEVED,parts/PART-054.md
-055,"Robotics and Intelligent Automation",SOURCE_LOCATED_NOT_RETRIEVED,parts/PART-055.md
+051,"Title pending recovery",SOURCE_LOCATED_NOT_RETRIEVED,parts/PART-051.md
+052,"Title pending recovery",SOURCE_LOCATED_NOT_RETRIEVED,parts/PART-052.md
+053,"Title pending recovery",SOURCE_LOCATED_NOT_RETRIEVED,parts/PART-053.md
+054,"Title pending recovery",SOURCE_LOCATED_NOT_RETRIEVED,parts/PART-054.md
+055,"Title pending recovery",SOURCE_LOCATED_NOT_RETRIEVED,parts/PART-055.md
 056,"Title/source pending recovery",SOURCE_NOT_RECOVERED,parts/PART-056.md
 057,"Title/source pending recovery",SOURCE_NOT_RECOVERED,parts/PART-057.md
 058,"Title/source pending recovery",SOURCE_NOT_RECOVERED,parts/PART-058.md
 059,"Title/source pending recovery",SOURCE_NOT_RECOVERED,parts/PART-059.md
-060,"Space Technology and Satellite Systems",SOURCE_LOCATED_NOT_RETRIEVED,parts/PART-060.md
-061,"Biotechnology and Bioinformatics",SOURCE_LOCATED_NOT_RETRIEVED,parts/PART-061.md
-062,"Nanotechnology and Advanced Materials",SOURCE_LOCATED_NOT_RETRIEVED,parts/PART-062.md
-063,"Advanced Manufacturing and Smart Factories",SOURCE_LOCATED_NOT_RETRIEVED,parts/PART-063.md
-064,"Energy Engineering and Renewable Energy",SOURCE_LOCATED_NOT_RETRIEVED,parts/PART-064.md
+060,"Title pending recovery",SOURCE_LOCATED_NOT_RETRIEVED,parts/PART-060.md
+061,"Title pending recovery",SOURCE_LOCATED_NOT_RETRIEVED,parts/PART-061.md
+062,"Title pending recovery",SOURCE_LOCATED_NOT_RETRIEVED,parts/PART-062.md
+063,"Title pending recovery",SOURCE_LOCATED_NOT_RETRIEVED,parts/PART-063.md
+064,"Title pending recovery",SOURCE_LOCATED_NOT_RETRIEVED,parts/PART-064.md
 065,"Title/source pending recovery",SOURCE_NOT_RECOVERED,parts/PART-065.md
 066,"Title/source pending recovery",SOURCE_NOT_RECOVERED,parts/PART-066.md
 067,"Title/source pending recovery",SOURCE_NOT_RECOVERED,parts/PART-067.md
@@ -111,6 +111,6 @@ part,title,status,file
 110,"Universal Communication Science",SOURCE_LOCATED_NOT_RETRIEVED,parts/PART-110.md
 111,"Universal Psychology",SOURCE_LOCATED_NOT_RETRIEVED,parts/PART-111.md
 112,"Universal Linguistics",SOURCE_LOCATED_NOT_RETRIEVED,parts/PART-112.md
-113,"Universal Education Science",ORIGINAL_TEXT_PRESERVED,parts/PART-113.md
-114,"Universal Economics",ORIGINAL_TEXT_PRESERVED,parts/PART-114.md
-115,"Universal Political Science",ORIGINAL_TEXT_PRESERVED,parts/PART-115.md
+113,"Universal Education Science",NORMALIZED_TRANSCRIPTION,parts/PART-113.md
+114,"Universal Economics",NORMALIZED_TRANSCRIPTION,parts/PART-114.md
+115,"Universal Political Science",NORMALIZED_TRANSCRIPTION,parts/PART-115.md
