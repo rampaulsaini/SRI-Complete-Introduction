@@ -149,3 +149,8 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - चित्र लेख में repository-relative path से एम्बेड है।
 - यह नया व्याख्यात्मक शैक्षिक लेख है, किसी पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI डेटा-संरक्षण प्रणाली का प्रमाण नहीं।
 - भाग 1–150 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
+
+- Markdown blob SHA: `bb8aefe911817b4033c3ea778640d6ec2d4229b7`.
+- SVG blob SHA: `c162e10171c6694f064264c584b7380e32ae7efe`.
+- Index blob SHA: `aadfe258ff8d80ade8569c15e118382cf3ba470f`.
+- README blob SHA: `bca740211a09dae01afadf97226d1927d18ef02a`.
