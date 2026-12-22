@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="t d">
+<title id="t">ऊर्जा उत्पादन, भंडारण और स्मार्ट ग्रिड का प्रवाह</title>
+<desc id="d">सौर, पवन, जल, तापीय और परमाणु स्रोत विद्युत उत्पादन में योगदान देते हैं। विद्युत शक्ति रूपांतरण, संचरण और वितरण से उपभोक्ताओं तक पहुँचती है। बैटरी, पम्प्ड हाइड्रो, हाइड्रोजन और तापीय भंडारण तथा स्मार्ट ग्रिड नियंत्रण प्रणाली विश्वसनीयता और संतुलन में सहायता करते हैं।</desc>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6Z" fill="#456b8a"/></marker></defs>
+<rect width="1200" height="760" rx="24" fill="#f5f8fb"/>
+<text x="600" y="48" text-anchor="middle" font-size="30" font-family="sans-serif" font-weight="bold" fill="#17324d">ऊर्जा प्रणाली : स्रोत से उपयोग तक</text>
+<g font-family="sans-serif" text-anchor="middle" font-size="20" fill="#17324d" stroke="#52718b" stroke-width="2">
+<rect x="40" y="100" width="250" height="230" rx="18" fill="#e8f3ff"/>
+<text x="165" y="135" stroke="none" font-weight="bold">ऊर्जा स्रोत</text>
+<text x="165" y="178" stroke="none">सौर • पवन • जल</text><text x="165" y="215" stroke="none">तापीय • परमाणु</text><text x="165" y="252" stroke="none">भू-तापीय • समुद्री</text><text x="165" y="292" stroke="none" font-size="16">नवीकरणीय / गैर-नवीकरणीय</text>
+<rect x="360" y="100" width="220" height="230" rx="18" fill="#e9f7ed"/>
+<text x="470" y="140" stroke="none" font-weight="bold">उत्पादन</text><text x="470" y="185" stroke="none">जनरेटर</text><text x="470" y="225" stroke="none">इन्वर्टर</text><text x="470" y="265" stroke="none">पावर इलेक्ट्रॉनिक्स</text>
+<rect x="650" y="100" width="220" height="230" rx="18" fill="#fff4df"/>
+<text x="760" y="140" stroke="none" font-weight="bold">ग्रिड</text><text x="760" y="185" stroke="none">ट्रांसफॉर्मर</text><text x="760" y="225" stroke="none">संचरण / HVDC</text><text x="760" y="265" stroke="none">वितरण सबस्टेशन</text>
+<rect x="940" y="100" width="220" height="230" rx="18" fill="#f2eaff"/>
+<text x="1050" y="140" stroke="none" font-weight="bold">उपयोगकर्ता</text><text x="1050" y="185" stroke="none">घर • उद्योग</text><text x="1050" y="225" stroke="none">अस्पताल • परिवहन</text><text x="1050" y="265" stroke="none">व्यावसायिक भवन</text>
+</g>
+<g stroke="#456b8a" stroke-width="4" fill="none" marker-end="url(#a)"><path d="M290 215 H350"/><path d="M580 215 H640"/><path d="M870 215 H930"/></g>
+<rect x="260" y="420" width="680" height="130" rx="20" fill="#e9f5f5" stroke="#4b8585" stroke-width="2"/>
+<text x="600" y="458" text-anchor="middle" font-size="23" font-family="sans-serif" font-weight="bold" fill="#17324d">ऊर्जा भंडारण</text>
+<g font-family="sans-serif" text-anchor="middle" font-size="18" fill="#17324d"><text x="370" y="505">बैटरी / BMS</text><text x="530" y="505">पम्प्ड हाइड्रो</text><text x="700" y="505">हाइड्रोजन</text><text x="850" y="505">तापीय / फ्लायव्हील</text></g>
+<path d="M470 330 V410 M760 330 V410 M1050 330 V390 H940 V475" stroke="#456b8a" stroke-width="3" fill="none" marker-end="url(#a)"/>
+<rect x="260" y="610" width="680" height="100" rx="18" fill="#17324d"/>
+<text x="600" y="650" text-anchor="middle" font-family="sans-serif" font-size="23" font-weight="bold" fill="#fff">स्मार्ट ग्रिड नियंत्रण और सुरक्षा</text>
+<text x="600" y="682" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#fff">सेंसर • स्मार्ट मीटर • SCADA • पूर्वानुमान • सुरक्षा • मांग-प्रतिक्रिया</text>
+<path d="M600 550 V600" stroke="#456b8a" stroke-width="3" marker-end="url(#a)"/>
+</svg>
