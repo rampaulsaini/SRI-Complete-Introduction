@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">AI एजेंट सुरक्षा, अनुमति सीमाएँ और शासन</title>
+<desc id="desc">चित्र में उपयोगकर्ता अनुरोध से शुरू होकर एजेंट योजना, policy gateway, मानव स्वीकृति, sandbox में tool execution, audit और monitoring तक की सुरक्षा-परतें दिखाई गई हैं।</desc>
+<defs>
+  <style>
+    .bg{fill:#f7f8fc}.panel{fill:#fff;stroke:#24324a;stroke-width:2}.blue{fill:#e8f1ff;stroke:#2456a6;stroke-width:2}.gold{fill:#fff4d6;stroke:#946200;stroke-width:2}.green{fill:#e7f6ed;stroke:#287a48;stroke-width:2}.red{fill:#ffeded;stroke:#a33b3b;stroke-width:2}.txt{font: bold 22px sans-serif;fill:#17243a}.sub{font:18px sans-serif;fill:#26364f}.small{font:16px sans-serif;fill:#26364f}.line{stroke:#34445f;stroke-width:3;fill:none;marker-end:url(#arrow)}.dash{stroke:#946200;stroke-width:2.5;stroke-dasharray:8 7;fill:none}
+  </style>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6 Z" fill="#34445f"/></marker>
+</defs>
+<rect class="bg" width="1200" height="760" rx="24"/>
+<text x="600" y="48" text-anchor="middle" class="txt" font-size="30">AI Agent Security &amp; Governance</text>
+<rect x="55" y="95" width="230" height="105" rx="16" class="blue"/>
+<text x="170" y="135" text-anchor="middle" class="txt">अनुरोध / डेटा</text><text x="170" y="166" text-anchor="middle" class="sub">विश्वास-स्तर जाँचें</text>
+<rect x="355" y="95" width="230" height="105" rx="16" class="blue"/>
+<text x="470" y="135" text-anchor="middle" class="txt">AI एजेंट</text><text x="470" y="166" text-anchor="middle" class="sub">योजना / प्रस्ताव</text>
+<rect x="655" y="95" width="230" height="105" rx="16" class="gold"/>
+<text x="770" y="135" text-anchor="middle" class="txt">Policy Gateway</text><text x="770" y="166" text-anchor="middle" class="sub">पहचान • अनुमति • सीमा</text>
+<path class="line" d="M285 147 H350"/><path class="line" d="M585 147 H650"/>
+<rect x="935" y="95" width="210" height="105" rx="16" class="gold"/>
+<text x="1040" y="135" text-anchor="middle" class="txt">मानव स्वीकृति</text><text x="1040" y="166" text-anchor="middle" class="sub">उच्च प्रभाव पर</text>
+<path class="line" d="M885 147 H930"/>
+<rect x="350" y="285" width="500" height="180" rx="20" class="green"/>
+<text x="600" y="325" text-anchor="middle" class="txt">Sandbox / Isolated Execution</text>
+<rect x="385" y="355" width="190" height="75" rx="12" class="panel"/>
+<text x="480" y="385" text-anchor="middle" class="sub">सीमित Tool</text><text x="480" y="411" text-anchor="middle" class="small">Schema + Allowlist</text>
+<rect x="625" y="355" width="190" height="75" rx="12" class="panel"/>
+<text x="720" y="385" text-anchor="middle" class="sub">Resource Limits</text><text x="720" y="411" text-anchor="middle" class="small">Network / Filesystem</text>
+<path class="line" d="M770 200 V245 H600 V280"/>
+<path class="line" d="M1040 200 V245 H850 V375"/>
+<path class="line" d="M600 465 V520"/>
+<rect x="350" y="525" width="500" height="105" rx="16" class="blue"/>
+<text x="600" y="565" text-anchor="middle" class="txt">Audit Log + Monitoring</text><text x="600" y="598" text-anchor="middle" class="sub">किसने • क्या • कब • किस अनुमति से</text>
+<rect x="55" y="525" width="230" height="105" rx="16" class="red"/>
+<text x="170" y="565" text-anchor="middle" class="txt">रोकें / वापस लें</text><text x="170" y="598" text-anchor="middle" class="sub">Revocation • Recovery</text>
+<path class="line" d="M350 578 H290"/>
+<rect x="935" y="525" width="210" height="105" rx="16" class="gold"/>
+<text x="1040" y="565" text-anchor="middle" class="txt">Governance</text><text x="1040" y="598" text-anchor="middle" class="sub">Owner • Review • Policy</text>
+<path class="line" d="M850 578 H930"/>
+<path class="dash" d="M470 200 V250 H350"/>
+<text x="600" y="700" text-anchor="middle" class="small">मूल नियम: न्यूनतम अधिकार • अलग निष्पादन • स्पष्ट स्वीकृति • सत्यापन योग्य रिकॉर्ड</text>
+</svg>
