@@ -105,3 +105,7 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 | `parts/PART-147.md` | commit किया गया; पुनः-fetch सत्यापन लंबित |
 | `assets/diagrams/part-147-encryption-decryption.svg` | commit किया गया |
 
+
+- Markdown blob SHA: `6c927264e0863dc6f857f6ceabcb6e738787ea40`.
+- SVG blob SHA: `fff60816e145df5539803355377d5d059e3a6e0d`.
+- Markdown में एम्बेड किया गया relative image path `../assets/diagrams/part-147-encryption-decryption.svg` है; संबंधित SVG फ़ाइल GitHub से सफलतापूर्वक पुनः-fetch हुई।
