@@ -261,3 +261,13 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - This is a new explanatory composition, not a recovered original transcript and not evidence of a live SRI environmental monitoring network, climate service, EIA consultancy or certified environmental product.
 - No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
 - Post-commit re-fetch verification is pending.
+
+
+## Part 164 — Agricultural Science, Food Systems, Soil Health and Water-Smart Farming — 22 दिसंबर 2026
+
+- Added `parts/PART-164.md` as a new Hindi educational composition covering farming systems, soil health, nutrients, conservation, irrigation, watershed management, crop and seed science, IPM, climate-smart agriculture, biodiversity, livestock, precision agriculture, post-harvest handling, food security and agricultural economics.
+- Added `assets/diagrams/part-164-agriculture-food-systems.svg` and embedded it with a repository-relative Markdown image path.
+- Added Part 164 to `SERIES-INDEX.csv` and linked it from README; the incomplete-archive notice remains explicit.
+- This is a new explanatory composition, not a recovered original transcript and not evidence of a live SRI agricultural service, laboratory, sensor network or AI agriculture product.
+- No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
+- Post-commit re-fetch verification is pending.
