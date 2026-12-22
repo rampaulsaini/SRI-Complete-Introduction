@@ -266,7 +266,9 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - Added Part 163 to `SERIES-INDEX.csv` and linked it from README; the incomplete-archive notice remains explicit.
 - This is a new explanatory composition, not a recovered original transcript and not evidence of a live SRI environmental monitoring network, climate service, EIA consultancy or certified environmental product.
 - No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
-- Post-commit re-fetch verification is pending.
+- Re-fetched all six repository files after commit; all nine verification checks passed (article title, relative SVG path, SVG root, accessible SVG title/description, index row, README link, incomplete-archive notice, archive-status entry and recovery-log entry).
+- Verified article blob SHA: `14f08efdb3e954e9d1640523e01f03a278b2668a`.
+- Verified SVG blob SHA: `0942954f12e15db6496faab8c0bce9b2602eb2a8`.
 
 
 ## Part 164 — Agricultural Science, Food Systems, Soil Health and Water-Smart Farming — 22 दिसंबर 2026
