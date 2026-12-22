@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">AI Agent Reliability Engineering और Disaster Recovery</title>
+  <desc id="desc">आरेख में agent workflow के चार स्तर दिखाए गए हैं: पहचान और रोकथाम, विफलता सीमित करना, टिकाऊ स्थिति व backup, और परीक्षण सहित सुरक्षित बहाली।</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f9fc}.head{font:700 30px sans-serif;fill:#14233b}.sub{font:16px sans-serif;fill:#43536b}
+      .box{fill:#fff;stroke:#71839c;stroke-width:2;rx:18}.blue{fill:#e8f1ff;stroke:#4778b8}.green{fill:#e8f6ef;stroke:#438b67}.amber{fill:#fff4df;stroke:#b88432}.purple{fill:#f1eaff;stroke:#8060ad}
+      .label{font:700 19px sans-serif;fill:#172b45}.body{font:15px sans-serif;fill:#34465f}.arrow{stroke:#506782;stroke-width:3;fill:none;marker-end:url(#arr)}
+      .foot{font:14px sans-serif;fill:#526176}
+    </style>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6 Z" fill="#506782"/></marker>
+  </defs>
+  <rect class="bg" width="1200" height="760" rx="24"/>
+  <text class="head" x="600" y="54" text-anchor="middle">AI Agent Reliability &amp; Disaster Recovery</text>
+  <text class="sub" x="600" y="82" text-anchor="middle">विफलता पहचानें • प्रभाव सीमित करें • स्थिति सुरक्षित रखें • प्रमाणित बहाली करें</text>
+
+  <rect class="box blue" x="70" y="130" width="470" height="170"/>
+  <text class="label" x="305" y="166" text-anchor="middle">1. पहचान और रोकथाम</text>
+  <text class="body" x="105" y="204">• Dependency / failure-domain map</text>
+  <text class="body" x="105" y="232">• Timeout, bounded retry, backoff + jitter</text>
+  <text class="body" x="105" y="260">• Input validation, least privilege</text>
+
+  <rect class="box amber" x="660" y="130" width="470" height="170"/>
+  <text class="label" x="895" y="166" text-anchor="middle">2. विफलता का प्रभाव सीमित करें</text>
+  <text class="body" x="695" y="204">• Circuit breaker और bulkhead</text>
+  <text class="body" x="695" y="232">• Graceful degradation / safe fallback</text>
+  <text class="body" x="695" y="260">• Idempotency और duplicate रोकथाम</text>
+
+  <path class="arrow" d="M540 215 H650"/>
+  <path class="arrow" d="M895 300 V350"/>
+
+  <rect class="box purple" x="660" y="360" width="470" height="170"/>
+  <text class="label" x="895" y="396" text-anchor="middle">3. स्थिति और डेटा सुरक्षित रखें</text>
+  <text class="body" x="695" y="434">• Durable queue और checkpoints</text>
+  <text class="body" x="695" y="462">• Backup, encryption, integrity checks</text>
+  <text class="body" x="695" y="490">• RTO / RPO और replica health</text>
+
+  <rect class="box green" x="70" y="360" width="470" height="170"/>
+  <text class="label" x="305" y="396" text-anchor="middle">4. नियंत्रित बहाली</text>
+  <text class="body" x="105" y="434">• Failover / restore rehearsal</text>
+  <text class="body" x="105" y="462">• Incident response और safe rollback</text>
+  <text class="body" x="105" y="490">• Reconciliation और post-recovery checks</text>
+  <path class="arrow" d="M660 445 H550"/>
+
+  <rect class="box" x="220" y="590" width="760" height="105"/>
+  <text class="label" x="600" y="626" text-anchor="middle">सतत आश्वासन और सीख</text>
+  <text class="body" x="600" y="658" text-anchor="middle">SLI / SLO • fault-injection tests • runbooks • audit evidence • सुधार</text>
+  <path class="arrow" d="M305 530 V580"/>
+  <path class="arrow" d="M895 530 V580"/>
+
+  <text class="foot" x="600" y="730" text-anchor="middle">चित्र शैक्षिक रूपरेखा है; यह SRI में किसी सक्रिय production व्यवस्था का प्रमाण नहीं।</text>
+</svg>
