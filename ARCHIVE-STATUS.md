@@ -284,3 +284,16 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - SVG चित्र लेख में repository-relative Markdown path से एम्बेड है।
 - यह नया व्याख्यात्मक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI autonomous vehicle या transport deployment का प्रमाण नहीं।
 - भाग 1–160 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
+
+
+## Part 161 — Aerospace, Aviation Systems and Space Engineering — 22 दिसंबर 2026
+
+| फ़ाइल | स्थिति |
+|---|---|
+| parts/PART-161.md | जोड़ी गई; post-commit re-fetch सत्यापन लंबित |
+| assets/diagrams/part-161-aerospace-aviation-space-engineering.svg | जोड़ा गया; post-commit re-fetch सत्यापन लंबित |
+
+- लेख में aerodynamics, flight forces, aircraft structure/control, propulsion, aviation operations, rockets, orbital mechanics, satellites, spacecraft subsystems, space navigation, mission lifecycle, testing, safety और ethics शामिल हैं।
+- SVG चित्र लेख में repository-relative Markdown path से एम्बेड है।
+- यह नया शैक्षिक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और SRI के किसी सक्रिय विमान, रॉकेट, उपग्रह या प्रमाणित एयरोस्पेस उत्पाद का प्रमाण नहीं।
+- भाग 1–161 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
