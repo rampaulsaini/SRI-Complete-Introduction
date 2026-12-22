@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">डेटा विश्लेषिकी, सांख्यिकी और निर्णय विज्ञान</title>
+<desc id="desc">कच्चे डेटा से प्रश्न, मापन, सांख्यिकीय विश्लेषण, अनिश्चितता और निर्णय तक जाने वाली प्रक्रिया; नीचे गुणवत्ता, नैतिकता और सत्यापन की आधारशिला।</desc>
+<defs><style>
+text{font-family:Arial,'Noto Sans Devanagari',sans-serif;fill:#172033}
+.head{font-size:30px;font-weight:700}.sub{font-size:20px}.small{font-size:17px}.tiny{font-size:15px}
+.card{fill:#f4f7fb;stroke:#50627a;stroke-width:2}.blue{fill:#e5efff;stroke:#3769a8}.gold{fill:#fff3d6;stroke:#a77922}.green{fill:#e5f5ed;stroke:#36815d}.purple{fill:#f0eaff;stroke:#7454a8}
+.arrow{stroke:#52657d;stroke-width:3;fill:none;marker-end:url(#arr)}
+</style><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#52657d"/></marker></defs>
+<rect x="18" y="18" width="1164" height="724" rx="24" fill="#fff" stroke="#c8d1dc" stroke-width="2"/>
+<text x="600" y="66" text-anchor="middle" class="head">डेटा से प्रमाणित निर्णय तक</text>
+<text x="600" y="100" text-anchor="middle" class="sub">Data Analytics • Statistics • Decision Science</text>
+<rect x="55" y="155" width="190" height="120" rx="16" class="card"/>
+<text x="150" y="194" text-anchor="middle" class="head">1. प्रश्न</text><text x="150" y="229" text-anchor="middle" class="small">किस निर्णय में</text><text x="150" y="253" text-anchor="middle" class="small">सहायता चाहिए?</text>
+<rect x="285" y="155" width="190" height="120" rx="16" class="blue"/>
+<text x="380" y="194" text-anchor="middle" class="head">2. डेटा</text><text x="380" y="229" text-anchor="middle" class="small">स्रोत • नमूना</text><text x="380" y="253" text-anchor="middle" class="small">गुणवत्ता • परिभाषा</text>
+<rect x="515" y="155" width="190" height="120" rx="16" class="purple"/>
+<text x="610" y="194" text-anchor="middle" class="head">3. मापन</text><text x="610" y="229" text-anchor="middle" class="small">चर • पैमाना</text><text x="610" y="253" text-anchor="middle" class="small">सारांश • दृश्य</text>
+<rect x="745" y="155" width="190" height="120" rx="16" class="gold"/>
+<text x="840" y="194" text-anchor="middle" class="head">4. विश्लेषण</text><text x="840" y="229" text-anchor="middle" class="small">अनुमान • परीक्षण</text><text x="840" y="253" text-anchor="middle" class="small">मॉडल • पूर्वानुमान</text>
+<rect x="975" y="155" width="170" height="120" rx="16" class="green"/>
+<text x="1060" y="194" text-anchor="middle" class="head">5. निर्णय</text><text x="1060" y="229" text-anchor="middle" class="small">विकल्प • जोखिम</text><text x="1060" y="253" text-anchor="middle" class="small">कार्रवाई • समीक्षा</text>
+<path d="M245 215 H280 M475 215 H510 M705 215 H740 M935 215 H970" class="arrow"/>
+<rect x="85" y="340" width="320" height="165" rx="18" class="blue"/>
+<text x="245" y="379" text-anchor="middle" class="head">सांख्यिकीय आधार</text>
+<text x="115" y="418" class="small">• जनसंख्या और नमूना</text><text x="115" y="448" class="small">• संभावना और वितरण</text><text x="115" y="478" class="small">• अंतराल और प्रभाव आकार</text>
+<rect x="440" y="340" width="320" height="165" rx="18" class="purple"/>
+<text x="600" y="379" text-anchor="middle" class="head">विश्लेषण के प्रकार</text>
+<text x="470" y="418" class="small">• वर्णनात्मक: क्या हुआ?</text><text x="470" y="448" class="small">• निदानात्मक: क्यों हुआ?</text><text x="470" y="478" class="small">• पूर्वानुमान / निर्देशात्मक</text>
+<rect x="795" y="340" width="320" height="165" rx="18" class="gold"/>
+<text x="955" y="379" text-anchor="middle" class="head">निर्णय का आधार</text>
+<text x="825" y="418" class="small">• अपेक्षित लाभ और लागत</text><text x="825" y="448" class="small">• जोखिम और अनिश्चितता</text><text x="825" y="478" class="small">• संवेदनशीलता और विकल्प</text>
+<path d="M600 275 V315 H245 V335 M600 315 V335 M600 315 H955 V335" class="arrow"/>
+<rect x="95" y="570" width="1010" height="112" rx="18" class="green"/>
+<text x="600" y="610" text-anchor="middle" class="head">हर चरण के नीचे अनिवार्य सुरक्षा-आधार</text>
+<text x="600" y="648" text-anchor="middle" class="sub">गुणवत्ता • गोपनीयता • निष्पक्षता • पुनरुत्पादकता • मानवीय समीक्षा • स्पष्ट सीमाएँ</text>
+<path d="M1060 275 V540 H600 V565" class="arrow"/>
+<text x="600" y="715" text-anchor="middle" class="tiny">सहसंबंध अपने आप कारण नहीं; मॉडल का अनुमान अपने आप सत्य नहीं।</text>
+</svg>
