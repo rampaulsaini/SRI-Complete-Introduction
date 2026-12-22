@@ -566,3 +566,17 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 
 
 - अंतिम GitHub पुनः-fetch: 22 दिसंबर 2026। Article, SVG, index, README, Archive Status और Recovery Log की सभी नौ जाँच सफल रहीं। Article blob SHA: `611f09a500fc246436f85917ec1142db234ce114`; SVG blob SHA: `18af708f8e849781793fde4a11357af11f9a0d44`. अंतिम Recovery Log update के बाद सभी छह फ़ाइलें फिर से fetch करके जाँची गईं।
+
+
+## Part 182 — AI Agent Security, Permission Boundaries, Sandboxing and Autonomous System Governance — 22 दिसंबर 2026
+
+| फ़ाइल | स्थिति |
+|---|---|
+| parts/PART-182.md | नया शैक्षिक लेख; अंतिम SHA सत्यापन नीचे दर्ज होगा |
+| assets/diagrams/part-182-ai-agent-security-governance.svg | सुलभ title/desc वाला मूल SVG; अंतिम SHA सत्यापन नीचे दर्ज होगा |
+
+- लेख threat modeling, least privilege, permission/trust boundaries, sandbox isolation, tool gateway, human approval, prompt injection, privacy, audit, autonomy levels, multi-agent security, testing, incident response और governance समझाता है।
+- SVG चित्र लेख में repository-relative Markdown path से एम्बेड है।
+- यह नया शैक्षिक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI agent, sandbox, permission gateway, security audit, certification या production control का प्रमाण नहीं।
+- भाग 1–182 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
+- कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
