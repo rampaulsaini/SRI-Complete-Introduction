@@ -222,7 +222,9 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - Added Part 160 to SERIES-INDEX.csv and linked it from README.
 - This is a new explanatory composition, not a recovered original transcript and not evidence of a live SRI autonomous vehicle or transport deployment.
 - No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
-- Post-commit re-fetch verification is pending.
+- Re-fetched the article, SVG, index, README, archive status and recovery log from GitHub. Confirmed the article title, relative SVG path, SVG root/title/description, index row, README link and explicit incomplete-archive notice; all nine checks passed.
+- Article blob SHA: `ad033dfab81d64c20fd47c70adf5e583928981b1`.
+- SVG blob SHA: `6d91dbdbbbafb0e38cc8bec4169a9c5bef8f35fb`.
 
 
 ### Part 160 post-commit verification — 22 दिसंबर 2026
