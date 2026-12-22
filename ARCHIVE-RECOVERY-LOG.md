@@ -419,3 +419,12 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - This is a new explanatory composition, not a recovered original transcript and not evidence of an active SRI inference server, deployed model, API, model-hosting service or production operation.
 - No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
 - Post-commit verification completed on 22 December 2026: the article, SVG, index row, README link and incomplete-archive notice, Archive Status entry, and Recovery Log entry were re-fetched from GitHub; all nine validation checks passed. Article blob SHA: `0ea3ed788cb723a264f4f84b67622b332222b681`; SVG blob SHA: `77423b5aa634259e7bd9a82f34035b6fdf9ef635`. The final recovery-log update was then committed and re-fetched.
+
+## Part 180 — AI Applications, Retrieval-Augmented Generation (RAG), Vector Databases and Enterprise Knowledge Systems — 22 दिसंबर 2026
+
+- Added `parts/PART-180.md` as a new Hindi educational composition covering RAG architecture, embeddings, ingestion, chunking, vector search, hybrid retrieval, reranking, citations, access control, privacy, evaluation, prompt injection, freshness, operations and readiness checks.
+- Added `assets/diagrams/part-180-rag-vector-databases-enterprise-knowledge.svg` with accessible title/description and embedded it using a repository-relative Markdown image path.
+- Added Part 180 to `SERIES-INDEX.csv` and linked it from README; updated the incomplete-archive notice to Parts 1–180.
+- This is a new explanatory composition, not a recovered original transcript and not evidence of an active SRI RAG pipeline, vector database, enterprise knowledge portal, customer use or production operation.
+- No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
+- Initial post-commit verification is pending the final metadata refresh and six-file re-fetch.
