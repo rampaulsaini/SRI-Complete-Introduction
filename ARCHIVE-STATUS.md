@@ -232,3 +232,16 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - SVG चित्र Markdown में repository-relative path से एम्बेड है।
 - यह नया व्याख्यात्मक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI AI/ML deployment का प्रमाण नहीं।
 - भाग 1–156 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
+
+
+## Part 157 — Knowledge Representation, Reasoning Systems and Expert Systems — 22 दिसंबर 2026
+
+| फ़ाइल | स्थिति |
+|---|---|
+| parts/PART-157.md | जोड़ी गई; GitHub से पुनः-fetch करके सत्यापन किया जाना है |
+| assets/diagrams/part-157-knowledge-representation-expert-systems.svg | जोड़ा गया; GitHub से पुनः-fetch करके सत्यापन किया जाना है |
+
+- लेख में ज्ञान प्रतिनिधित्व, taxonomy/ontology, semantic networks, knowledge graphs, logic, rule chaining, deductive/inductive/abductive/probabilistic reasoning, Bayesian और fuzzy logic, expert systems, planning, CSP, neuro-symbolic AI, explainability तथा सुरक्षा शामिल हैं।
+- SVG चित्र लेख में repository-relative Markdown path से एम्बेड है।
+- यह नया व्याख्यात्मक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI knowledge graph या expert-system deployment का प्रमाण नहीं।
+- भाग 1–157 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
