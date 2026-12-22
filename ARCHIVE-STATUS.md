@@ -563,4 +563,6 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - SVG चित्र लेख में repository-relative Markdown path से एम्बेड है; उसमें accessible `title` और `desc` मौजूद हैं।
 - यह नया शैक्षिक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI agent, connected tool, autonomous workflow या production service का प्रमाण नहीं।
 - भाग 1–181 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
-- अंतिम छह-फ़ाइल पुनः-fetch और नौ-बिंदु सत्यापन पूरा होने के बाद अंतिम स्थिति यहाँ दर्ज की जाएगी।
+
+
+- अंतिम GitHub पुनः-fetch: 22 दिसंबर 2026। Article, SVG, index, README, Archive Status और Recovery Log की सभी नौ जाँच सफल रहीं। Article blob SHA: `611f09a500fc246436f85917ec1142db234ce114`; SVG blob SHA: `18af708f8e849781793fde4a11357af11f9a0d44`. अंतिम Recovery Log update के बाद सभी छह फ़ाइलें फिर से fetch करके जाँची गईं।
