@@ -514,11 +514,11 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 
 | फ़ाइल | स्थिति |
 |---|---|
-| parts/PART-178.md | प्रारंभिक commit के बाद SHA दर्ज किया जाएगा |
-| assets/diagrams/part-178-ai-training-finetuning-transfer-learning.svg | प्रारंभिक commit के बाद SHA दर्ज किया जाएगा |
+| parts/PART-178.md | GitHub से पुनः-fetch करके सत्यापित; blob SHA `a03e8eb32f59cd246c444e7c4f46030edebdb6ad` |
+| assets/diagrams/part-178-ai-training-finetuning-transfer-learning.svg | GitHub से पुनः-fetch करके सत्यापित; blob SHA `913a7c57ff024dd2b7083f937f676a3db348e3ff` |
 
 - लेख में learning paradigms, training pipeline, loss/optimizer, overfitting, transfer learning, full/parameter-efficient fine-tuning, hyperparameter search, distributed training, quantization/pruning/distillation, reproducibility, evaluation, privacy, cost और deployment readiness शामिल हैं।
 - SVG चित्र लेख में repository-relative Markdown path से एम्बेड है।
 - यह नया शैक्षिक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI training cluster, trained model, fine-tuning pipeline या production deployment का प्रमाण नहीं।
 - भाग 1–178 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
-- अंतिम GitHub re-fetch और नौ जाँचों का परिणाम नीचे सत्यापन पूर्ण होने पर दर्ज किया जाएगा।
+- लेख, SVG, index, README, archive status और recovery log को GitHub से पुनः-fetch करके जाँचा गया; सभी नौ सत्यापन जाँच सफल रहीं (article title, relative SVG path, SVG root, accessible SVG title/description, index row, README link, incomplete-archive notice, archive-status entry और recovery-log entry)।
