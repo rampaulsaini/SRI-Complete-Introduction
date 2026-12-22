@@ -37,3 +37,15 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - README update commit: `38f364ec0d5e862c9ce71145a9b4c924c8507263`.
 - Authority register commit: `8684880fa0a462ae6f1212904fe3b55a1dbf26a6`.
 - No SRI certificate was issued, verified, renewed, revoked or altered. No Heart View or Automission configuration, main SRI website, production service or deployment was changed.
+
+
+## Read-only main-repository source inventory — 22 December 2026
+
+- Inspected the public main SRI repository `rampaulsaini/Shirmani-Research-Institute-Shirmani-Research-Institute-` and confirmed the main website reference: https://shirmani-research-institute-shirmani.onrender.com.
+- Located `docs/product-identity-system.md`; it is a specification whose status says deployment and product-by-product verification are pending. It describes licence terms as a required product-passport field, not an executed licence.
+- Located Yatharth Mudra verification README, JSON policy and JSON Schema. The policy identifies the proposed honour certificate as `NOT_ISSUED` and describes the system as not production-ready.
+- Counted 1,000 files under `generated/certificates/` (certificate-0001.md through certificate-1000.md). Inspected certificate-0001.md; it explicitly describes itself as an archival/participation record, not academic, governmental, professional or scientific accreditation.
+- A targeted GitHub code search did not locate an authoritative SRI licence registry record for `SRI-LIC-000001`. Its status remains NOT_VERIFIED.
+- Added these findings as source references and explicit limitations in `AUTHORITY-DOCUMENT-REGISTER.md` (commit `0560d691f79768ed37f6cbf0aaab4b93cfaa11bb`). No generated certificate, private document, legal authority record or source file was copied into this archive.
+- The new archive's root `LICENSE` remains MIT. No licence change was made. Proprietary SRI documents must not be copied into this public repository until the rights holder resolves the licence scope and approves the public copy.
+- No Heart View implementation, Automission schedule/runtime, main SRI website, production service, deployment or payment system was changed.
