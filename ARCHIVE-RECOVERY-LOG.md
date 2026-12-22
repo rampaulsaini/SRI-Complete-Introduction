@@ -16,15 +16,24 @@
 
 Retrieve the original complete texts for Parts 1–112 from their source conversations or user-provided exports, verify numbering and titles, then add each original file and update `SERIES-INDEX.csv`.
 
-
 ## Scope clarification and status record — 22 December 2026
 
-- Updated `README.md` to link the main SRI website at https://shirmani-research-institute-shirmani.onrender.com and explain that this repository is a separate archive for the introduction series.
-- Clarified that Heart View and Automission are separate SRI workstreams and are not interchangeable with this archive.
-- Clarified that the series has an open-ended range and may continue to 2000 or beyond; 200 is not a fixed ceiling.
-- Added `ARCHIVE-STATUS.md` with the current count: 3 normalized transcriptions (Parts 113–115), 14 source-located but not retrieved (Parts 51–55, 60–64, 109–112), and 98 not recovered (Parts 1–50, 56–59, 65–108).
-- Verification: README, archive status, and all three available part files (113–115) were fetched successfully from the public repository after the updates.
+- README was updated to link the main SRI website at https://shirmani-research-institute-shirmani.onrender.com and explain that this repository is a separate archive for the introduction series.
+- Heart View and Automission are documented as separate SRI workstreams and are not interchangeable with this archive.
+- The series has an open-ended range and may continue to 2000 or beyond; 200 is not a fixed ceiling.
+- `ARCHIVE-STATUS.md` records the current count: 3 normalized transcriptions (Parts 113–115), 14 source-located but not retrieved (Parts 51–55, 60–64, 109–112), and 98 not recovered (Parts 1–50, 56–59, 65–108).
+- Verification at archive setup: README, archive status, and all three available part files (113–115) were fetched successfully from the public repository.
 - No Automission schedule/configuration, Heart View implementation, main SRI website, production service, or deployment was changed.
 - Full preservation of Parts 1–115 remains incomplete. No missing original text was fabricated.
-- README update commit: `c86babbe39cb3704b63032e7d7e203ba125a9c8e`.
-- Archive status commit: `d2cf24247f60145704d1ecb021517f91b6533459`.
+- Earlier README update commit: `c86babbe39cb3704b63032e7d7e203ba125a9c8e`.
+- Earlier archive status commit: `d2cf24247f60145704d1ecb021517f91b6533459`.
+
+## Certificate, licence and authority-document scope — 22 December 2026
+
+- README now describes this repository as the archive for the introduction series and approved public SRI certificate/licence/authority reference documents.
+- Added `AUTHORITY-DOCUMENT-REGISTER.md` as an initial inventory. All document families are currently `NOT_INVENTORIED`; no certificate, licence or authority document was transferred or verified in this update.
+- Added explicit safeguards: this repository is public, so private customer data, KYC/bank information, non-public signatures, secrets, credentials and confidential records must not be uploaded.
+- The existing root `LICENSE` file states MIT License. It was not changed. Rights review is required before placing proprietary SRI material under that repository licence.
+- README update commit: `38f364ec0d5e862c9ce71145a9b4c924c8507263`.
+- Authority register commit: `8684880fa0a462ae6f1212904fe3b55a1dbf26a6`.
+- No SRI certificate was issued, verified, renewed, revoked or altered. No Heart View or Automission configuration, main SRI website, production service or deployment was changed.
