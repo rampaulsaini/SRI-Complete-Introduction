@@ -292,3 +292,12 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - This is a new explanatory composition, not a recovered original transcript and not evidence of an active SRI factory, industrial production operation, quality certification or testing facility.
 - No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
 - Post-commit re-fetch verification is pending.
+
+## Part 167 — Industrial Systems, Plant Maintenance, Asset Management and Operational Reliability — 22 दिसंबर 2026
+
+- Added `parts/PART-167.md` as a new Hindi educational composition covering industrial assets, lifecycle, criticality, preventive/condition-based/predictive maintenance, inspection, CMMS/EAM, reliability metrics, FMEA, spare parts, LOTO, digital twins, safety and environmental responsibility.
+- Added `assets/diagrams/part-167-industrial-asset-reliability.svg` and embedded it with a repository-relative Markdown image path.
+- Added Part 167 to `SERIES-INDEX.csv` and linked it from README; the incomplete-archive notice remains explicit.
+- This is a new explanatory composition, not a recovered original transcript and not evidence of an active SRI industrial plant, maintenance service, CMMS/EAM deployment or certification.
+- No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
+- Post-commit re-fetch verification is pending.
