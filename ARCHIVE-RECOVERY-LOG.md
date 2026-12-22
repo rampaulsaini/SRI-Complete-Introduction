@@ -231,3 +231,13 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - Confirmed the article's relative image path resolves to `assets/diagrams/part-160-autonomous-vehicles-intelligent-transport.svg`; the SVG has an `<svg>` root and descriptive title/description.
 - Confirmed Part 160 is listed in the index and linked from README; README continues to state that Parts 1–160 are not fully preserved.
 - Updated the Part 160 status entries to verified. This is a new educational composition, not a recovered original transcript and not evidence of a live SRI autonomous-vehicle or transport deployment.
+
+
+## Part 161 — Aerospace, Aviation Systems and Space Engineering — 22 दिसंबर 2026
+
+- Added parts/PART-161.md as a new Hindi educational composition covering aerodynamics, flight forces, aircraft structure and control, propulsion, aviation operations, rockets, orbital mechanics, satellites, spacecraft subsystems, space navigation, mission lifecycle, verification, safety and ethics.
+- Added assets/diagrams/part-161-aerospace-aviation-space-engineering.svg and embedded it using a repository-relative Markdown image path.
+- Added Part 161 to SERIES-INDEX.csv and linked it from README; retained the explicit incomplete-archive notice.
+- This is a new explanatory composition, not a recovered original transcript and not evidence of a live SRI aerospace, aviation, rocket, satellite or space operation.
+- No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
+- Post-commit re-fetch verification is pending.
