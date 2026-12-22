@@ -303,3 +303,13 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - This is a new explanatory composition, not a recovered original transcript and not evidence of an active SRI industrial plant, maintenance service, CMMS/EAM deployment or certification.
 - No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
 - Post-commit re-fetch verification is pending.
+
+
+## Part 168 — Industrial Control Systems, Process Automation, SCADA and Operational Technology Security — 22 दिसंबर 2026
+
+- Added `parts/PART-168.md` as a new Hindi educational composition covering ICS, IT/OT distinctions, control loops, sensors, PLC, DCS, SCADA, PID, industrial communications, SIS, alarms, change control, defensive OT cybersecurity, backup/recovery, Industry 4.0, human factors and relevant standards.
+- Added `assets/diagrams/part-168-industrial-control-ot-security.svg` with accessible title/description and embedded it using a repository-relative Markdown image path.
+- Added Part 168 to `SERIES-INDEX.csv` and linked it from README; the incomplete-archive notice remains explicit.
+- This is a new explanatory composition, not a recovered original transcript and not evidence of an active SRI industrial control system, SCADA/PLC network, OT security service or certification.
+- No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
+- Post-commit re-fetch verification is pending.
