@@ -154,3 +154,16 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - SVG blob SHA: `c162e10171c6694f064264c584b7380e32ae7efe`.
 - Index blob SHA: `aadfe258ff8d80ade8569c15e118382cf3ba470f`.
 - README blob SHA: `bca740211a09dae01afadf97226d1927d18ef02a`.
+
+
+## Part 151 — Universal Data Governance and Stewardship Science — 22 दिसंबर 2026
+
+| फ़ाइल | स्थिति |
+|---|---|
+| parts/PART-151.md | जोड़ी गई; post-commit पुनः-fetch सत्यापन दर्ज |
+| assets/diagrams/part-151-data-governance-cycle.svg | जोड़ा गया; post-commit पुनः-fetch सत्यापन दर्ज |
+
+- लेख में Governance, Management और Stewardship का अंतर, भूमिकाएँ, डेटा डोमेन, Business Glossary, Data Catalog, Data Lineage, गुणवत्ता, Master/Reference Data, नीतियाँ, डेटा अनुबंध, AI शासन और परीक्षण मैट्रिक्स शामिल हैं।
+- SVG चित्र Markdown में relative path से एम्बेड है।
+- यह नया व्याख्यात्मक लेख है, मूल पुराने भाग की पुनर्प्राप्ति नहीं और SRI में सक्रिय डेटा शासन प्रणाली का प्रमाण नहीं।
+- भाग 1–151 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
