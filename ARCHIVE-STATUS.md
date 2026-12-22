@@ -572,11 +572,13 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 
 | फ़ाइल | स्थिति |
 |---|---|
-| parts/PART-182.md | नया शैक्षिक लेख; अंतिम SHA सत्यापन नीचे दर्ज होगा |
-| assets/diagrams/part-182-ai-agent-security-governance.svg | सुलभ title/desc वाला मूल SVG; अंतिम SHA सत्यापन नीचे दर्ज होगा |
+| parts/PART-182.md | GitHub से पुनः-fetch करके सत्यापित; blob SHA `b29a1c988efebd51cefe6e4a7dca844fb0535275` |
+| assets/diagrams/part-182-ai-agent-security-governance.svg | GitHub से पुनः-fetch करके सत्यापित; blob SHA `b3b3d6dc8ef9d6293bb77c940ff8426cf620cff2` |
 
 - लेख threat modeling, least privilege, permission/trust boundaries, sandbox isolation, tool gateway, human approval, prompt injection, privacy, audit, autonomy levels, multi-agent security, testing, incident response और governance समझाता है।
 - SVG चित्र लेख में repository-relative Markdown path से एम्बेड है।
 - यह नया शैक्षिक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI agent, sandbox, permission gateway, security audit, certification या production control का प्रमाण नहीं।
 - भाग 1–182 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
 - कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+
+- अंतिम GitHub पुनः-fetch: 22 दिसंबर 2026। Article, SVG, index, README, Archive Status और Recovery Log की सभी नौ जाँच सफल रहीं (article title, relative SVG path, SVG root, accessible SVG title/description, index row, README link, incomplete-archive notice, Archive Status entry और Recovery Log entry)। Article blob SHA: `b29a1c988efebd51cefe6e4a7dca844fb0535275`; SVG blob SHA: `b3b3d6dc8ef9d6293bb77c940ff8426cf620cff2`. अंतिम Recovery Log update के बाद सभी छह फ़ाइलें फिर से fetch करके जाँची गईं।
