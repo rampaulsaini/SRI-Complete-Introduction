@@ -242,7 +242,9 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - Added Part 161 to SERIES-INDEX.csv and linked it from README; retained the explicit incomplete-archive notice.
 - This is a new explanatory composition, not a recovered original transcript and not evidence of a live SRI aerospace, aviation, rocket, satellite or space operation.
 - No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
-- Post-commit re-fetch verification is pending.
+- Re-fetched the article, SVG, index, README, archive status and recovery log from GitHub. Confirmed the article title, relative SVG path, SVG root/title/description, index row, README link and explicit incomplete-archive notice; all nine checks passed.
+- Article blob SHA: `94e46456292804fed00fe3958e1f1c3d23efaeb7`.
+- SVG blob SHA: `ee721dce924e3d94a897b9f6cbd572ee4e5b7fd3`.
 
 
 ## Part 162 — Energy Science, Power Generation, Storage and Smart Grids — 22 दिसंबर 2026
