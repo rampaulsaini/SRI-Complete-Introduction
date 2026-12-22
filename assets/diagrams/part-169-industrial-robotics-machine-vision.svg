@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+<title id="title">औद्योगिक रोबोटिक्स और मशीन विज़न कार्यप्रवाह</title>
+<desc id="desc">चित्र में उत्पादन वस्तु, रोबोटिक सेल, कैमरा और प्रकाश, विज़न कंप्यूटर, गुणवत्ता निर्णय तथा स्वीकृत या समीक्षा हेतु अलग प्रवाह दिखाया गया है। नीचे सुरक्षा क्षेत्र में सुरक्षा सेंसर, नियंत्रित गति, गार्डिंग, ऑपरेटर प्रशिक्षण और रखरखाव का उल्लेख है।</desc>
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6 Z" fill="#315b78"/></marker></defs>
+<rect width="1200" height="780" rx="24" fill="#f5f8fb"/>
+<text x="55" y="58" font-size="30" font-family="Arial,sans-serif" font-weight="bold" fill="#17324d">रोबोटिक्स + मशीन विज़न : निरीक्षण का प्रवाह</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<rect x="55" y="120" width="200" height="115" rx="16" fill="#dceef7" stroke="#397b9e" stroke-width="3"/><text x="155" y="165" font-size="23" font-weight="bold" fill="#17324d">उत्पाद</text><text x="155" y="199" font-size="17" fill="#27485d">भाग / वस्तु</text>
+<rect x="320" y="120" width="200" height="115" rx="16" fill="#fcebd7" stroke="#b77b35" stroke-width="3"/><text x="420" y="165" font-size="23" font-weight="bold" fill="#573916">रोबोटिक सेल</text><text x="420" y="199" font-size="17" fill="#654a29">पकड़ना / रखना</text>
+<rect x="585" y="120" width="200" height="115" rx="16" fill="#e8e2f7" stroke="#7862a6" stroke-width="3"/><text x="685" y="165" font-size="23" font-weight="bold" fill="#30244c">कैमरा + प्रकाश</text><text x="685" y="199" font-size="17" fill="#40365a">छवि प्राप्ति</text>
+<rect x="850" y="120" width="290" height="115" rx="16" fill="#e0f0df" stroke="#54844e" stroke-width="3"/><text x="995" y="165" font-size="23" font-weight="bold" fill="#244322">विज़न कंप्यूटर</text><text x="995" y="199" font-size="17" fill="#365c34">विश्लेषण / मापन</text>
+</g>
+<g stroke="#315b78" stroke-width="4" fill="none" marker-end="url(#arr)"><path d="M255 177 H310"/><path d="M520 177 H575"/><path d="M785 177 H840"/><path d="M995 235 V295 H155 V245"/></g>
+<text x="600" y="282" font-size="17" font-family="Arial,sans-serif" fill="#315b78" text-anchor="middle">उत्पादन चक्र और निरीक्षण का समन्वय</text>
+<rect x="90" y="330" width="1020" height="165" rx="18" fill="#fff" stroke="#9aabb9" stroke-width="2"/>
+<text x="120" y="372" font-size="24" font-family="Arial,sans-serif" font-weight="bold" fill="#17324d">गुणवत्ता निर्णय</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<rect x="135" y="400" width="390" height="65" rx="12" fill="#e3f0e2" stroke="#6b9867" stroke-width="2"/><text x="330" y="440" font-size="22" font-weight="bold" fill="#244322">स्वीकृत — निर्धारित मानदंड पूरे</text>
+<rect x="675" y="400" width="390" height="65" rx="12" fill="#f7e5e5" stroke="#b66d6d" stroke-width="2"/><text x="870" y="440" font-size="22" font-weight="bold" fill="#542626">समीक्षा — मानव निर्णय आवश्यक</text>
+</g>
+<text x="600" y="545" font-size="25" font-family="Arial,sans-serif" font-weight="bold" fill="#17324d" text-anchor="middle">सुरक्षित कार्य-क्षेत्र के आवश्यक तत्व</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<rect x="55" y="575" width="205" height="120" rx="14" fill="#e6f0f7" stroke="#6b91aa" stroke-width="2"/><text x="157" y="620" font-size="20" font-weight="bold" fill="#17324d">गार्डिंग</text><text x="157" y="654" font-size="16" fill="#27485d">भौतिक अवरोध</text>
+<rect x="285" y="575" width="205" height="120" rx="14" fill="#e9e6f4" stroke="#8174a6" stroke-width="2"/><text x="387" y="620" font-size="20" font-weight="bold" fill="#30244c">सुरक्षा सेंसर</text><text x="387" y="654" font-size="16" fill="#40365a">जोखिम पहचान</text>
+<rect x="515" y="575" width="205" height="120" rx="14" fill="#f9eddc" stroke="#b58a50" stroke-width="2"/><text x="617" y="620" font-size="20" font-weight="bold" fill="#563c1d">नियंत्रित गति</text><text x="617" y="654" font-size="16" fill="#654a29">जोखिम के अनुरूप</text>
+<rect x="745" y="575" width="180" height="120" rx="14" fill="#e3f0e2" stroke="#6b9867" stroke-width="2"/><text x="835" y="620" font-size="20" font-weight="bold" fill="#244322">प्रशिक्षण</text><text x="835" y="654" font-size="16" fill="#365c34">ऑपरेटर क्षमता</text>
+<rect x="950" y="575" width="195" height="120" rx="14" fill="#f7e5e5" stroke="#b66d6d" stroke-width="2"/><text x="1047" y="620" font-size="20" font-weight="bold" fill="#542626">रखरखाव</text><text x="1047" y="654" font-size="16" fill="#663d3d">जाँच / रिकॉर्ड</text>
+</g></svg>
