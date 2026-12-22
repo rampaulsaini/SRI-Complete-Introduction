@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">AI एजेंट पहचान, प्रमाणीकरण और सुरक्षित टूल पहुँच</title>
+<desc id="desc">चित्र में agent की workload identity, token और credential सत्यापन, authorization policy, tool gateway, target service तथा audit और credential revocation का क्रम दिखाया गया है।</desc>
+<defs><style>
+.bg{fill:#f6f8fc}.box{fill:#fff;stroke:#253653;stroke-width:2}.blue{fill:#e8f1ff;stroke:#28599a;stroke-width:2}.gold{fill:#fff3d5;stroke:#936000;stroke-width:2}.green{fill:#e6f5eb;stroke:#287749;stroke-width:2}.red{fill:#ffeded;stroke:#a23a3a;stroke-width:2}.t{font:bold 22px sans-serif;fill:#17243a}.s{font:18px sans-serif;fill:#273852}.sm{font:16px sans-serif;fill:#273852}.ln{stroke:#34445f;stroke-width:3;fill:none;marker-end:url(#arr)}
+</style><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6 Z" fill="#34445f"/></marker></defs>
+<rect class="bg" width="1200" height="760" rx="24"/>
+<text x="600" y="48" text-anchor="middle" class="t" font-size="30">Agent Identity → Verified Access</text>
+<rect x="55" y="105" width="230" height="110" rx="16" class="blue"/>
+<text x="170" y="147" text-anchor="middle" class="t">AI Agent</text><text x="170" y="180" text-anchor="middle" class="s">Workload identity</text>
+<rect x="355" y="105" width="230" height="110" rx="16" class="gold"/>
+<text x="470" y="147" text-anchor="middle" class="t">Authentication</text><text x="470" y="180" text-anchor="middle" class="s">Token / Certificate</text>
+<rect x="655" y="105" width="230" height="110" rx="16" class="gold"/>
+<text x="770" y="147" text-anchor="middle" class="t">Validation</text><text x="770" y="180" text-anchor="middle" class="s">Issuer • Audience • Expiry</text>
+<path class="ln" d="M285 160 H350"/><path class="ln" d="M585 160 H650"/>
+<rect x="955" y="105" width="190" height="110" rx="16" class="green"/>
+<text x="1050" y="147" text-anchor="middle" class="t">Authorization</text><text x="1050" y="180" text-anchor="middle" class="s">Scope • Resource</text>
+<path class="ln" d="M885 160 H950"/>
+<rect x="355" y="315" width="490" height="125" rx="18" class="blue"/>
+<text x="600" y="360" text-anchor="middle" class="t">Secure Tool Gateway</text><text x="600" y="395" text-anchor="middle" class="s">Policy check • Input validation • Rate limit</text>
+<path class="ln" d="M1050 215 V270 H600 V310"/>
+<rect x="55" y="525" width="230" height="105" rx="16" class="red"/>
+<text x="170" y="565" text-anchor="middle" class="t">Credential Control</text><text x="170" y="598" text-anchor="middle" class="s">Rotate • Revoke</text>
+<rect x="355" y="525" width="230" height="105" rx="16" class="green"/>
+<text x="470" y="565" text-anchor="middle" class="t">Target Service</text><text x="470" y="598" text-anchor="middle" class="s">API / Database / Tool</text>
+<rect x="655" y="525" width="230" height="105" rx="16" class="box"/>
+<text x="770" y="565" text-anchor="middle" class="t">Audit Trail</text><text x="770" y="598" text-anchor="middle" class="s">Identity • Action • Result</text>
+<rect x="955" y="525" width="190" height="105" rx="16" class="gold"/>
+<text x="1050" y="565" text-anchor="middle" class="t">Monitoring</text><text x="1050" y="598" text-anchor="middle" class="s">Alert • Review</text>
+<path class="ln" d="M600 440 V485 H470 V520"/><path class="ln" d="M585 578 H650"/><path class="ln" d="M885 578 H950"/>
+<path class="ln" d="M170 525 V465 H355 V390"/>
+<text x="600" y="700" text-anchor="middle" class="sm">Authentication ≠ Authorization • न्यूनतम अधिकार • सुरक्षित credential lifecycle • सत्यापन योग्य audit</text>
+</svg>
