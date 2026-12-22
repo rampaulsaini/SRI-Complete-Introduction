@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+<title id="title">विश्वसनीय AI शासन और आश्वासन जीवनचक्र</title>
+<desc id="desc">उद्देश्य और जोखिम निर्धारण से डेटा और मॉडल समीक्षा, परीक्षण एवं स्वतंत्र आश्वासन, नियंत्रित तैनाती, निरंतर निगरानी और घटना सुधार तक AI जीवनचक्र। मानव निगरानी और जवाबदेही सभी चरणों पर लागू हैं।</desc>
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3Z" fill="#456b91"/></marker>
+<style>
+.bg{fill:#f5f8fc}.panel{fill:#fff;stroke:#9db2c7;stroke-width:2}.step{fill:#e8f1fb;stroke:#4776a2;stroke-width:2}.assure{fill:#eaf5ed;stroke:#538568;stroke-width:2}.human{fill:#fff3d9;stroke:#b28734;stroke-width:2}.risk{fill:#f8e9e9;stroke:#a85e5e;stroke-width:2}.line{stroke:#456b91;stroke-width:3;fill:none;marker-end:url(#arr)}.dash{stroke-dasharray:8 7}.h1{font:700 28px sans-serif;fill:#18324d}.h2{font:700 19px sans-serif;fill:#18324d}.p{font:16px sans-serif;fill:#29445e}.small{font:14px sans-serif;fill:#38536d}
+</style></defs>
+<rect class="bg" width="1200" height="780" rx="24"/>
+<text x="600" y="48" text-anchor="middle" class="h1">विश्वसनीय AI: शासन, जोखिम और आश्वासन</text>
+<rect x="45" y="78" width="1110" height="500" rx="22" class="panel"/>
+<text x="75" y="113" class="h2">AI जीवनचक्र के प्रमुख चरण</text>
+<rect x="90" y="150" width="285" height="105" rx="15" class="step"/>
+<text x="232" y="184" text-anchor="middle" class="h2">1. उद्देश्य और जोखिम</text><text x="232" y="215" text-anchor="middle" class="p">उपयोग सीमा • प्रभाव • नीति</text><text x="232" y="238" text-anchor="middle" class="small">किसे लाभ / किसे जोखिम?</text>
+<rect x="455" y="150" width="285" height="105" rx="15" class="step"/>
+<text x="597" y="184" text-anchor="middle" class="h2">2. डेटा और मॉडल</text><text x="597" y="215" text-anchor="middle" class="p">अधिकार • गुणवत्ता • सीमाएँ</text><text x="597" y="238" text-anchor="middle" class="small">स्रोत और संस्करण रिकॉर्ड</text>
+<rect x="820" y="150" width="285" height="105" rx="15" class="assure"/>
+<text x="962" y="184" text-anchor="middle" class="h2">3. परीक्षण और आश्वासन</text><text x="962" y="215" text-anchor="middle" class="p">मूल्यांकन • स्वतंत्र समीक्षा</text><text x="962" y="238" text-anchor="middle" class="small">साक्ष्य और स्वीकृति</text>
+<path d="M375 202 H445" class="line"/><path d="M740 202 H810" class="line"/>
+<rect x="820" y="340" width="285" height="105" rx="15" class="step"/>
+<text x="962" y="374" text-anchor="middle" class="h2">4. नियंत्रित उपयोग</text><text x="962" y="405" text-anchor="middle" class="p">सीमित तैनाती • अनुमति</text><text x="962" y="428" text-anchor="middle" class="small">मानव स्वीकृति जहाँ जरूरी</text>
+<rect x="455" y="340" width="285" height="105" rx="15" class="assure"/>
+<text x="597" y="374" text-anchor="middle" class="h2">5. निगरानी</text><text x="597" y="405" text-anchor="middle" class="p">प्रदर्शन • drift • शिकायत</text><text x="597" y="428" text-anchor="middle" class="small">माप और alert प्रतिक्रिया</text>
+<rect x="90" y="340" width="285" height="105" rx="15" class="risk"/>
+<text x="232" y="374" text-anchor="middle" class="h2">6. घटना और सुधार</text><text x="232" y="405" text-anchor="middle" class="p">रोक • जाँच • सुधार</text><text x="232" y="428" text-anchor="middle" class="small">Rollback • पुनःमूल्यांकन</text>
+<path d="M962 255 V330" class="line"/><path d="M820 392 H750" class="line"/><path d="M455 392 H385" class="line"/>
+<path d="M232 340 V290 H962 V265" class="line dash"/>
+<text x="595" y="285" text-anchor="middle" class="small">सीख और प्रमाण के आधार पर जीवनचक्र में पुनरावृत्ति</text>
+<rect x="145" y="485" width="910" height="65" rx="14" class="human"/>
+<text x="600" y="513" text-anchor="middle" class="h2">सभी चरणों में मानव निगरानी और जवाबदेही</text>
+<text x="600" y="537" text-anchor="middle" class="p">भूमिकाएँ • निर्णय अधिकार • अपील • रोकने की क्षमता • रिकॉर्ड</text>
+<path d="M600 445 V475" class="line"/>
+<rect x="45" y="615" width="1110" height="105" rx="18" class="panel"/>
+<text x="600" y="650" text-anchor="middle" class="h2">साक्ष्य के प्रमुख स्तंभ</text>
+<text x="600" y="681" text-anchor="middle" class="p">वैधता और अधिकार • सुरक्षा और मजबूती • गोपनीयता • निष्पक्षता • पारदर्शिता</text>
+<text x="600" y="705" text-anchor="middle" class="p">दस्तावेज़ीकरण • स्वतंत्र समीक्षा • निरंतर सुधार</text>
+<path d="M600 578 V605" class="line dash"/>
+</svg>
