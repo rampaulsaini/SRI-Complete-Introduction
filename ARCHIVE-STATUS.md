@@ -588,11 +588,13 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 
 | फ़ाइल | स्थिति |
 |---|---|
-| parts/PART-183.md | नया शैक्षिक लेख; अंतिम SHA सत्यापन नीचे दर्ज होगा |
-| assets/diagrams/part-183-ai-agent-identity-authentication.svg | सुलभ title/desc वाला मूल SVG; अंतिम SHA सत्यापन नीचे दर्ज होगा |
+| parts/PART-183.md | GitHub से पुनः-fetch करके सत्यापित; blob SHA `183ceb732c0e1b27ebf18743bd132e674e92992a` |
+| assets/diagrams/part-183-ai-agent-identity-authentication.svg | GitHub से पुनः-fetch करके सत्यापित; blob SHA `9590df05fddef80e12501b982e97f70da6bd3d47` |
 
 - लेख workload identity, human identity, authentication, authorization, OAuth 2.0, OpenID Connect, tokens, claims, scopes, secrets management, rotation, revocation, mTLS, delegation, multi-tenant isolation, testing और incident response समझाता है।
 - SVG चित्र लेख में repository-relative Markdown path से एम्बेड है।
 - यह नया शैक्षिक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI identity provider, secrets manager, workload identity, OAuth/OIDC, mTLS या production authorization gateway का प्रमाण नहीं।
 - भाग 1–183 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
 - कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+
+- अंतिम GitHub पुनः-fetch: 22 दिसंबर 2026। Article, SVG, index, README, Archive Status और Recovery Log की सभी नौ जाँच सफल रहीं (article title, relative SVG path, SVG root, accessible SVG title/description, index row, README link, incomplete-archive notice, Archive Status entry और Recovery Log entry)। Article blob SHA: `183ceb732c0e1b27ebf18743bd132e674e92992a`; SVG blob SHA: `9590df05fddef80e12501b982e97f70da6bd3d47`. अंतिम Recovery Log update के बाद सभी छह फ़ाइलें फिर से fetch करके जाँची गईं।
