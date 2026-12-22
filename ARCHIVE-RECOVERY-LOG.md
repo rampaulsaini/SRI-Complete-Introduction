@@ -167,3 +167,12 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - Added Part 154 to SERIES-INDEX.csv and linked it from README.
 - This is a new explanatory composition, not a recovered original transcript and not evidence of a live SRI analytics deployment.
 - No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
+
+
+## Part 155 — Data Analytics, Statistics and Decision Science — 22 दिसंबर 2026
+
+- Added parts/PART-155.md as a new Hindi educational article covering analytical questions, populations and samples, measurement scales, descriptive statistics, probability, inference, hypothesis testing, correlation and causation, regression, forecasting, experimentation, decision theory, visualization, AI/ML evaluation and responsible analytics.
+- Added assets/diagrams/part-155-statistics-decision-science.svg and embedded it with a repository-relative Markdown image path.
+- Added Part 155 to SERIES-INDEX.csv and linked it from README.
+- This is a new explanatory composition, not a recovered original transcript and not evidence of a live SRI analytics or decision-science platform.
+- No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
