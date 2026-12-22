@@ -337,3 +337,13 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - This is a new explanatory composition, not a recovered original transcript and not evidence of an active SRI smart factory, IIoT network, digital-twin service or certification.
 - No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
 - Post-commit verification completed on 22 December 2026: article, SVG, index row, README link and incomplete-archive notice, Archive Status entry, and Recovery Log entry were re-fetched from GitHub; all nine validation checks passed. Article blob SHA: `c05c1920e95d2d0eb3e4c966c2e297bd8e14cc22`; SVG blob SHA: `89256f32bb035ed93d7be171692180129a74e92c`. The final verification record was committed and re-fetched.
+
+
+## Part 171 — Cyber-Physical Systems, Autonomous Industrial Operations, Systems of Systems and Secure Integration — 22 दिसंबर 2026
+
+- Added `parts/PART-171.md` as a new Hindi educational composition covering CPS components, feedback, real-time systems, distributed CPS, Systems of Systems, interoperability, autonomy, human oversight, functional safety, cybersecurity, resilience, simulation, verification and lifecycle governance.
+- Added `assets/diagrams/part-171-cyber-physical-systems.svg` with accessible title/description and embedded it using a repository-relative Markdown image path.
+- Added Part 171 to `SERIES-INDEX.csv` and linked it from README; updated the incomplete-archive notice to Parts 1–171.
+- This is a new explanatory composition, not a recovered original transcript and not evidence of an active SRI CPS facility, autonomous industrial control system or certification.
+- No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
+- Post-commit re-fetch verification is pending.
