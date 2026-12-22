@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">औद्योगिक परिसंपत्ति का जीवनचक्र और रखरखाव रणनीतियाँ</title>
+<desc id="desc">आवश्यकता और चयन से स्थापना, संचालन, निरीक्षण, रखरखाव, सुधार और नवीनीकरण या सुरक्षित निष्कासन तक परिसंपत्ति जीवनचक्र; नीचे विश्वसनीयता, सुरक्षा, लागत, जोखिम और डेटा के नियंत्रण।</desc>
+<defs><style>text{font-family:Arial,'Noto Sans Devanagari',sans-serif;fill:#172b4d}.h{font-size:27px;font-weight:700}.s{font-size:20px}.n{fill:#eef4ff;stroke:#4263a5;stroke-width:3}.g{fill:#eef8f1;stroke:#39835b;stroke-width:3}.a{stroke:#526b91;stroke-width:4;fill:none;marker-end:url(#m)}</style><marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6" fill="#526b91"/></marker></defs>
+<rect width="1200" height="760" rx="24" fill="#fbfcff"/>
+<text x="600" y="54" text-anchor="middle" class="h">परिसंपत्ति प्रबंधन: खरीद से जीवन-अंत तक</text>
+<rect class="n" x="55" y="125" width="245" height="112" rx="18"/><text x="177" y="170" text-anchor="middle" class="h">1. आवश्यकता</text><text x="177" y="205" text-anchor="middle" class="s">क्षमता / जोखिम</text>
+<rect class="n" x="355" y="125" width="245" height="112" rx="18"/><text x="477" y="170" text-anchor="middle" class="h">2. चयन व खरीद</text><text x="477" y="205" text-anchor="middle" class="s">विनिर्देश / लागत</text>
+<rect class="n" x="655" y="125" width="245" height="112" rx="18"/><text x="777" y="170" text-anchor="middle" class="h">3. स्थापना</text><text x="777" y="205" text-anchor="middle" class="s">कमीशनिंग / बेसलाइन</text>
+<rect class="n" x="955" y="125" width="190" height="112" rx="18"/><text x="1050" y="170" text-anchor="middle" class="h">4. संचालन</text><text x="1050" y="205" text-anchor="middle" class="s">उपयोग / निगरानी</text>
+<path class="a" d="M300 180H350M600 180H650M900 180H950"/>
+<rect class="n" x="955" y="370" width="190" height="112" rx="18"/><text x="1050" y="415" text-anchor="middle" class="h">5. निरीक्षण</text><text x="1050" y="450" text-anchor="middle" class="s">स्थिति / निदान</text>
+<rect class="n" x="655" y="370" width="245" height="112" rx="18"/><text x="777" y="415" text-anchor="middle" class="h">6. रखरखाव</text><text x="777" y="450" text-anchor="middle" class="s">योजना / मरम्मत</text>
+<rect class="n" x="355" y="370" width="245" height="112" rx="18"/><text x="477" y="415" text-anchor="middle" class="h">7. सुधार</text><text x="477" y="450" text-anchor="middle" class="s">मूल कारण / अपग्रेड</text>
+<rect class="n" x="55" y="370" width="245" height="112" rx="18"/><text x="177" y="415" text-anchor="middle" class="h">8. नवीनीकरण</text><text x="177" y="450" text-anchor="middle" class="s">पुनः उपयोग / निष्कासन</text>
+<path class="a" d="M1050 237V365M955 426H905M655 426H605M355 426H305"/>
+<path class="a" d="M177 370V285H177V242"/>
+<rect class="g" x="85" y="565" width="1030" height="115" rx="20"/>
+<text x="600" y="610" text-anchor="middle" class="h">हर चरण में साझा नियंत्रण</text>
+<text x="600" y="650" text-anchor="middle" class="s">विश्वसनीयता • सुरक्षा • जीवनचक्र लागत • जोखिम • दस्तावेज़ • डेटा गुणवत्ता • पर्यावरण</text>
+</svg>
