@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">कृषि और खाद्य प्रणाली का चक्र</title>
+<desc id="desc">मृदा, बीज और फसल से जल प्रबंधन, जैव विविधता, कटाई, भंडारण, बाजार और पोषण तक कृषि खाद्य प्रणाली के परस्पर जुड़े चरण।</desc>
+<rect width="1200" height="720" rx="28" fill="#f5f7ef"/>
+<text x="600" y="62" font-size="34" font-family="Noto Sans Devanagari,sans-serif" text-anchor="middle" fill="#203b2a" font-weight="700">कृषि से भोजन तक : एक जुड़ी हुई प्रणाली</text>
+<g font-family="Noto Sans Devanagari,sans-serif" text-anchor="middle">
+<g fill="#e4efdb" stroke="#47734a" stroke-width="3">
+<rect x="65" y="130" width="300" height="130" rx="20"/><rect x="450" y="130" width="300" height="130" rx="20"/><rect x="835" y="130" width="300" height="130" rx="20"/>
+<rect x="835" y="430" width="300" height="130" rx="20"/><rect x="450" y="430" width="300" height="130" rx="20"/><rect x="65" y="430" width="300" height="130" rx="20"/>
+</g>
+<g fill="#24452e" font-size="28" font-weight="700">
+<text x="215" y="180">मृदा और बीज</text><text x="215" y="220" font-size="20" font-weight="400">स्वास्थ्य • गुणवत्ता • विविधता</text>
+<text x="600" y="180">खेती और जल</text><text x="600" y="220" font-size="20" font-weight="400">फसल • सिंचाई • पोषण</text>
+<text x="985" y="180">पारिस्थितिकी</text><text x="985" y="220" font-size="20" font-weight="400">परागण • कीट संतुलन</text>
+<text x="985" y="480">कटाई और भंडारण</text><text x="985" y="520" font-size="20" font-weight="400">गुणवत्ता • शीत-श्रृंखला</text>
+<text x="600" y="480">बाजार और वितरण</text><text x="600" y="520" font-size="20" font-weight="400">प्रसंस्करण • परिवहन</text>
+<text x="215" y="480">भोजन और पोषण</text><text x="215" y="520" font-size="20" font-weight="400">सुरक्षा • उपलब्धता • पहुँच</text>
+</g>
+<g stroke="#66865b" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M365 195 H440 M425 180 L440 195 L425 210"/><path d="M750 195 H825 M810 180 L825 195 L810 210"/>
+<path d="M985 270 V420 M970 405 L985 420 L1000 405"/><path d="M835 495 H760 M775 480 L760 495 L775 510"/>
+<path d="M450 495 H375 M390 480 L375 495 L390 510"/><path d="M215 420 V270 M200 285 L215 270 L230 285"/>
+</g>
+<rect x="330" y="610" width="540" height="62" rx="18" fill="#dce9f5" stroke="#527da1" stroke-width="2"/>
+<text x="600" y="650" font-size="23" fill="#24415b" font-weight="700">जल • ऊर्जा • ज्ञान • न्याय • जलवायु लचीलापन</text>
+</g></svg>
