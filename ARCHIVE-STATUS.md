@@ -354,10 +354,11 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 
 | फ़ाइल | स्थिति |
 |---|---|
-| parts/PART-166.md | जोड़ी गई; post-commit re-fetch सत्यापन लंबित |
-| assets/diagrams/part-166-manufacturing-quality.svg | जोड़ा गया; post-commit re-fetch सत्यापन लंबित |
+| parts/PART-166.md | GitHub से पुनः-fetch करके सत्यापित |
+| assets/diagrams/part-166-manufacturing-quality.svg | GitHub से पुनः-fetch करके सत्यापित |
 
 - लेख में उत्पादन प्रणालियाँ, उत्पाद जीवनचक्र, विनिर्माण प्रक्रियाएँ, CNC/PLC/SCADA, उत्पादन योजना, आपूर्ति-श्रृंखला, QA/QC, SPC, Lean, Six Sigma, विश्वसनीयता, सुरक्षा, सततता और Industry 4.0/5.0 शामिल हैं।
 - SVG चित्र लेख में repository-relative Markdown path से एम्बेड है।
 - यह नया शैक्षिक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI कारखाने, औद्योगिक उत्पादन, गुणवत्ता प्रमाणन या परीक्षण सुविधा का प्रमाण नहीं।
 - भाग 1–166 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
+- लेख, SVG, index, README, archive status और recovery log को GitHub से पुनः-fetch करके जाँचा गया; सभी नौ सत्यापन जाँच सफल रहीं।
