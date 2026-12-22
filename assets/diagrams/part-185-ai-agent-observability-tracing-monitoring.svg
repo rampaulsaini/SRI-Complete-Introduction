@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">AI Agent Observability, Tracing, Logging and Monitoring</title>
+  <desc id="desc">एक AI Agent workflow जिसमें model, memory, tool और policy spans से logs, metrics और distributed traces telemetry pipeline में जाते हैं; dashboards, alerts और incident investigation इन संकेतों का उपयोग करते हैं। Privacy, redaction और retention सभी चरणों पर लागू हैं।</desc>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3Z" fill="#315b85"/></marker>
+    <style>
+      .head{font:700 27px sans-serif;fill:#152c43}.title{font:700 19px sans-serif;fill:#173650}.body{font:16px sans-serif;fill:#29465f}.node{fill:#f0f5fb;stroke:#4b7398;stroke-width:2;rx:15}.tele{fill:#eaf4f0;stroke:#3e826b;stroke-width:2;rx:15}.ops{fill:#fff4df;stroke:#b17a2c;stroke-width:2;rx:15}.edge{stroke:#315b85;stroke-width:3;fill:none;marker-end:url(#arr)}
+    </style>
+  </defs>
+  <rect width="1200" height="760" fill="#fff"/>
+  <text x="600" y="48" text-anchor="middle" class="head">AI Agent Observability &amp; Performance</text>
+  <rect x="55" y="105" width="205" height="105" class="node"/>
+  <text x="157" y="145" text-anchor="middle" class="title">Agent Workflow</text><text x="157" y="178" text-anchor="middle" class="body">Request • Plan • Result</text>
+  <rect x="325" y="105" width="205" height="105" class="node"/>
+  <text x="427" y="145" text-anchor="middle" class="title">Model &amp; Memory</text><text x="427" y="178" text-anchor="middle" class="body">Generate • Retrieve</text>
+  <rect x="595" y="105" width="205" height="105" class="node"/>
+  <text x="697" y="145" text-anchor="middle" class="title">Tools &amp; APIs</text><text x="697" y="178" text-anchor="middle" class="body">Invoke • Validate</text>
+  <rect x="865" y="105" width="270" height="105" class="node"/>
+  <text x="1000" y="145" text-anchor="middle" class="title">Policy &amp; Human Review</text><text x="1000" y="178" text-anchor="middle" class="body">Authorize • Approve</text>
+  <path d="M260 157 H320 M530 157 H590 M800 157 H860" class="edge"/>
+  <rect x="80" y="300" width="300" height="125" class="tele"/>
+  <text x="230" y="342" text-anchor="middle" class="title">Distributed Traces</text><text x="230" y="375" text-anchor="middle" class="body">Trace ID • Spans • Timing</text>
+  <rect x="450" y="300" width="300" height="125" class="tele"/>
+  <text x="600" y="342" text-anchor="middle" class="title">Structured Logs</text><text x="600" y="375" text-anchor="middle" class="body">Events • Errors • Context</text>
+  <rect x="820" y="300" width="300" height="125" class="tele"/>
+  <text x="970" y="342" text-anchor="middle" class="title">Metrics &amp; Evaluations</text><text x="970" y="375" text-anchor="middle" class="body">Latency • Quality • Cost</text>
+  <path d="M157 210 V255 H230 V295 M697 210 V255 H600 V295 M1000 210 V255 H970 V295" class="edge"/>
+  <rect x="90" y="525" width="300" height="110" class="ops"/>
+  <text x="240" y="565" text-anchor="middle" class="title">Dashboards &amp; Alerts</text><text x="240" y="598" text-anchor="middle" class="body">SLI • SLO • Thresholds</text>
+  <rect x="450" y="525" width="300" height="110" class="ops"/>
+  <text x="600" y="565" text-anchor="middle" class="title">Incident Investigation</text><text x="600" y="598" text-anchor="middle" class="body">Correlate • Diagnose • Recover</text>
+  <rect x="810" y="525" width="300" height="110" class="ops"/>
+  <text x="960" y="565" text-anchor="middle" class="title">Optimization</text><text x="960" y="598" text-anchor="middle" class="body">Bottlenecks • Cost • Reliability</text>
+  <path d="M230 425 V475 H240 V520 M600 425 V520 M970 425 V475 H960 V520" class="edge"/>
+  <text x="600" y="700" text-anchor="middle" class="body">सभी चरणों पर: Privacy • Redaction • Access Control • Retention</text>
+</svg>
