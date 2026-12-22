@@ -176,3 +176,12 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - Added Part 155 to SERIES-INDEX.csv and linked it from README.
 - This is a new explanatory composition, not a recovered original transcript and not evidence of a live SRI analytics or decision-science platform.
 - No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
+
+
+## Part 156 — AI, Machine Learning and Predictive Intelligence — 22 दिसंबर 2026
+
+- Added parts/PART-156.md as a new Hindi educational article covering AI approaches, ML paradigms, neural networks, model families, data preparation, training/evaluation, forecasting, generative AI, RAG, agents, explainability, security, MLOps, cost and validation.
+- Added assets/diagrams/part-156-ai-ml-predictive-intelligence.svg and embedded it with a repository-relative Markdown image path.
+- Added Part 156 to SERIES-INDEX.csv and linked it from README.
+- This is a new explanatory composition, not a recovered original transcript and not evidence of a live SRI AI/ML deployment.
+- No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
