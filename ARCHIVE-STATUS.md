@@ -193,3 +193,16 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - SVG चित्र Markdown में repository-relative path से एम्बेड है।
 - यह नया व्याख्यात्मक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI database deployment का प्रमाण नहीं।
 - भाग 1–153 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
+
+
+## Part 154 — Data Warehousing, Data Lakes, Analytics and BI — 22 दिसंबर 2026
+
+| फ़ाइल | स्थिति |
+|---|---|
+| parts/PART-154.md | जोड़ी गई; post-commit पुनः-fetch सत्यापन दर्ज |
+| assets/diagrams/part-154-data-warehouse-lake-bi.svg | जोड़ा गया; post-commit पुनः-fetch सत्यापन दर्ज |
+
+- लेख में data warehouse, data lake, lakehouse, ingestion, ETL/ELT, dimensional modeling, semantic layer, KPI, BI, analytics के चार स्तर, data quality, metadata, lineage, streaming, AI, सुरक्षा और लागत शामिल हैं।
+- SVG चित्र Markdown में repository-relative path से एम्बेड है।
+- यह नया व्याख्यात्मक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI analytics deployment का प्रमाण नहीं।
+- भाग 1–154 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
