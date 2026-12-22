@@ -258,3 +258,16 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - SVG चित्र लेख में repository-relative Markdown path से एम्बेड है।
 - यह नया व्याख्यात्मक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI autonomous-agent deployment का प्रमाण नहीं।
 - भाग 1–158 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
+
+
+## Part 159 — Robotics, Embodied Intelligence and Human–Robot Interaction — 22 दिसंबर 2026
+
+| फ़ाइल | स्थिति |
+|---|---|
+| parts/PART-159.md | जोड़ी गई; GitHub से पुनः-fetch करके सत्यापन किया जाना है |
+| assets/diagrams/part-159-robotics-embodied-intelligence-hri.svg | जोड़ा गया; GitHub से पुनः-fetch करके सत्यापन किया जाना है |
+
+- लेख में robot types, embodied intelligence, links/joints/DOF, sensors, actuators, feedback/PID control, kinematics/dynamics, localization/SLAM, motion planning, HRI/HRC, ROS 2 concepts, simulation, cybersecurity, ethics और validation शामिल हैं।
+- SVG चित्र लेख में repository-relative Markdown path से एम्बेड है।
+- यह नया व्याख्यात्मक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI robotics/ROS deployment का प्रमाण नहीं।
+- भाग 1–159 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
