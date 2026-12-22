@@ -241,3 +241,13 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - This is a new explanatory composition, not a recovered original transcript and not evidence of a live SRI aerospace, aviation, rocket, satellite or space operation.
 - No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
 - Post-commit re-fetch verification is pending.
+
+
+## Part 162 — Energy Science, Power Generation, Storage and Smart Grids — 22 दिसंबर 2026
+
+- Added `parts/PART-162.md` as a new Hindi educational composition covering energy fundamentals, renewable and non-renewable sources, solar, wind, hydro, thermal and nuclear generation, grid operations, storage technologies, smart grids, DER, EV/V2G, power electronics, AI, efficiency, environmental impacts, safety and verification.
+- Added `assets/diagrams/part-162-energy-science-smart-grid.svg` and embedded it with a repository-relative Markdown image path.
+- Added Part 162 to `SERIES-INDEX.csv` and linked it from README; the incomplete-archive notice remains explicit.
+- This is a new explanatory composition, not a recovered original transcript and not evidence of a live SRI energy plant, smart grid, battery product or certified energy service.
+- No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
+- Post-commit re-fetch verification is pending.
