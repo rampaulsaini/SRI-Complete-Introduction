@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">RAG और enterprise knowledge system का प्रवाह</title>
+<desc id="desc">उपयोगकर्ता प्रश्न identity और permission जाँच से गुजरता है, फिर query embedding और hybrid retrieval के माध्यम से अनुमत दस्तावेज़ अंश खोजता है। reranking के बाद संदर्भ भाषा मॉडल को दिया जाता है। उत्तर citations और validation के साथ लौटता है। नीचे document ingestion, versioning, monitoring, privacy और governance नियंत्रण दिखाए गए हैं।</desc>
+<defs>
+  <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3 Z" fill="#315b85"/></marker>
+  <style>
+    .h{font:700 29px sans-serif;fill:#17324d}.sub{font:16px sans-serif;fill:#43566b}
+    .b{fill:#f1f6fb;stroke:#315b85;stroke-width:2;rx:15}
+    .g{fill:#eef8f2;stroke:#397553;stroke-width:2;rx:15}
+    .y{fill:#fff7e7;stroke:#9a7434;stroke-width:2;rx:15}
+    .t{font:700 18px sans-serif;fill:#17324d;text-anchor:middle}
+    .s{font:14px sans-serif;fill:#43566b;text-anchor:middle}
+    .a{stroke:#315b85;stroke-width:3;fill:none;marker-end:url(#arr)}
+    .dash{stroke:#9a7434;stroke-width:2;stroke-dasharray:7 6;fill:none}
+  </style>
+</defs>
+<rect width="1200" height="760" fill="#ffffff"/>
+<text x="600" y="48" class="h" text-anchor="middle">RAG: प्रश्न से स्रोत-आधारित उत्तर तक</text>
+<text x="600" y="76" class="sub" text-anchor="middle">Retrieval-Augmented Generation — शैक्षिक architecture</text>
+
+<rect x="35" y="130" width="145" height="92" class="b"/>
+<text x="107" y="166" class="t">उपयोगकर्ता</text><text x="107" y="192" class="s">प्रश्न / अनुरोध</text>
+
+<rect x="225" y="130" width="165" height="92" class="y"/>
+<text x="307" y="166" class="t">पहचान व अनुमति</text><text x="307" y="192" class="s">Identity / ACL</text>
+
+<rect x="435" y="130" width="155" height="92" class="b"/>
+<text x="512" y="166" class="t">Query समझ</text><text x="512" y="192" class="s">Embedding / rewrite</text>
+
+<rect x="635" y="112" width="205" height="128" class="g"/>
+<text x="737" y="151" class="t">Hybrid Retrieval</text>
+<text x="737" y="179" class="s">Keyword + Vector</text>
+<text x="737" y="202" class="s">Metadata filters</text>
+
+<rect x="885" y="130" width="145" height="92" class="b"/>
+<text x="957" y="166" class="t">Reranking</text><text x="957" y="192" class="s">Top-k चयन</text>
+
+<rect x="1070" y="130" width="105" height="92" class="y"/>
+<text x="1122" y="166" class="t">संदर्भ</text><text x="1122" y="192" class="s">Chunks</text>
+
+<path d="M180 176 H225 M390 176 H435 M590 176 H635 M840 176 H885 M1030 176 H1070" class="a"/>
+
+<rect x="700" y="315" width="250" height="105" class="g"/>
+<text x="825" y="354" class="t">Language Model</text>
+<text x="825" y="382" class="s">संदर्भ-आधारित उत्तर</text>
+<path d="M1122 222 V270 H825 V315" class="a"/>
+
+<rect x="355" y="315" width="245" height="105" class="y"/>
+<text x="477" y="354" class="t">Citation व Output जाँच</text>
+<text x="477" y="382" class="s">स्रोत समर्थन / safety</text>
+<path d="M700 367 H600" class="a"/>
+
+<rect x="75" y="315" width="205" height="105" class="b"/>
+<text x="177" y="354" class="t">उत्तर / Abstain</text>
+<text x="177" y="382" class="s">स्रोत सहित या अनिश्चितता</text>
+<path d="M355 367 H280" class="a"/>
+
+<rect x="55" y="505" width="1090" height="190" class="b"/>
+<text x="600" y="542" class="t">ज्ञान-संग्रह की तैयारी और निरंतर शासन</text>
+<rect x="85" y="570" width="220" height="82" class="g"/>
+<text x="195" y="602" class="t">दस्तावेज़ स्रोत</text><text x="195" y="628" class="s">PDF / DOCX / Records</text>
+<rect x="350" y="570" width="220" height="82" class="g"/>
+<text x="460" y="602" class="t">Parse और Chunk</text><text x="460" y="628" class="s">Metadata / Version</text>
+<rect x="615" y="570" width="220" height="82" class="g"/>
+<text x="725" y="602" class="t">Embedding / Index</text><text x="725" y="628" class="s">Vector + Keyword</text>
+<rect x="880" y="570" width="220" height="82" class="y"/>
+<text x="990" y="602" class="t">Governance</text><text x="990" y="628" class="s">ACL / Privacy / Audit</text>
+<path d="M305 611 H350 M570 611 H615 M835 611 H880" class="a"/>
+<path d="M725 570 V480 H737 V240" class="dash"/>
+<text x="600" y="730" class="sub" text-anchor="middle">चित्र केवल सामान्य अवधारणा दर्शाता है; किसी विशिष्ट संस्था की तैनाती का प्रमाण नहीं।</text>
+</svg>
