@@ -550,3 +550,17 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 
 
 - अंतिम GitHub पुनः-fetch: 22 दिसंबर 2026। Article, SVG, index, README, Archive Status और Recovery Log की सभी नौ जाँच सफल रहीं (article title, relative SVG path, SVG root, accessible SVG title/description, index row, README link, incomplete-archive notice, Archive Status entry और Recovery Log entry)। Article blob SHA: `4da652561783e86ed6b5f23dada8762b958d44f5`; SVG blob SHA: `c3c3ca3ab0eac65aa5e888631d7d12e44ac8dd3c`. अंतिम Recovery Log update के बाद सभी छह फ़ाइलें फिर से fetch करके जाँची जाएँगी।
+
+
+## Part 181 — AI Agents, Tool Calling, Workflow Orchestration and Human-in-the-Loop Systems — 22 दिसंबर 2026
+
+| फ़ाइल | स्थिति |
+|---|---|
+| parts/PART-181.md | GitHub से पुनः-fetch करके सत्यापित; blob SHA `611f09a500fc246436f85917ec1142db234ce114` |
+| assets/diagrams/part-181-ai-agents-tool-calling-workflow-human-loop.svg | GitHub से पुनः-fetch करके सत्यापित; blob SHA `18af708f8e849781793fde4a11357af11f9a0d44` |
+
+- लेख AI agents, tool calling, tool contracts, read-only/write actions, planning, orchestration, state machines, idempotency, human approvals, authorization, least privilege, prompt injection, multi-agent systems, audit, evaluation और failure recovery समझाता है।
+- SVG चित्र लेख में repository-relative Markdown path से एम्बेड है; उसमें accessible `title` और `desc` मौजूद हैं।
+- यह नया शैक्षिक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI agent, connected tool, autonomous workflow या production service का प्रमाण नहीं।
+- भाग 1–181 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
+- अंतिम छह-फ़ाइल पुनः-fetch और नौ-बिंदु सत्यापन पूरा होने के बाद अंतिम स्थिति यहाँ दर्ज की जाएगी।
