@@ -469,4 +469,4 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - SVG चित्र लेख में repository-relative Markdown path से एम्बेड है।
 - यह नया शैक्षिक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI सुरक्षित AI अवसंरचना, प्रमाणित गोपनीयता सेवा, स्वतंत्र red-team सुविधा या production model registry का प्रमाण नहीं।
 - भाग 1–174 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
-- अंतिम post-commit सत्यापन अभी जारी है।
+- लेख, SVG, index, README, archive status और recovery log को GitHub से पुनः-fetch करके जाँचा गया; सभी नौ सत्यापन जाँच सफल रहीं।
