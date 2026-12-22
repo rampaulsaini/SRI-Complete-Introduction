@@ -527,11 +527,11 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 
 | फ़ाइल | स्थिति |
 |---|---|
-| parts/PART-179.md | GitHub पर जोड़ी गई; अंतिम blob SHA सत्यापन के बाद दर्ज होगा |
-| assets/diagrams/part-179-ai-inference-serving-model-deployment-apis-lifecycle.svg | GitHub पर जोड़ी गई; अंतिम blob SHA सत्यापन के बाद दर्ज होगा |
+| parts/PART-179.md | GitHub से पुनः-fetch करके सत्यापित; blob SHA `0ea3ed788cb723a264f4f84b67622b332222b681` |
+| assets/diagrams/part-179-ai-inference-serving-model-deployment-apis-lifecycle.svg | GitHub से पुनः-fetch करके सत्यापित; blob SHA `77423b5aa634259e7bd9a82f34035b6fdf9ef635` |
 
 - लेख में inference और serving, API contracts, authentication, validation, latency/throughput, batching, streaming, caching, scaling, optimization, deployment strategies, monitoring, rollback, privacy और governance शामिल हैं।
 - SVG चित्र लेख में repository-relative Markdown path से एम्बेड है।
 - यह नया शैक्षिक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI inference server, deployed model, API, model-hosting service या production operation का प्रमाण नहीं।
 - भाग 1–179 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
-- नौ-बिंदु GitHub पुनः-fetch सत्यापन लंबित है।
+- GitHub से article, SVG, index, README, Archive Status और Recovery Log पुनः-fetch किए गए; सभी नौ सत्यापन जाँच सफल रहीं (article title, relative SVG path, SVG root, accessible SVG title/description, index row, README link, incomplete-archive notice, Archive Status entry और Recovery Log entry)।
