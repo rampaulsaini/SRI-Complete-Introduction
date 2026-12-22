@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="570" viewBox="0 0 1200 570" role="img" aria-labelledby="t d">
+<title id="t">एज कंप्यूटिंग का सामान्य प्रवाह</title><desc id="d">IoT उपकरण और सेंसर डेटा को स्थानीय एज गेटवे तक भेजते हैं। एज नोड त्वरित प्रसंस्करण करता है और आवश्यक डेटा क्लाउड तक भेजता है।</desc>
+<defs><marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3z" fill="#4263a5"/></marker></defs>
+<rect width="1200" height="570" rx="28" fill="#f7f9fc"/><text x="600" y="55" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#172b4d">एज कंप्यूटिंग: स्रोत के पास गणना</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<rect x="55" y="190" width="230" height="145" rx="18" fill="#dbeafe" stroke="#4263a5" stroke-width="3"/><text x="170" y="235" font-size="23" font-weight="700" fill="#172b4d">उपकरण / सेंसर</text><text x="170" y="270" font-size="17" fill="#334e78">कैमरा • मशीन • IoT</text><text x="170" y="300" font-size="16" fill="#334e78">कच्चा डेटा</text>
+<rect x="365" y="190" width="230" height="145" rx="18" fill="#dcfce7" stroke="#26845b" stroke-width="3"/><text x="480" y="235" font-size="23" font-weight="700" fill="#174b35">एज गेटवे</text><text x="480" y="270" font-size="17" fill="#28664b">डेटा संग्रह</text><text x="480" y="300" font-size="16" fill="#28664b">फ़िल्टर / सुरक्षा</text>
+<rect x="675" y="190" width="230" height="145" rx="18" fill="#ffedd5" stroke="#c17a25" stroke-width="3"/><text x="790" y="235" font-size="23" font-weight="700" fill="#714313">एज नोड</text><text x="790" y="270" font-size="17" fill="#714313">स्थानीय विश्लेषण</text><text x="790" y="300" font-size="16" fill="#714313">त्वरित निर्णय</text>
+<rect x="985" y="190" width="160" height="145" rx="18" fill="#ede9fe" stroke="#7651a8" stroke-width="3"/><text x="1065" y="235" font-size="23" font-weight="700" fill="#553079">क्लाउड</text><text x="1065" y="270" font-size="16" fill="#553079">दीर्घकालिक</text><text x="1065" y="300" font-size="16" fill="#553079">विश्लेषण</text>
+</g>
+<g stroke="#4263a5" stroke-width="4" fill="none" marker-end="url(#m)"><path d="M285 262 H355"/><path d="M595 262 H665"/><path d="M905 262 H975"/></g>
+<rect x="350" y="410" width="520" height="85" rx="16" fill="#e0f2fe" stroke="#3182a8" stroke-width="2"/><text x="610" y="445" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#164e63">स्थानीय प्रतिक्रिया</text><text x="610" y="475" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#164e63">कम विलंब • नेटवर्क बचत • सीमित ऑफ़लाइन कार्य</text>
+<path d="M790 335 V395 H610 V400" stroke="#3182a8" stroke-width="3" fill="none" marker-end="url(#m)"/>
+<text x="600" y="540" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#475569">यह वैचारिक मॉडल है; वास्तविक डेटा प्रवाह सुरक्षा और अनुप्रयोग की आवश्यकता पर निर्भर करता है।</text>
+</svg>
