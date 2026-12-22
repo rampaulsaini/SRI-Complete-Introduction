@@ -327,3 +327,13 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - This is a new explanatory composition, not a recovered original transcript and not evidence of an active SRI robotic production facility, machine-vision line, inspection laboratory or certification.
 - No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
 - Post-commit verification completed on 22 December 2026: the article, SVG, index row, README link and incomplete-archive notice, Archive Status entry, and Recovery Log entry were re-fetched from GitHub; all nine validation checks passed. Article blob SHA: `14f08efdb3e954e9d1640523e01f03a278b2668a`; SVG blob SHA: `0942954f12e15db6496faab8c0bce9b2602eb2a`. The final recovery-log update was then committed and re-fetched.
+
+
+## Part 170 — Industrial Internet of Things, Smart Factory, Digital Twin and Connected Production Systems — 22 दिसंबर 2026
+
+- Added `parts/PART-170.md` as a new Hindi educational composition covering IIoT architecture, sensors, industrial protocols, edge/cloud, digital twins, predictive maintenance, OEE, energy, data governance, OT security, resilience, human oversight and standards.
+- Added `assets/diagrams/part-170-iiot-smart-factory-digital-twin.svg` with accessible title/description and embedded it using a repository-relative Markdown image path.
+- Added Part 170 to `SERIES-INDEX.csv` and linked it from README; updated the incomplete-archive notice to Parts 1–170.
+- This is a new explanatory composition, not a recovered original transcript and not evidence of an active SRI smart factory, IIoT network, digital-twin service or certification.
+- No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
+- Post-commit re-fetch verification is pending.
