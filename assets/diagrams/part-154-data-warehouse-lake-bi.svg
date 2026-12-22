@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+<title id="title">डेटा वेयरहाउस, डेटा लेक और BI विश्लेषिकी प्रवाह</title>
+<desc id="desc">विभिन्न स्रोतों से डेटा ingestion, गुणवत्ता और परिवर्तन के बाद डेटा लेक तथा वेयरहाउस में जाता है; semantic model और BI से निर्णय बनते हैं। शासन, सुरक्षा और lineage सभी चरणों पर लागू हैं।</desc>
+<defs><style>
+text{font-family:Arial,'Noto Sans Devanagari',sans-serif;fill:#172033}.h{font-size:27px;font-weight:700}.s{font-size:20px}.m{font-size:17px}.b{fill:#f3f6fb;stroke:#38577a;stroke-width:2.5}.g{fill:#e8f5ee;stroke:#26734d;stroke-width:2.5}.y{fill:#fff3d9;stroke:#a36a12;stroke-width:2.5}.p{fill:#f1eafe;stroke:#7352a3;stroke-width:2.5}.ln{stroke:#40566f;stroke-width:3;fill:none;marker-end:url(#arr)}.dl{stroke:#80622c;stroke-width:2.5;stroke-dasharray:8 7;fill:none;marker-end:url(#arr)}
+</style><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3z" fill="#40566f"/></marker></defs>
+<rect x="20" y="20" width="1160" height="740" rx="24" fill="#fff" stroke="#d4dce7" stroke-width="2"/>
+<text x="600" y="68" text-anchor="middle" class="h">डेटा वेयरहाउस, डेटा लेक और BI विश्लेषिकी प्रवाह</text>
+<text x="600" y="105" text-anchor="middle" class="m">कच्चे डेटा से भरोसेमंद निर्णय तक</text>
+<rect class="b" x="55" y="155" width="220" height="115" rx="16"/><text x="165" y="198" text-anchor="middle" class="h">डेटा स्रोत</text><text x="165" y="233" text-anchor="middle" class="m">ऐप • CRM • फाइलें</text>
+<rect class="b" x="345" y="155" width="220" height="115" rx="16"/><text x="455" y="198" text-anchor="middle" class="h">Ingestion</text><text x="455" y="233" text-anchor="middle" class="m">Batch • Stream • API</text>
+<rect class="y" x="635" y="155" width="220" height="115" rx="16"/><text x="745" y="198" text-anchor="middle" class="h">तैयारी</text><text x="745" y="233" text-anchor="middle" class="m">सफाई • जाँच • रूपांतरण</text>
+<path class="ln" d="M275 212 H340"/><path class="ln" d="M565 212 H630"/>
+<rect class="g" x="130" y="355" width="390" height="145" rx="18"/><text x="325" y="400" text-anchor="middle" class="h">डेटा लेक (Data Lake)</text><text x="325" y="438" text-anchor="middle" class="s">कच्चा / विविध / अर्ध-संरचित डेटा</text><text x="325" y="470" text-anchor="middle" class="m">Schema-on-read • शोध • ML</text>
+<rect class="p" x="680" y="355" width="390" height="145" rx="18"/><text x="875" y="400" text-anchor="middle" class="h">डेटा वेयरहाउस</text><text x="875" y="438" text-anchor="middle" class="s">साफ़ / एकीकृत / विश्लेषण हेतु</text><text x="875" y="470" text-anchor="middle" class="m">Schema-on-write • SQL • BI</text>
+<path class="ln" d="M745 270 V315 H325 V350"/><path class="ln" d="M745 270 V315 H875 V350"/>
+<rect class="b" x="365" y="565" width="470" height="90" rx="16"/><text x="600" y="603" text-anchor="middle" class="h">Semantic Layer / Metrics</text><text x="600" y="632" text-anchor="middle" class="m">साझा परिभाषाएँ • KPI • Business Rules</text>
+<path class="ln" d="M325 500 V535 H600 V560"/><path class="ln" d="M875 500 V535 H600"/>
+<rect class="y" x="430" y="690" width="340" height="48" rx="14"/><text x="600" y="722" text-anchor="middle" class="s">BI डैशबोर्ड • रिपोर्ट • निर्णय</text><path class="ln" d="M600 655 V685"/>
+<rect class="b" x="55" y="565" width="245" height="90" rx="14"/><text x="177" y="603" text-anchor="middle" class="h">Data Governance</text><text x="177" y="632" text-anchor="middle" class="m">मालिकाना • गुणवत्ता • नीति</text>
+<rect class="b" x="900" y="565" width="245" height="90" rx="14"/><text x="1022" y="603" text-anchor="middle" class="h">सुरक्षा व Lineage</text><text x="1022" y="632" text-anchor="middle" class="m">पहुँच • स्रोत • ऑडिट</text>
+<path class="dl" d="M300 610 H355"/><path class="dl" d="M845 610 H895"/>
+</svg>
