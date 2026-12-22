@@ -125,3 +125,9 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - This is a new explanatory composition, not a recovered original transcript and not evidence that SRI has deployed these controls.
 - No Automission, Heart View, production deployment, customer outreach, pricing, payment flow or live SRI data-protection system was changed or activated.
 - File-level verification details are recorded after the post-commit re-fetch below.
+
+- Markdown blob SHA: `bb8aefe911817b4033c3ea778640d6ec2d4229b7`.
+- SVG blob SHA: `c162e10171c6694f064264c584b7380e32ae7efe`.
+- Index blob SHA: `aadfe258ff8d80ade8569c15e118382cf3ba470f`.
+- README blob SHA: `bca740211a09dae01afadf97226d1927d18ef02a`.
+- Re-fetched all six content and metadata files from GitHub; expected Part 150 references and SVG embedding were confirmed.
