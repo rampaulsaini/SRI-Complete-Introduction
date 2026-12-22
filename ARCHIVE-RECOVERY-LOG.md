@@ -185,3 +185,12 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - Added Part 156 to SERIES-INDEX.csv and linked it from README.
 - This is a new explanatory composition, not a recovered original transcript and not evidence of a live SRI AI/ML deployment.
 - No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
+
+
+## Part 157 — Knowledge Representation and Expert Systems — 22 दिसंबर 2026
+
+- Added parts/PART-157.md as a new Hindi educational composition covering knowledge representation, taxonomies and ontologies, semantic/knowledge graphs, logic, rule chaining, reasoning types, uncertainty, expert systems, planning, constraint satisfaction, neuro-symbolic AI, explainability, provenance, safety and validation.
+- Added assets/diagrams/part-157-knowledge-representation-expert-systems.svg and embedded it with a repository-relative Markdown image path.
+- Added Part 157 to SERIES-INDEX.csv and linked it from README.
+- This is a new explanatory composition, not a recovered original transcript and not evidence of a live SRI knowledge graph, expert system or autonomous decision deployment.
+- No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
