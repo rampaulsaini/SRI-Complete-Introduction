@@ -365,3 +365,12 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - This is a new explanatory composition, not a recovered original transcript and not evidence of an active SRI AI Management System, independent model-audit service, certified compliance or customer-deployed autonomous AI system.
 - No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
 - Post-commit verification completed on 22 December 2026: re-fetched the article, SVG, index, README, archive status and recovery log from GitHub; all nine checks passed (article title, relative SVG path, SVG root, accessible SVG title/description, index row, README link, incomplete-archive notice, archive-status entry and recovery-log entry). Article blob SHA: `6eee262d5de22224032c3676ec042669bcd3f001`; SVG blob SHA: `075280141a4d438296a66d254f5ff7f5aa00ab06`. The final verification record was committed and re-fetched.
+
+## Part 174 — AI Safety Engineering, Privacy-Enhancing Technologies, Secure Model Operations and Responsible AI Infrastructure — 22 दिसंबर 2026
+
+- Added `parts/PART-174.md` as a new Hindi educational composition covering AI threat modeling, defensive prompt-injection controls, least privilege, supply-chain security, PETs, differential privacy, federated learning, secure model operations, cloud/container security, testing, incident response and relevant standards.
+- Added `assets/diagrams/part-174-ai-safety-privacy-secure-ops.svg` with accessible title/description and embedded it using a repository-relative Markdown image path.
+- Added Part 174 to `SERIES-INDEX.csv` and linked it from README; updated the incomplete-archive notice to Parts 1–174.
+- This is a new explanatory composition, not a recovered original transcript and not evidence of an active SRI secure-AI infrastructure, certified privacy service, independent red-team facility or production model registry.
+- No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
+- Post-commit re-fetch verification is in progress.
