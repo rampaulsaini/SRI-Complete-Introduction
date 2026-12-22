@@ -375,3 +375,16 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - यह नया शैक्षिक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI औद्योगिक संयंत्र, रखरखाव सेवा, CMMS/EAM deployment या प्रमाणन का प्रमाण नहीं।
 - भाग 1–167 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
 - लेख, SVG और चारों metadata फाइलों को GitHub से पुनः-fetch करके जाँचा गया; सभी नौ सत्यापन जाँच सफल रहीं।
+
+
+## Part 168 — Industrial Control Systems, Process Automation, SCADA and Operational Technology Security — 22 दिसंबर 2026
+
+| फ़ाइल | स्थिति |
+|---|---|
+| parts/PART-168.md | जोड़ी गई; post-commit re-fetch सत्यापन लंबित |
+| assets/diagrams/part-168-industrial-control-ot-security.svg | जोड़ा गया; post-commit re-fetch सत्यापन लंबित |
+
+- लेख में ICS, IT और OT का अंतर, नियंत्रण चक्र, सेंसर, PLC, DCS, SCADA, PID, औद्योगिक संचार, SIS, अलार्म, परिवर्तन नियंत्रण, OT साइबर सुरक्षा, बैकअप, Industry 4.0, मानव सुरक्षा और संबंधित मानक शामिल हैं।
+- SVG चित्र लेख में repository-relative Markdown path से एम्बेड है।
+- यह नया शैक्षिक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI औद्योगिक नियंत्रण प्रणाली, SCADA/PLC नेटवर्क, OT सुरक्षा सेवा या प्रमाणन का प्रमाण नहीं।
+- भाग 1–168 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
