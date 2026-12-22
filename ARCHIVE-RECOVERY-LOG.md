@@ -374,3 +374,12 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - This is a new explanatory composition, not a recovered original transcript and not evidence of an active SRI secure-AI infrastructure, certified privacy service, independent red-team facility or production model registry.
 - No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
 - Post-commit verification completed on 22 December 2026: re-fetched the article, SVG, index, README, archive status and recovery log from GitHub; all nine checks passed (article title, relative SVG path, SVG root, accessible SVG title/description, index row, README link, incomplete-archive notice, archive-status entry and recovery-log entry). Article blob SHA: `fd4b613196a113458b36df20915e927af4b7b314`; SVG blob SHA: `a37024927e9c56e4766e994269202e9f89cdd7cd`. The final verification record was committed and re-fetched.
+
+## Part 175 — AI Infrastructure Scalability, GPU/Cloud Resource Management, Energy Efficiency and Sustainable Computing — 22 दिसंबर 2026
+
+- Added `parts/PART-175.md` as a new Hindi educational composition covering AI compute, GPU memory, distributed training, storage/network, cloud/on-premises choices, TCO, benchmarking, energy/carbon impact, efficiency, scheduling, fault tolerance and observability.
+- Added `assets/diagrams/part-175-ai-infrastructure-sustainable-computing.svg` with accessible title/description and embedded it using a repository-relative Markdown image path.
+- Added Part 175 to `SERIES-INDEX.csv` and linked it from README; updated the incomplete-archive notice to Parts 1–175.
+- This is a new explanatory composition, not a recovered original transcript and not evidence of an active SRI GPU cluster, data centre, production AI compute platform or certified energy efficiency.
+- No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
+- Post-commit re-fetch verification is in progress.
