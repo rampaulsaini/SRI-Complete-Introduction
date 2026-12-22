@@ -181,3 +181,4 @@ part,title,status,file
 180,"AI Applications, Retrieval-Augmented Generation (RAG), Vector Databases and Enterprise Knowledge Systems",NORMALIZED_TRANSCRIPTION,parts/PART-180.md
 181,"AI Agents, Tool Calling, Workflow Orchestration and Human-in-the-Loop Systems",NORMALIZED_TRANSCRIPTION,parts/PART-181.md
 182,"AI Agent Security, Permission Boundaries, Sandboxing and Autonomous System Governance",NORMALIZED_TRANSCRIPTION,parts/PART-182.md
+183,"AI Agent Identity, Authentication, Credential Security and Secure Tool Access",NORMALIZED_TRANSCRIPTION,parts/PART-183.md
