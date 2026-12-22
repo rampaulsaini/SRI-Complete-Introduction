@@ -483,3 +483,16 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - यह नया शैक्षिक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI GPU cluster, data centre, production AI compute platform या प्रमाणित ऊर्जा दक्षता का प्रमाण नहीं।
 - भाग 1–175 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
 - लेख, SVG, index, README, archive status और recovery log को GitHub से पुनः-fetch करके जाँचा गया; सभी नौ सत्यापन जाँच सफल रहीं।
+
+## Part 176 — AI Model Evaluation, Performance Measurement, Quality Assurance and Continuous Monitoring — 22 दिसंबर 2026
+
+| फ़ाइल | स्थिति |
+|---|---|
+| parts/PART-176.md | GitHub से पुनः-fetch करके सत्यापित; blob SHA `788a996b3aa7049659ca3d93d63485acc54ab3f9` |
+| assets/diagrams/part-176-ai-model-evaluation-quality-monitoring.svg | GitHub से पुनः-fetch करके सत्यापित; blob SHA `4bb7a2cb9115d9b088ffd29e86bb5956bf0db10e` |
+
+- लेख में dataset quality, train/validation/test विभाजन, classification/regression metrics, generative AI और RAG evaluation, human review, fairness, robustness, calibration, performance, release gates, drift monitoring और incident response शामिल हैं।
+- SVG चित्र लेख में repository-relative Markdown path से एम्बेड है।
+- यह नया शैक्षिक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI मॉडल के benchmark, audit, production monitoring या प्रमाणित QA programme का प्रमाण नहीं।
+- भाग 1–176 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
+- अंतिम post-commit सत्यापन अभी जारी है।
