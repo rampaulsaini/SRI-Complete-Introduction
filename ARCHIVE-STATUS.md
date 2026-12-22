@@ -109,3 +109,17 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - Markdown blob SHA: `6c927264e0863dc6f857f6ceabcb6e738787ea40`.
 - SVG blob SHA: `fff60816e145df5539803355377d5d059e3a6e0d`.
 - Markdown में एम्बेड किया गया relative image path `../assets/diagrams/part-147-encryption-decryption.svg` है; संबंधित SVG फ़ाइल GitHub से सफलतापूर्वक पुनः-fetch हुई।
+
+
+## Part 148 — Universal Digital Identity and Authentication Science
+
+| फ़ाइल | स्थिति |
+|---|---|
+| `parts/PART-148.md` | GitHub से पुनः-fetch करके सत्यापित |
+| `assets/diagrams/part-148-identity-authentication.svg` | GitHub से पुनः-fetch करके सत्यापित |
+
+- Markdown blob SHA: `f610ef93d1a253dd1a6fd3f0651117ca06f58c0c`.
+- SVG blob SHA: `063dc8aeaffac06a3b2bf60bcdc0c719c2999334`.
+- Markdown में स्थानीय चित्र का relative path मौजूद है और संबंधित SVG repository से सफलतापूर्वक fetch हुई।
+- यह नया व्याख्यात्मक लेख है; किसी पुराने अनुपलब्ध मूल भाग की पुनर्प्राप्ति नहीं।
+- इस जोड़ से भाग 1–155 या पूरी श्रृंखला के संरक्षण का दावा नहीं किया जाता।
