@@ -522,3 +522,16 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - यह नया शैक्षिक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI training cluster, trained model, fine-tuning pipeline या production deployment का प्रमाण नहीं।
 - भाग 1–178 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
 - लेख, SVG, index, README, archive status और recovery log को GitHub से पुनः-fetch करके जाँचा गया; सभी नौ सत्यापन जाँच सफल रहीं (article title, relative SVG path, SVG root, accessible SVG title/description, index row, README link, incomplete-archive notice, archive-status entry और recovery-log entry)।
+
+## Part 179 — AI Inference Serving, Model Deployment, APIs and Model Lifecycle Operations — 22 दिसंबर 2026
+
+| फ़ाइल | स्थिति |
+|---|---|
+| parts/PART-179.md | GitHub पर जोड़ी गई; अंतिम blob SHA सत्यापन के बाद दर्ज होगा |
+| assets/diagrams/part-179-ai-inference-serving-model-deployment-apis-lifecycle.svg | GitHub पर जोड़ी गई; अंतिम blob SHA सत्यापन के बाद दर्ज होगा |
+
+- लेख में inference और serving, API contracts, authentication, validation, latency/throughput, batching, streaming, caching, scaling, optimization, deployment strategies, monitoring, rollback, privacy और governance शामिल हैं।
+- SVG चित्र लेख में repository-relative Markdown path से एम्बेड है।
+- यह नया शैक्षिक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI inference server, deployed model, API, model-hosting service या production operation का प्रमाण नहीं।
+- भाग 1–179 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
+- नौ-बिंदु GitHub पुनः-fetch सत्यापन लंबित है।
