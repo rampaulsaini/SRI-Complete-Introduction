@@ -423,11 +423,11 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 
 | फ़ाइल | स्थिति |
 |---|---|
-| parts/PART-171.md | जोड़ी गई; पुनः-fetch सत्यापन लंबित |
-| assets/diagrams/part-171-cyber-physical-systems.svg | जोड़ा गया; पुनः-fetch सत्यापन लंबित |
+| parts/PART-171.md | GitHub से पुनः-fetch करके सत्यापित; blob SHA `5b8a72aaeeea084c5dc018dc2e24c36a98f4449b` |
+| assets/diagrams/part-171-cyber-physical-systems.svg | GitHub से पुनः-fetch करके सत्यापित; blob SHA `084131391ad7edf5952778a0476a069e13d99943` |
 
 - लेख में CPS components, feedback, real-time systems, distributed CPS, Systems of Systems, interoperability, autonomy, human oversight, functional safety, cybersecurity, resilience, simulation, verification and lifecycle governance शामिल हैं।
 - SVG चित्र लेख में repository-relative Markdown path से एम्बेड है।
 - यह नया शैक्षिक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI CPS सुविधा, स्वायत्त औद्योगिक नियंत्रण या प्रमाणन का प्रमाण नहीं।
 - भाग 1–171 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
-- पुनः-fetch सत्यापन लंबित।
+- लेख, SVG, index, README, archive status और recovery log को GitHub से पुनः-fetch करके जाँचा गया; सभी नौ सत्यापन जाँच सफल रहीं।
