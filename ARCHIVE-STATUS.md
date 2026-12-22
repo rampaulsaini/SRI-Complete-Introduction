@@ -367,10 +367,11 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 
 | फ़ाइल | स्थिति |
 |---|---|
-| parts/PART-167.md | जोड़ी गई; post-commit re-fetch सत्यापन लंबित |
-| assets/diagrams/part-167-industrial-asset-reliability.svg | जोड़ा गया; post-commit re-fetch सत्यापन लंबित |
+| parts/PART-167.md | GitHub से पुनः-fetch करके सत्यापित |
+| assets/diagrams/part-167-industrial-asset-reliability.svg | GitHub से पुनः-fetch करके सत्यापित |
 
 - लेख में औद्योगिक परिसंपत्तियाँ, जीवनचक्र, criticality, preventive/condition-based/predictive maintenance, निरीक्षण, CMMS/EAM, विश्वसनीयता माप, FMEA, स्पेयर पार्ट्स, LOTO, डिजिटल ट्विन, सुरक्षा और पर्यावरणीय जिम्मेदारी शामिल हैं।
 - SVG चित्र लेख में repository-relative Markdown path से एम्बेड है।
 - यह नया शैक्षिक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI औद्योगिक संयंत्र, रखरखाव सेवा, CMMS/EAM deployment या प्रमाणन का प्रमाण नहीं।
 - भाग 1–167 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
+- लेख, SVG और चारों metadata फाइलों को GitHub से पुनः-fetch करके जाँचा गया; सभी नौ सत्यापन जाँच सफल रहीं।
