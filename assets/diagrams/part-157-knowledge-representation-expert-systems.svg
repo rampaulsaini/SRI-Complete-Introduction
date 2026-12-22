@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">ज्ञान प्रतिनिधित्व और विशेषज्ञ प्रणाली</title><desc id="desc">वास्तविक दुनिया के तथ्यों से ज्ञान आधार, नियम और तर्क इंजन होते हुए निष्कर्ष, स्पष्टीकरण और मानव समीक्षा तक की प्रक्रिया।</desc>
+<defs><style>text{font-family:Arial,sans-serif;fill:#172033}.h{font-size:30px;font-weight:700}.b{font-size:22px;font-weight:700}.s{font-size:18px}.n{font-size:16px}.box{stroke:#52657d;stroke-width:2}.blue{fill:#e7f0ff;stroke:#3769a8}.green{fill:#e6f5ed;stroke:#36815d}.gold{fill:#fff3d8;stroke:#a77922}.purple{fill:#f0eaff;stroke:#7454a8}.gray{fill:#f3f6fa;stroke:#65758b}.arr{stroke:#52657d;stroke-width:3;fill:none;marker-end:url(#m)}</style><marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L0 6L9 3z" fill="#52657d"/></marker></defs>
+<rect x="15" y="15" width="1170" height="770" rx="24" fill="#fff" stroke="#c8d1dc" stroke-width="2"/>
+<text x="600" y="58" text-anchor="middle" class="h">ज्ञान प्रतिनिधित्व → तर्क → निर्णय-सहायता</text>
+<text x="600" y="91" text-anchor="middle" class="s">Knowledge Representation • Reasoning • Expert Systems</text>
+<rect x="55" y="135" width="220" height="115" rx="15" class="box gray"/><text x="165" y="174" text-anchor="middle" class="b">वास्तविक दुनिया</text><text x="165" y="207" text-anchor="middle" class="s">तथ्य • स्रोत • अनुभव</text>
+<rect x="345" y="135" width="235" height="115" rx="15" class="box blue"/><text x="462" y="174" text-anchor="middle" class="b">ज्ञान निरूपण</text><text x="462" y="207" text-anchor="middle" class="s">तथ्य • संबंध • नियम</text>
+<rect x="650" y="135" width="235" height="115" rx="15" class="box purple"/><text x="767" y="174" text-anchor="middle" class="b">ज्ञान आधार</text><text x="767" y="207" text-anchor="middle" class="s">Ontology • Graph • Rules</text>
+<rect x="955" y="135" width="190" height="115" rx="15" class="box gold"/><text x="1050" y="174" text-anchor="middle" class="b">तर्क इंजन</text><text x="1050" y="207" text-anchor="middle" class="s">Inference</text>
+<path d="M275 192H340M580 192H645M885 192H950" class="arr"/>
+<rect x="165" y="330" width="260" height="145" rx="16" class="box blue"/><text x="295" y="370" text-anchor="middle" class="b">प्रतिनिधित्व के रूप</text><text x="190" y="408" class="s">• Taxonomy / Ontology</text><text x="190" y="438" class="s">• Semantic / Knowledge Graph</text><text x="190" y="465" class="s">• Logic / Rules / RDF</text>
+<rect x="470" y="330" width="260" height="145" rx="16" class="box purple"/><text x="600" y="370" text-anchor="middle" class="b">तर्क के तरीके</text><text x="495" y="408" class="s">• Deduction / Induction</text><text x="495" y="438" class="s">• Abduction / Probability</text><text x="495" y="465" class="s">• Forward / Backward chaining</text>
+<rect x="775" y="330" width="260" height="145" rx="16" class="box gold"/><text x="905" y="370" text-anchor="middle" class="b">विशेषज्ञ प्रणाली</text><text x="800" y="408" class="s">• Knowledge base</text><text x="800" y="438" class="s">• Inference engine</text><text x="800" y="465" class="s">• Explanation facility</text>
+<path d="M1050 250V290H295V325M1050 290H600V325M1050 290H905V325" class="arr"/>
+<rect x="265" y="555" width="670" height="105" rx="16" class="box green"/><text x="600" y="595" text-anchor="middle" class="b">निष्कर्ष + कारण/स्पष्टीकरण</text><text x="600" y="630" text-anchor="middle" class="s">प्रमाण-स्रोत • नियम-पथ • अनिश्चितता • विरोधाभास</text>
+<path d="M600 475V550" class="arr"/>
+<rect x="95" y="700" width="1010" height="55" rx="14" class="box gray"/><text x="600" y="735" text-anchor="middle" class="s">मानव समीक्षा • अधिकार/गोपनीयता • समय-वैधता • संस्करण • ऑडिट • सुधार</text>
+<path d="M600 660V695" class="arr"/>
+</svg>
