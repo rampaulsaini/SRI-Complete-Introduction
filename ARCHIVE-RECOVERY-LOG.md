@@ -131,3 +131,12 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - Index blob SHA: `aadfe258ff8d80ade8569c15e118382cf3ba470f`.
 - README blob SHA: `bca740211a09dae01afadf97226d1927d18ef02a`.
 - Re-fetched all six content and metadata files from GitHub; expected Part 150 references and SVG embedding were confirmed.
+
+
+## Part 151 — Data Governance and Stewardship — 22 December 2026
+
+- Added parts/PART-151.md as a new Hindi educational article on governance roles, stewardship, domains, glossary, catalog, lineage, quality, master/reference data, data products, decision rights and AI data governance.
+- Added assets/diagrams/part-151-data-governance-cycle.svg and embedded it in Markdown with a repository-relative path.
+- Added Part 151 to SERIES-INDEX.csv and linked it from README.
+- This is a new explanatory composition, not a recovered original transcript and not evidence of a live SRI governance deployment.
+- No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
