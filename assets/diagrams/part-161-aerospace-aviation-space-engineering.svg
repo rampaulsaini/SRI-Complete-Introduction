@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">एयरोस्पेस और अंतरिक्ष अभियांत्रिकी: प्रणालियों का मानचित्र</title>
+<desc id="desc">विमानन और अंतरिक्ष प्रणालियों के साझा अभियांत्रिकी आधार, विमान के चार बल, प्रणोदन, उपग्रह और मिशन जीवनचक्र का शैक्षिक चित्र।</desc>
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6 Z" fill="#2563eb"/></marker><style>
+.bg{fill:#f8fafc}.box{stroke-width:2;rx:18}.h{font:700 29px sans-serif;fill:#0f172a}.t{font:700 22px sans-serif;fill:#0f172a}.s{font:17px sans-serif;fill:#334155}.a{stroke:#2563eb;stroke-width:4;fill:none;marker-end:url(#arr)}
+</style></defs>
+<rect class="bg" width="1200" height="820"/>
+<text x="600" y="48" text-anchor="middle" class="h">एयरोस्पेस अभियांत्रिकी: वायुमंडल से अंतरिक्ष तक</text>
+<rect x="65" y="95" width="480" height="175" class="box" fill="#dbeafe" stroke="#2563eb"/>
+<text x="305" y="135" text-anchor="middle" class="t">Aeronautical Engineering</text>
+<text x="305" y="171" text-anchor="middle" class="s">विमान • हेलीकॉप्टर • ड्रोन</text>
+<text x="305" y="201" text-anchor="middle" class="s">Aerodynamics • Lift/Drag</text>
+<text x="305" y="231" text-anchor="middle" class="s">Aircraft propulsion • Flight control</text>
+<rect x="655" y="95" width="480" height="175" class="box" fill="#ede9fe" stroke="#7c3aed"/>
+<text x="895" y="135" text-anchor="middle" class="t">Astronautical Engineering</text>
+<text x="895" y="171" text-anchor="middle" class="s">रॉकेट • उपग्रह • अंतरिक्ष यान</text>
+<text x="895" y="201" text-anchor="middle" class="s">Propulsion • Orbital mechanics</text>
+<text x="895" y="231" text-anchor="middle" class="s">Space navigation • Mission systems</text>
+<rect x="250" y="330" width="700" height="130" class="box" fill="#dcfce7" stroke="#15803d"/>
+<text x="600" y="371" text-anchor="middle" class="t">साझा अभियांत्रिकी आधार</text>
+<text x="600" y="408" text-anchor="middle" class="s">गणित • भौतिकी • सामग्री • ऊर्जा • नियंत्रण • सॉफ्टवेयर</text>
+<text x="600" y="436" text-anchor="middle" class="s">सुरक्षा • विश्वसनीयता • परीक्षण • मानव कारक</text>
+<path class="a" d="M305 270 V305 H450 V325 M895 270 V305 H750 V325"/>
+<rect x="65" y="520" width="330" height="190" class="box" fill="#fef3c7" stroke="#b45309"/>
+<text x="230" y="560" text-anchor="middle" class="t">विमान उड़ान</text>
+<text x="230" y="600" text-anchor="middle" class="s">Lift ↑   Weight ↓</text>
+<text x="230" y="634" text-anchor="middle" class="s">Thrust →   Drag ←</text>
+<text x="230" y="674" text-anchor="middle" class="s">स्थिरता और नियंत्रण</text>
+<rect x="435" y="520" width="330" height="190" class="box" fill="#e0f2fe" stroke="#0284c7"/>
+<text x="600" y="560" text-anchor="middle" class="t">मिशन जीवनचक्र</text>
+<text x="600" y="600" text-anchor="middle" class="s">आवश्यकता → डिजाइन → परीक्षण</text>
+<text x="600" y="634" text-anchor="middle" class="s">एकीकरण → संचालन → समापन</text>
+<text x="600" y="674" text-anchor="middle" class="s">हर चरण में प्रमाण और समीक्षा</text>
+<rect x="805" y="520" width="330" height="190" class="box" fill="#fce7f3" stroke="#db2777"/>
+<text x="970" y="560" text-anchor="middle" class="t">अंतरिक्ष प्रणाली</text>
+<text x="970" y="600" text-anchor="middle" class="s">Launch • Orbit • Satellite</text>
+<text x="970" y="634" text-anchor="middle" class="s">Power • Thermal • Communication</text>
+<text x="970" y="674" text-anchor="middle" class="s">Navigation • Payload • Safety</text>
+<path class="a" d="M600 460 V500 H230 V515 M600 460 V515 M600 500 H970 V515"/>
+<text x="600" y="770" text-anchor="middle" class="s">मुख्य नियम: क्षमता का दावा केवल सत्यापित परीक्षण, अनुमोदन और परिचालन सीमा के आधार पर।</text>
+</svg>
