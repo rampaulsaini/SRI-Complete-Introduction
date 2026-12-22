@@ -219,3 +219,16 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - SVG चित्र Markdown में repository-relative path से एम्बेड है।
 - यह नया व्याख्यात्मक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और SRI में किसी सक्रिय analytics/decision platform का प्रमाण नहीं।
 - भाग 1–155 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
+
+
+## Part 156 — Universal Artificial Intelligence, Machine Learning and Predictive Intelligence — 22 दिसंबर 2026
+
+| फ़ाइल | स्थिति |
+|---|---|
+| parts/PART-156.md | जोड़ी गई; GitHub से पुनः-fetch करके सत्यापित |
+| assets/diagrams/part-156-ai-ml-predictive-intelligence.svg | जोड़ा गया; GitHub से पुनः-fetch करके सत्यापित |
+
+- लेख में AI के दृष्टिकोण, supervised/unsupervised/self-supervised/reinforcement learning, neural networks, मॉडल परिवार, डेटा तैयारी, प्रशिक्षण/परीक्षण, मूल्यांकन माप, forecasting, Generative AI, RAG, agents, explainability, सुरक्षा, MLOps, लागत और सत्यापन मैट्रिक्स शामिल हैं।
+- SVG चित्र Markdown में repository-relative path से एम्बेड है।
+- यह नया व्याख्यात्मक लेख है, पुराने मूल भाग की पुनर्प्राप्ति नहीं और किसी सक्रिय SRI AI/ML deployment का प्रमाण नहीं।
+- भाग 1–156 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
