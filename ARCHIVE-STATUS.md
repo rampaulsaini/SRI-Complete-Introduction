@@ -342,8 +342,8 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 
 | फ़ाइल | स्थिति |
 |---|---|
-| parts/PART-165.md | जोड़ी गई; post-commit re-fetch सत्यापन लंबित |
-| assets/diagrams/part-165-materials-science.svg | जोड़ा गया; post-commit re-fetch सत्यापन लंबित |
+| parts/PART-165.md | GitHub से पुनः-fetch करके सत्यापित |
+| assets/diagrams/part-165-materials-science.svg | GitHub से पुनः-fetch करके सत्यापित |
 
 - लेख में पदार्थ संरचना, परमाणु बंध, क्रिस्टलीय/अमोर्फ अवस्था, धातु, सिरेमिक, पॉलिमर, कंपोजिट, यांत्रिक/तापीय/विद्युत गुण, संक्षारण, मिश्रधातु, अर्धचालक, नैनो-पदार्थ, प्रसंस्करण, परीक्षण, सुरक्षा और जीवन-चक्र शामिल हैं।
 - SVG चित्र लेख में repository-relative Markdown path से एम्बेड है।
