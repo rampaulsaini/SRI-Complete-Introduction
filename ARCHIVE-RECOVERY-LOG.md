@@ -203,3 +203,13 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - Added Part 158 to SERIES-INDEX.csv and linked it from README.
 - This is a new explanatory composition, not a recovered original transcript and not evidence of a live SRI autonomous-agent deployment.
 - No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
+
+
+## Part 159 — Robotics, Embodied Intelligence and Human–Robot Interaction — 22 दिसंबर 2026
+
+- Added parts/PART-159.md as a new Hindi educational composition covering robotics foundations, embodied intelligence, robot types, mechanisms, sensors, actuators, control, kinematics/dynamics, localization/SLAM, motion planning, HRI/HRC, ROS 2 concepts, simulation, safety, cybersecurity, ethics and validation.
+- Added assets/diagrams/part-159-robotics-embodied-intelligence-hri.svg and embedded it with a repository-relative Markdown image path.
+- Added Part 159 to SERIES-INDEX.csv and linked it from README.
+- This is a new explanatory composition, not a recovered original transcript and not evidence of a live SRI robotics or ROS deployment.
+- No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
+- Post-commit re-fetch verification is pending.
