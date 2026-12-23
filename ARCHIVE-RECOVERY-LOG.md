@@ -1065,3 +1065,13 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - SERIES-INDEX.csv blob SHA: `758797575987facdf396a0bc0e4f2ec8365618c6`। README.md blob SHA: `f17adf22f8c54bdfe06bae4e57b3bb04d259ab41`।
 - इस अंतिम metadata record के बाद Archive Status और Recovery Log दोनों को पुनः fetch कर उनकी उपस्थिति तथा Part 217 entry जाँची जाएगी; अंतिम blob SHA उत्तर में दिए जाएँगे।
 - शैक्षिक सामग्री SRI के वास्तविक production release controls या deployment safety का प्रमाण नहीं है। कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+
+
+## भाग 218 — संरक्षण कार्य — 23 दिसंबर 2026
+
+- GitHub main पर नया हिंदी लेख `parts/PART-218.md` और सुलभ SVG `assets/diagrams/part-218-software-product-operations-observability-patch-management.svg` जोड़े गए।
+- README में भाग 218 लिंक और Parts 1–218 का incomplete archive notice जोड़ा; SERIES-INDEX.csv में Part 218 की नई पंक्ति जोड़ी।
+- विषय: Software Product Operations, observability, SLI/SLO/SLA, alerting, incident response, postmortem, patch management, dependency lifecycle, capacity, backup/restore, customer support और AI Agent operations।
+- आधिकारिक संदर्भ लेख में सूचीबद्ध हैं। लेख नया शैक्षिक लेख है; किसी पुराने भाग की शब्दशः पुनर्प्राप्ति नहीं।
+- SRI के वास्तविक production संचालन या नियंत्रण लागू होने का दावा नहीं। कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+- अंतिम छह-फाइल पुनः-जाँच और blob SHA का रिकॉर्ड अगले सत्यापन खंड में जोड़ा जाएगा।
