@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">AI Agent Incident Response और Digital Forensics</title>
+<desc id="desc">तैयारी और निगरानी से सुरक्षा संकेत मिलते हैं। घटना की पुष्टि और severity तय होने पर containment, evidence preservation और forensic investigation की जाती है। फिर eradication, सुरक्षित recovery, communication और lessons learned से सुधार होता है।</desc>
+<defs>
+ <marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12Z" fill="#53697e"/></marker>
+ <style>
+ .t{font:700 29px sans-serif;fill:#17324a}.s{font:18px sans-serif;fill:#53697e}
+ .h{font:700 19px sans-serif;fill:#19364d;text-anchor:middle}.p{font:15px sans-serif;fill:#40566b;text-anchor:middle}
+ .b{stroke-width:2.5;rx:18}.blue{fill:#edf5fc;stroke:#47769d}.green{fill:#eaf7f0;stroke:#43866b}.gold{fill:#fff5e7;stroke:#b98035}.purple{fill:#f2effa;stroke:#7967a5}.red{fill:#fff0ef;stroke:#b65e59}
+ .a{fill:none;stroke:#53697e;stroke-width:3;marker-end:url(#arr)}
+ .dash{fill:none;stroke:#71869a;stroke-width:2.5;stroke-dasharray:8 7}
+ </style>
+</defs>
+<rect width="1200" height="760" fill="#fff"/>
+<text x="600" y="48" class="t" text-anchor="middle">AI Agent Incident Response Lifecycle</text>
+<text x="600" y="80" class="s" text-anchor="middle">Detect → Validate → Contain → Investigate → Recover → Improve</text>
+
+<rect x="55" y="140" width="225" height="118" class="b blue"/>
+<text x="167" y="180" class="h">Prepare &amp; Protect</text><text x="167" y="211" class="p">Assets • Roles • Playbooks</text><text x="167" y="235" class="p">Logs • Access Controls</text>
+
+<rect x="335" y="140" width="225" height="118" class="b gold"/>
+<text x="447" y="180" class="h">Detect &amp; Triage</text><text x="447" y="211" class="p">Signals • Correlation</text><text x="447" y="235" class="p">Severity • Scope</text>
+
+<rect x="615" y="140" width="225" height="118" class="b red"/>
+<text x="727" y="180" class="h">Contain</text><text x="727" y="211" class="p">Limit Access / Impact</text><text x="727" y="235" class="p">Protect People &amp; Service</text>
+
+<rect x="895" y="140" width="250" height="118" class="b purple"/>
+<text x="1020" y="180" class="h">Preserve Evidence</text><text x="1020" y="211" class="p">Logs • Hashes • Timeline</text><text x="1020" y="235" class="p">Chain of Custody</text>
+
+<path d="M280 199H327 M560 199H607 M840 199H887" class="a"/>
+
+<rect x="895" y="350" width="250" height="118" class="b gold"/>
+<text x="1020" y="390" class="h">Forensic Analysis</text><text x="1020" y="421" class="p">Identity • Host • Network</text><text x="1020" y="445" class="p">Agent / Model / RAG Traces</text>
+
+<rect x="615" y="350" width="225" height="118" class="b red"/>
+<text x="727" y="390" class="h">Eradicate</text><text x="727" y="421" class="p">Root Cause • Fix</text><text x="727" y="445" class="p">Remove Persistence</text>
+
+<rect x="335" y="350" width="225" height="118" class="b green"/>
+<text x="447" y="390" class="h">Recover &amp; Validate</text><text x="447" y="421" class="p">Clean Restore • Test</text><text x="447" y="445" class="p">Controlled Reopening</text>
+
+<rect x="55" y="350" width="225" height="118" class="b blue"/>
+<text x="167" y="390" class="h">Communicate</text><text x="167" y="421" class="p">Leaders • Users • Partners</text><text x="167" y="445" class="p">Facts • Unknowns • Updates</text>
+
+<path d="M1020 258V342" class="a"/>
+<path d="M895 409H848" class="a"/>
+<path d="M615 409H568" class="a"/>
+<path d="M335 409H288" class="a"/>
+
+<rect x="110" y="565" width="980" height="115" class="b green"/>
+<text x="600" y="605" class="h">Post-Incident Review &amp; Continuous Improvement</text>
+<text x="600" y="638" class="p">Root Cause • Lessons Learned • Remediation Owners • Metrics • Playbook Re-test</text>
+<path d="M167 468V535H600V557" class="dash"/>
+<path d="M447 468V535" class="dash"/>
+<path d="M727 468V535" class="dash"/>
+<path d="M1020 468V535H600" class="dash"/>
+</svg>
