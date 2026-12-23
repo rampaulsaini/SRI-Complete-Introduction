@@ -813,3 +813,14 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - GitHub से लेख, SVG, SERIES-INDEX.csv, README.md, ARCHIVE-STATUS.md और ARCHIVE-RECOVERY-LOG.md पुनः प्राप्त किए गए। सभी नौ checks सफल रहे: article title, relative SVG path, SVG root, accessible title/description, index row, README link, incomplete archive notice, Archive Status entry और Recovery Log entry।
 - Article blob SHA: 06b3cb67d1785a902b6300c4fc0306ccc6f3f36b; SVG blob SHA: ef323fdc3a412ebd381897d040fcaa9647cc95f4; Index blob SHA: 995600d15dc8c4529b8ec5524794b4891764b0bc; README blob SHA: 1ab023a0b981664c20b89f7fc6bfa7e97f51a209.
 - अंतिम सत्यापन तिथि: 23 दिसंबर 2026। कोई production deployment या बाहरी संचार नहीं किया गया।
+
+
+## भाग 195 — AI Agent Disaster Recovery, Business Continuity, Backup Strategy एवं Operational Recovery Planning — 23 दिसंबर 2026
+
+- नया हिंदी शैक्षिक लेख `parts/PART-195.md` जोड़ा गया; इसमें BIA, RTO/RPO/MTD, backup प्रकार, 3-2-1-1-0, immutable/offline backup, recovery architecture, AI-specific assets, restore/failover/failback, incident roles और recovery drills शामिल हैं।
+- सुलभ SVG `assets/diagrams/part-195-ai-agent-disaster-recovery-business-continuity.svg` जोड़ा गया और लेख में relative Markdown image path से एम्बेड किया गया।
+- Part 195 को `SERIES-INDEX.csv` में जोड़ा और README में लिंक किया; incomplete archive notice Parts 1–195 तक अद्यतन किया।
+- लेख NIST SP 800-34 Rev. 1, CISA StopRansomware Guide और AWS Well-Architected के सार्वजनिक मार्गदर्शन पर आधारित नया शैक्षिक लेख है; यह पुरानी बातचीत का recovered transcript नहीं है।
+- यह SRI में बैकअप, Restore परीक्षण, RTO/RPO उपलब्धि, वैकल्पिक क्षेत्र, DR/BC योजना या compliance लागू होने का प्रमाण नहीं है।
+- कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+- अंतिम छह-फ़ाइल पुनः-fetch और नौ जाँचों के बाद वास्तविक blob SHA तथा सत्यापन परिणाम नीचे दर्ज किए जाएँगे।
