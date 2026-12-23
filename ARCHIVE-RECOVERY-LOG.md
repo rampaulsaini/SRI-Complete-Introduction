@@ -966,3 +966,14 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - Verification snapshot: SERIES-INDEX.csv `9e22f7ab7944225396d929ef93fa71d34505c0e3`; README.md `e08b5b25864bc74f4a37170a249649f0780b994c`।
 - इस record के बाद Archive Status और Recovery Log में अंतिम verification विवरण जोड़ा गया; इनके अंतिम blob SHA अंतिम पुनः-fetch के बाद रिपोर्ट किए जाएँगे।
 - कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+
+
+## भाग 214 — संरक्षण कार्य — 23 दिसंबर 2026
+
+- Added `parts/PART-214.md` as a new Hindi educational composition covering asset inventory, vulnerability discovery and validation, CVE/CVSS v4.0, CISA KEV, EPSS, risk-based remediation, patch lifecycle, software supply-chain/SBOM, threat-intelligence lifecycle, continuous assessment, AI Agent security tests and evidence metrics.
+- Added accessible SVG `assets/diagrams/part-214-vulnerability-management-threat-intelligence-continuous-assessment.svg` with `role="img"`, `<title>`, `<desc>` and `aria-labelledby`; embedded it using a repository-relative Markdown path.
+- Added Part 214 to `SERIES-INDEX.csv` and README; updated the incomplete archive notice to Parts 1–214.
+- References: NIST SP 800-40 Rev. 4, NIST SP 800-53 Rev. 5 (including 5.2.0 update notice), CISA KEV Catalog, FIRST CVSS v4.0 and FIRST EPSS. This is a new educational composition, not a recovered verbatim transcript.
+- This does not prove SRI has conducted vulnerability scans, applied patches, checked KEV exposure, established continuous monitoring, or implemented any security control or compliance program.
+- No production deployment, Automission change, customer outreach, pricing or payment action was performed.
+- Final six-file GitHub re-fetch and nine-check verification, with actual blob SHAs, will be recorded after metadata updates.
