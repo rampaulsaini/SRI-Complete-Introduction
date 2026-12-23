@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 740" role="img" aria-labelledby="title desc">
+<title id="title">AI Agent Data Lifecycle: निर्माण से सुरक्षित निपटान तक</title>
+<desc id="desc">डेटा निर्माण और वर्गीकरण से उपयोग तथा संग्रहण, समीक्षा और archive तक जाता है। नीति और hold जाँच के बाद डेटा नियंत्रित deletion तथा media sanitization से गुजरता है। नीचे backup, derivatives, audit और verification की साझा परत है।</desc>
+<defs>
+ <marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12Z" fill="#53697e"/></marker>
+ <style>
+ .head{font:700 30px sans-serif;fill:#17324a}.sub{font:18px sans-serif;fill:#52677d}
+ .b{stroke-width:2.5;rx:18}.blue{fill:#eef5fc;stroke:#47769d}.green{fill:#eaf7f0;stroke:#43866b}.gold{fill:#fff5e7;stroke:#b98035}.purple{fill:#f2effa;stroke:#7967a5}.red{fill:#fff0ef;stroke:#b65e59}
+ .h{font:700 19px sans-serif;fill:#18334b;text-anchor:middle}.p{font:15px sans-serif;fill:#40566b;text-anchor:middle}
+ .a{fill:none;stroke:#53697e;stroke-width:3;marker-end:url(#arr)}
+ .band{fill:#f3f6f9;stroke:#98a8b7;stroke-width:2;rx:16}
+ </style>
+</defs>
+<rect width="1200" height="740" fill="#fff"/>
+<text x="600" y="48" class="head" text-anchor="middle">AI Agent Data Lifecycle Management</text>
+<text x="600" y="80" class="sub" text-anchor="middle">उद्देश्य → उपयोग → संरक्षण → archive → deletion → सत्यापन</text>
+
+<rect x="38" y="145" width="165" height="116" class="b blue"/>
+<text x="120" y="185" class="h">Create / Collect</text><text x="120" y="216" class="p">Source • Purpose</text><text x="120" y="240" class="p">Owner</text>
+
+<rect x="235" y="145" width="165" height="116" class="b green"/>
+<text x="317" y="185" class="h">Classify</text><text x="317" y="216" class="p">Sensitivity</text><text x="317" y="240" class="p">Permission</text>
+
+<rect x="432" y="145" width="165" height="116" class="b blue"/>
+<text x="514" y="185" class="h">Use / Process</text><text x="514" y="216" class="p">Authorized Use</text><text x="514" y="240" class="p">AI • Analytics</text>
+
+<rect x="629" y="145" width="165" height="116" class="b purple"/>
+<text x="711" y="185" class="h">Store / Maintain</text><text x="711" y="216" class="p">DB • Backup</text><text x="711" y="240" class="p">Version</text>
+
+<rect x="826" y="145" width="150" height="116" class="b gold"/>
+<text x="901" y="185" class="h">Review</text><text x="901" y="216" class="p">Purpose • Age</text><text x="901" y="240" class="p">Hold Check</text>
+
+<rect x="1008" y="145" width="154" height="116" class="b purple"/>
+<text x="1085" y="185" class="h">Archive</text><text x="1085" y="216" class="p">Cold Storage</text><text x="1085" y="240" class="p">Integrity</text>
+
+<path d="M203 203H227 M400 203H424 M597 203H621 M794 203H818 M976 203H1000" class="a"/>
+
+<path d="M1085 261V330H880V365" class="a"/>
+<rect x="755" y="365" width="250" height="115" class="b red"/>
+<text x="880" y="405" class="h">Controlled Deletion</text><text x="880" y="437" class="p">Stores • Replicas • Indexes</text><text x="880" y="461" class="p">Backup / Hold Exceptions</text>
+
+<path d="M755 423H680" class="a"/>
+<rect x="420" y="365" width="250" height="115" class="b gold"/>
+<text x="545" y="405" class="h">Secure Sanitization</text><text x="545" y="437" class="p">Clear • Purge • Destroy</text><text x="545" y="461" class="p">Media / Key Verification</text>
+
+<path d="M420 423H345" class="a"/>
+<rect x="70" y="365" width="275" height="115" class="b green"/>
+<text x="207" y="405" class="h">Evidence &amp; Audit</text><text x="207" y="437" class="p">Request • Approval • Job ID</text><text x="207" y="461" class="p">Reconciliation • Status</text>
+
+<rect x="55" y="545" width="1090" height="112" class="band"/>
+<text x="600" y="582" class="h">हर चरण पर लागू नियंत्रण</text>
+<text x="600" y="613" class="p">Data Inventory • Retention Schedule • Legal Hold • Encryption • Access Control</text>
+<text x="600" y="638" class="p">Backup Expiry • Derivative Mapping • Restore Test • Audit Trail</text>
+<path d="M711 261V315H600V537" class="a"/>
+</svg>
