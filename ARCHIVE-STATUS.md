@@ -731,3 +731,19 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - भाग 190 लेख blob SHA: `7c9878a138efc94baf3774b041173723bd6342c5`; SVG blob SHA: `bbce476c58cd0763d3c2dffb6521cb543052cc4c`।
 - metadata snapshot SHA: SERIES-INDEX.csv `c1b07b73dd9434a8ada159e202d2ffea60453d6c`; README.md `81cadc2b15c0c7e74db520768403f9a096d6a34c`।
 - अंतिम सत्यापन तिथि: 23 दिसंबर 2026।
+
+
+## भाग 191 — AI Agent Privacy Engineering, Data Protection, Consent Management एवं Digital Rights
+
+| फ़ाइल | प्रारंभिक संरक्षण |
+|---|---|
+| parts/PART-191.md | प्रारंभिक GitHub commit: `6b8e1558f408de5b0779df36032f557e68cf0308` |
+| assets/diagrams/part-191-ai-agent-privacy-engineering-data-rights.svg | प्रारंभिक GitHub commit: `cf34c2f980bd71e412fb32ce940dacea1ad79e0b` |
+
+- लेख privacy by design/default, data inventory/lineage, purpose limitation, minimisation, consent, rights, retention/deletion, AI-specific privacy risks, encryption, tenant isolation, vendors, DPIA, DSR, incident response और audit evidence समझाता है।
+- लेख भारत के DPDP Act/Rules, GDPR और NIST Privacy Framework के आधिकारिक संदर्भ देता है।
+- SVG में accessible title/description हैं और लेख में repository-relative Markdown image path से एम्बेड है।
+- यह नया शैक्षिक लेख है; SRI के किसी उत्पाद की privacy compliance, operational deletion, vendor review, certification या स्वतंत्र audit का प्रमाण नहीं।
+- भाग 1–191 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
+- कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+- अंतिम छह-फ़ाइल पुनः-fetch और नौ जाँचों के बाद वास्तविक blob SHA तथा सत्यापन परिणाम दर्ज किए जाएँगे।
