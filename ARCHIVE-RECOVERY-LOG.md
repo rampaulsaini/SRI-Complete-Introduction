@@ -786,3 +786,14 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - Verification snapshot: SERIES-INDEX.csv eaf1684a1d7f381beef6091fb0510f7ad3aa4ead; README.md 16635733328b30a09ecdc7d8fb4e0014407b1371.
 - Both archive metadata files were updated after this check; their final blob SHAs will be recorded after the final re-fetch.
 - No production deployment, Automission change, customer outreach, pricing or payment action was performed.
+
+
+## भाग 205 — संरक्षण कार्य — 23 दिसंबर 2026
+
+- Added parts/PART-205.md as a new Hindi educational article on B2B discovery, user/business/functional/non-functional requirements, prioritization, scope and exclusions, acceptance criteria, traceability, risk/security review, proposal structure and change control.
+- Added accessible SVG assets/diagrams/part-205-b2b-discovery-requirements-scope-proposal.svg and embedded it in the article with a relative Markdown path.
+- Added Part 205 to SERIES-INDEX.csv, linked it in README and updated the incomplete archive notice to Parts 1–205.
+- References: GOV.UK user research and user-needs guidance, GOV.UK user stories/acceptance criteria, and UK Government Functional Standard GovS 005 Digital. This is a new educational article, not a recovered verbatim transcript.
+- This does not prove any actual SRI discovery, customer requirement, proposal, approval, contract, payment or income.
+- No production deployment, Automission change, customer outreach, pricing or payment action was performed.
+- Final six-file GitHub re-fetch and nine-check verification, with actual blob SHAs, will be recorded in the next entry.
