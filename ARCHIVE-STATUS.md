@@ -1121,3 +1121,14 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - Verification snapshot: SERIES-INDEX.csv `5ddf3ebf709d2b59b6f628a44cc2632c7b195622`; README.md `757357db261ab500a33c7ca3d3a20d8569d03dbd`।
 - इस record के बाद Archive Status और Recovery Log में अंतिम verification विवरण जोड़ा गया; इनके अंतिम blob SHA अंतिम पुनः-fetch के बाद रिपोर्ट किए जाएँगे।
 - कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+
+
+## भाग 210 — संरक्षण कार्य — 23 दिसंबर 2026
+
+- Added `parts/PART-210.md` as a new Hindi educational composition covering data quality dimensions, validation, profiling, measurable rules, governance roles, classification, access control, privacy, metadata, lineage, observability, AI-specific risks, incident correction and evidence packs.
+- Added accessible SVG `assets/diagrams/part-210-data-quality-governance-lineage-trust.svg` with `role="img"`, title, description and `aria-labelledby`; embedded it using a repository-relative Markdown path.
+- Added Part 210 to `SERIES-INDEX.csv` and README; updated the incomplete archive notice to Parts 1–210.
+- References: UK Government Data Quality Framework, Government of Canada data quality guidance, ISO/IEC 25024, OpenLineage, GOV.UK AI-ready dataset guidance and NIST Research Data Framework. This is a new educational composition, not a recovered verbatim transcript.
+- This does not prove SRI has operational data-quality controls, governance roles, lineage capture, privacy compliance, independent audit or verified datasets.
+- No production deployment, Automission change, customer outreach, pricing or payment action was performed.
+- Final six-file GitHub re-fetch and nine-check verification, with actual blob SHAs, will be recorded after metadata updates.
