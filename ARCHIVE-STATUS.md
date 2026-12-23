@@ -1241,3 +1241,12 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - Verification snapshot: SERIES-INDEX.csv `3924173cb300cbcf8fb75443656251bb77422a45`; README.md `1bf04730121a293c9efa7e026b057999d869973b`।
 - इस record के बाद Archive Status और Recovery Log में अंतिम verification विवरण जोड़ा गया; अंतिम metadata SHA सहित सभी छह फाइलें पुनः प्राप्त कर नौों जाँचें एक बार फिर की जाएँगी।
 - कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+
+## भाग 216 — Software Quality Engineering और Reliability — 23 दिसंबर 2026
+
+- जोड़ा गया `parts/PART-216.md`: QA/QC, verification/validation, ISO/IEC 25010:2023 के नौ product-quality characteristics, test levels/design, automation, regression, CI gates, performance testing, SLI/SLO/SLA, error budgets, defect metrics और AI Agent evaluation पर हिंदी शैक्षिक लेख।
+- जोड़ा गया सुलभ SVG `assets/diagrams/part-216-software-quality-engineering-test-automation-reliability.svg`; इसमें `role="img"`, `aria-labelledby`, `<title>` और `<desc>` हैं। लेख में repository-relative image path एम्बेड है।
+- Part 216 को README और SERIES-INDEX.csv में जोड़ा; incomplete archive notice को Parts 1–216 किया।
+- संदर्भ: ISO/IEC 25010:2023, ISTQB CTFL 4.0, Playwright Best Practices, Grafana k6 documentation, Google SRE SLI/SLO एवं Error Budget मार्गदर्शन, NIST SP 800-55 Vol. 2।
+- यह नया शैक्षिक लेख है, किसी पुराने भाग का शब्दशः पुनर्प्राप्त पाठ नहीं। यह SRI उत्पादों के वास्तविक test coverage, performance, uptime, reliability या AI Agent safety का प्रमाण नहीं है।
+- कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
