@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Privacy-Preserving AI की प्रमुख तकनीकें</title>
+<desc id="desc">केंद्रीय AI डेटा प्रवाह के चारों ओर Differential Privacy, Federated Learning, Secure Aggregation, MPC, Homomorphic Encryption, Trusted Execution Environment और Synthetic Data की भूमिकाएँ दिखाने वाला आरेख।</desc>
+<defs><style>
+.bg{fill:#f6f8fc}.center{fill:#eaf1ff;stroke:#285b9a;stroke-width:3}.node{fill:#fff;stroke:#344b67;stroke-width:2}.green{fill:#e8f6ee;stroke:#28734c;stroke-width:2}.amber{fill:#fff3df;stroke:#9b650d;stroke-width:2}.red{fill:#fff0ed;stroke:#a84439;stroke-width:2}.h{font:700 24px sans-serif;fill:#17263b}.t{font:19px sans-serif;fill:#26374d}.s{font:16px sans-serif;fill:#43556c}.line{stroke:#53677e;stroke-width:3;fill:none;marker-end:url(#arrow)}
+</style><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6Z" fill="#53677e"/></marker></defs>
+<rect width="1200" height="760" rx="24" class="bg"/>
+<text x="600" y="50" text-anchor="middle" class="h">Privacy-Enhancing Technologies (PETs)</text>
+<rect x="425" y="285" width="350" height="170" rx="22" class="center"/>
+<text x="600" y="330" text-anchor="middle" class="h">AI / संयुक्त गणना</text>
+<text x="600" y="370" text-anchor="middle" class="t">Training • Analytics</text>
+<text x="600" y="405" text-anchor="middle" class="s">नियंत्रित input और output</text>
+<rect x="55" y="105" width="280" height="125" rx="18" class="green"/>
+<text x="195" y="145" text-anchor="middle" class="h">Differential Privacy</text>
+<text x="195" y="181" text-anchor="middle" class="t">Output / training privacy</text>
+<rect x="460" y="95" width="280" height="125" rx="18" class="amber"/>
+<text x="600" y="135" text-anchor="middle" class="h">Federated Learning</text>
+<text x="600" y="171" text-anchor="middle" class="t">Data stays local</text>
+<rect x="865" y="105" width="280" height="125" rx="18" class="green"/>
+<text x="1005" y="145" text-anchor="middle" class="h">Secure Aggregation</text>
+<text x="1005" y="181" text-anchor="middle" class="t">Hide individual updates</text>
+<rect x="55" y="525" width="280" height="125" rx="18" class="amber"/>
+<text x="195" y="565" text-anchor="middle" class="h">MPC / SMPC</text>
+<text x="195" y="601" text-anchor="middle" class="t">Joint private computation</text>
+<rect x="460" y="545" width="280" height="125" rx="18" class="green"/>
+<text x="600" y="585" text-anchor="middle" class="h">Homomorphic Encryption</text>
+<text x="600" y="621" text-anchor="middle" class="t">Compute on ciphertext</text>
+<rect x="865" y="525" width="280" height="125" rx="18" class="amber"/>
+<text x="1005" y="565" text-anchor="middle" class="h">TEE / Synthetic Data</text>
+<text x="1005" y="601" text-anchor="middle" class="t">Isolated compute / test data</text>
+<path d="M335 167 L430 300" class="line"/><path d="M600 220 V278" class="line"/><path d="M865 167 L770 300" class="line"/>
+<path d="M335 585 L430 440" class="line"/><path d="M600 545 V462" class="line"/><path d="M865 585 L770 440" class="line"/>
+<rect x="330" y="705" width="540" height="35" rx="10" class="red"/>
+<text x="600" y="729" text-anchor="middle" class="s">हर तकनीक की assumptions, leakage और utility अलग से जाँचें</text>
+</svg>
