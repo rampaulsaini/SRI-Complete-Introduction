@@ -757,3 +757,19 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - अंतिम article blob SHA: `96de7eb57dd76b05bda095495ed42c0750e421fc`; SVG blob SHA: `0fd57c2b835def44de081752ebcc5aebddc8dc00`।
 - सत्यापन के समय metadata blob SHA: SERIES-INDEX.csv `1c68e4eb3ffbf0016fec9e362f26175ec8202342`; README.md `dca7d7430ba29c2a9551e9c7fa09373139126b50`।
 - अंतिम सत्यापन तिथि: 23 दिसंबर 2026।
+
+
+## भाग 192 — Privacy-Preserving AI, Differential Privacy, Federated Learning एवं Secure Computation
+
+| फ़ाइल | प्रारंभिक संरक्षण |
+|---|---|
+| parts/PART-192.md | प्रारंभिक GitHub commit: `a4bfa25965ff6ea5276b348a86e0ba15f968cebd` |
+| assets/diagrams/part-192-privacy-preserving-ai-pets.svg | प्रारंभिक GitHub commit: `77d41982b1e2ddec7181da12764b453d06a6ccff` |
+
+- लेख Differential Privacy, DP-SGD, Federated Learning, Secure Aggregation, MPC, Homomorphic Encryption, TEE, Synthetic Data और PETs के threat models/सीमाएँ समझाता है।
+- NIST SP 800-226 (2025) तथा NIST Privacy-Preserving Federated Learning Testbed (2026) सहित आधिकारिक संदर्भ दिए गए हैं।
+- SVG में accessible title/description हैं और लेख में repository-relative Markdown image path से एम्बेड है।
+- यह नया शैक्षिक लेख है; SRI में PETs implementation, privacy guarantees, compliance, certification या स्वतंत्र audit का प्रमाण नहीं।
+- भाग 1–192 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
+- कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+- अंतिम छह-फ़ाइल पुनः-fetch और नौ जाँचों के बाद वास्तविक blob SHA तथा सत्यापन परिणाम दर्ज किए जाएँगे।
