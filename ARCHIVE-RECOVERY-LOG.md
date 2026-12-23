@@ -846,3 +846,14 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - Verification snapshot: SERIES-INDEX.csv `62f09204aaa9ad16a0bd0ed900e0692692e316f0`; README.md `7b7fb176a7fd02d596007e7e29c8240b969d5cd6`।
 - Archive Status और Recovery Log में यह अंतिम verification record जोड़ा गया; इनके अंतिम SHA सहित सभी छह फाइलें फिर से fetch कर अंतिम जाँच की जाएगी।
 - कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+
+
+## भाग 208 — संरक्षण कार्य — 23 दिसंबर 2026
+
+- Added `parts/PART-208.md` as a new Hindi educational composition covering API contracts, REST/GraphQL, webhooks, asynchronous messaging, OAuth/OIDC, tool gateways, idempotency, retries, data mapping, versioning, privacy and observability.
+- Added accessible SVG `assets/diagrams/part-208-ai-agent-integration-interoperability.svg` with title, description and aria-labelledby; embedded it using a repository-relative Markdown path.
+- Added Part 208 to `SERIES-INDEX.csv` and README; updated the incomplete archive notice to Parts 1–208.
+- References: OpenAPI 3.2.1, AsyncAPI 3.0, IETF RFC 9700, Microsoft REST API guidance and AWS Agentic AI integration guidance. This is a new educational composition, not a recovered verbatim transcript.
+- This does not prove any actual SRI API, CRM, payment, database, webhook, OAuth or MCP integration, successful authorization or production operation.
+- No production deployment, Automission change, customer outreach, pricing or payment action was performed.
+- Final six-file GitHub re-fetch and nine-check verification will be recorded after metadata updates.
