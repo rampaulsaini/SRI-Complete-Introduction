@@ -795,3 +795,14 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - प्रारंभिक commit के बाद छह फाइलों का re-fetch और नौ checks लंबित हैं।
 
 - अंतिम सत्यापन दिनांक 23 दिसंबर 2026: GitHub से छहों फाइलें पुनः प्राप्त की गईं और सभी नौ checks PASS हुए। Article blob SHA: `179e659f6a23a83c5aa844b3ab94caddd885ab87`; SVG blob SHA: `1ead7982beed0d16497b2663ab148066aa5b73fe`; Index blob SHA: `b9705bf6dc5389b4ab7084df305bfd32a6632c2a`; README blob SHA: `dfe34fc0eb1ff558c9b5b849fa1a183cec4f6192`. Archive Status और Recovery Log में यह प्रमाण दर्ज किया गया। कोई production deployment या बाहरी संचार नहीं हुआ।
+
+
+## भाग 194 — AI Agent Reliability, Fault Containment, Resilience एवं Continuous Safety Assurance — 23 दिसंबर 2026
+
+- नया हिंदी शैक्षिक लेख parts/PART-194.md जोड़ा गया; इसमें dependency mapping, failure domains, fault isolation, bounded retries, circuit breakers, graceful degradation, durable state, idempotency, backup/restore, RPO/RTO, model/tool fallback, SLI/SLO, chaos drills और incident recovery शामिल हैं।
+- सुलभ SVG assets/diagrams/part-194-ai-agent-reliability-fault-containment.svg जोड़ा गया और लेख में relative Markdown path से एम्बेड किया गया।
+- Part 194 को SERIES-INDEX.csv में जोड़ा और README में लिंक किया; incomplete archive notice Parts 1–194 तक अद्यतन किया।
+- लेख NIST SP 800-160 Vol. 2 Rev. 1, Google SRE, AWS Well-Architected और NIST AI RMF के सार्वजनिक संदर्भों पर आधारित नया शैक्षिक लेख है; यह पुरानी बातचीत का recovered transcript नहीं है।
+- यह SRI Agent, website, Automission, database या किसी product में high availability, backup, failover, circuit breaker, chaos testing अथवा RPO/RTO लागू होने का प्रमाण नहीं है।
+- कोई production deployment, Automission परिवर्तन, customer outreach, pricing या payment action नहीं किया गया।
+- प्रारंभिक commit के बाद छह फाइलों का re-fetch और नौ checks लंबित हैं।
