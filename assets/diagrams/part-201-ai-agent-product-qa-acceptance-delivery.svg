@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">AI Agent Product QA, Acceptance Testing और Customer Delivery Flow</title>
+<desc id="desc">आवश्यकता से test plan, verification, validation, defect resolution, release approval, delivery manifest, customer access, UAT और acceptance तक की प्रक्रिया।</desc>
+<defs><style>text{font-family:Arial,sans-serif;fill:#172033}.h{font-size:30px;font-weight:700}.b{font-size:20px;font-weight:700}.s{font-size:16px}.box{fill:#f1f5fb;stroke:#40536c;stroke-width:2}.blue{fill:#e8f1ff;stroke:#315f9b;stroke-width:2}.green{fill:#e8f5ec;stroke:#28734a;stroke-width:2}.amber{fill:#fff3dc;stroke:#a36b13;stroke-width:2}.line{stroke:#40536c;stroke-width:3;fill:none;marker-end:url(#arr)}</style><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#40536c"/></marker></defs>
+<rect width="1200" height="820" fill="#fff"/>
+<text x="600" y="45" text-anchor="middle" class="h">Product QA → Customer Acceptance</text>
+<rect x="390" y="72" width="420" height="60" rx="12" class="blue"/><text x="600" y="109" text-anchor="middle" class="b">1. Requirement &amp; Acceptance Criteria</text>
+<path d="M600 132 V154" class="line"/>
+<rect x="390" y="157" width="420" height="60" rx="12" class="box"/><text x="600" y="194" text-anchor="middle" class="b">2. Test Plan &amp; Test Data</text>
+<path d="M600 217 V239" class="line"/>
+<rect x="390" y="242" width="420" height="60" rx="12" class="blue"/><text x="600" y="279" text-anchor="middle" class="b">3. Verification &amp; Validation</text>
+<path d="M600 302 V324" class="line"/>
+<rect x="390" y="327" width="420" height="60" rx="12" class="amber"/><text x="600" y="364" text-anchor="middle" class="b">4. Defect Triage &amp; Regression</text>
+<path d="M600 387 V409" class="line"/>
+<rect x="390" y="412" width="420" height="60" rx="12" class="green"/><text x="600" y="449" text-anchor="middle" class="b">5. Release Readiness Approval</text>
+<path d="M600 472 V494" class="line"/>
+<rect x="390" y="497" width="420" height="60" rx="12" class="blue"/><text x="600" y="534" text-anchor="middle" class="b">6. Package + Delivery Manifest</text>
+<path d="M600 557 V579" class="line"/>
+<rect x="390" y="582" width="420" height="60" rx="12" class="box"/><text x="600" y="619" text-anchor="middle" class="b">7. Customer Access &amp; UAT</text>
+<path d="M600 642 V664" class="line"/>
+<rect x="390" y="667" width="420" height="60" rx="12" class="green"/><text x="600" y="704" text-anchor="middle" class="b">8. Acceptance / Rejection / Pending</text>
+<path d="M810 697 H1040 V102 H820" class="line"/>
+<text x="1054" y="403" transform="rotate(90 1054 403)" text-anchor="middle" class="s">Feedback → defect fixes → retest</text>
+<rect x="42" y="242" width="280" height="220" rx="14" class="amber"/>
+<text x="182" y="279" text-anchor="middle" class="b">QA Evidence</text>
+<text x="182" y="321" text-anchor="middle" class="s">Test ID + version</text>
+<text x="182" y="356" text-anchor="middle" class="s">Expected / actual result</text>
+<text x="182" y="391" text-anchor="middle" class="s">Logs + defect record</text>
+<text x="182" y="426" text-anchor="middle" class="s">Reviewer + timestamp</text>
+<path d="M322 351 H385" class="line"/>
+<rect x="878" y="242" width="280" height="220" rx="14" class="blue"/>
+<text x="1018" y="279" text-anchor="middle" class="b">Delivery Proof</text>
+<text x="1018" y="321" text-anchor="middle" class="s">Version + file list</text>
+<text x="1018" y="356" text-anchor="middle" class="s">Checksum + recipient</text>
+<text x="1018" y="391" text-anchor="middle" class="s">Access confirmation</text>
+<text x="1018" y="426" text-anchor="middle" class="s">Customer decision</text>
+<path d="M878 351 H815" class="line"/>
+<text x="600" y="785" text-anchor="middle" class="s">Test PASS ≠ customer acceptance ≠ verified delivery outcome</text>
+</svg>
