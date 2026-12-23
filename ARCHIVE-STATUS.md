@@ -692,8 +692,8 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 
 | फ़ाइल | प्रारंभिक संरक्षण |
 |---|---|
-| parts/PART-189.md | प्रारंभिक GitHub blob SHA: `pending-final-fetch` |
-| assets/diagrams/part-189-ai-agent-governance-risk-audit-accountability.svg | प्रारंभिक GitHub blob SHA: `pending-final-fetch` |
+| parts/PART-189.md | प्रारंभिक GitHub blob SHA: `d650ccf9070001002ee4b68960a50cea864a6efa` |
+| assets/diagrams/part-189-ai-agent-governance-risk-audit-accountability.svg | प्रारंभिक GitHub blob SHA: `5b134547f8ba169536d18537ff1446448dfba590` |
 
 - लेख governance lifecycle, roles, risk register, autonomy, human oversight, technical controls, compliance frameworks, audit evidence, privacy, incident response, vendor governance और accountability समझाता है।
 - SVG में accessible title/description हैं और लेख में repository-relative Markdown image path से एम्बेड है।
