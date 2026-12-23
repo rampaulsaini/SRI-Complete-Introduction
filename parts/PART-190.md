@@ -8,7 +8,7 @@ AI Agent की तकनीकी क्षमता बढ़ने के स
 
 नैतिक AI का अर्थ केवल यह नहीं कि प्रणाली गलत उत्तर न दे। इसका अर्थ है कि प्रणाली के उद्देश्य, डेटा, निर्णय, प्रभाव और नियंत्रण इस प्रकार व्यवस्थित हों कि लोगों के अधिकार, स्वतंत्रता, गरिमा और अवसरों का सम्मान हो।
 
-UNESCO की Recommendation on the Ethics of Artificial Intelligence (2021) मानवाधिकार, गरिमा, विविधता, समावेशन, पर्यावरण और मानव निगरानी को केंद्र में रखती है। OECD AI Principles भी मानव-केंद्रित मूल्यों, निष्पक्षता, पारदर्शिता, मजबूती और जवाबदेही पर जोर देते हैं। ये मार्गदर्शक सिद्धांत हैं; किसी विशेष संस्था के कानूनी दायित्व का निर्णय उसके वास्तविक संदर्भ और लागू कानून से होगा। <Cite refs={["turn923287search1","turn923287search0"]}/>
+UNESCO की Recommendation on the Ethics of Artificial Intelligence (2021) मानवाधिकार, गरिमा, विविधता, समावेशन, पर्यावरण और मानव निगरानी को केंद्र में रखती है। OECD AI Principles भी मानव-केंद्रित मूल्यों, निष्पक्षता, पारदर्शिता, मजबूती और जवाबदेही पर जोर देते हैं। ये मार्गदर्शक सिद्धांत हैं; किसी विशेष संस्था के कानूनी दायित्व का निर्णय उसके वास्तविक संदर्भ और लागू कानून से होगा। [UNESCO Recommendation](https://www.unesco.org/ethics-ai/en/recommendation) और [OECD AI Principles](https://www.oecd.org/en/topics/sub-issues/ai-principles.html) में इन सिद्धांतों का विस्तृत आधार दिया गया है।
 
 ## 2. AI Ethics के मूल आधार
 
@@ -78,7 +78,7 @@ Fairness का कोई एक सार्वभौमिक गणिती�
 - मानव समीक्षा कैसे प्राप्त की जा सकती है।
 - निर्णय को चुनौती देने या सुधारने का तरीका क्या है।
 
-हर प्रणाली का पूरा source code सार्वजनिक करना आवश्यक या सुरक्षित नहीं होता। पर गोपनीयता या सुरक्षा का हवाला देकर प्रभावित व्यक्ति से जरूरी और सार्थक जानकारी छिपाना भी उचित नहीं। UNESCO transparency को संदर्भ और प्रभाव के अनुसार तय करने तथा चुनौती और सुधार के अवसर से जोड़ता है। <Cite refs={["turn923287search4","turn923287search8"]}/>
+हर प्रणाली का पूरा source code सार्वजनिक करना आवश्यक या सुरक्षित नहीं होता। पर गोपनीयता या सुरक्षा का हवाला देकर प्रभावित व्यक्ति से जरूरी और सार्थक जानकारी छिपाना भी उचित नहीं। UNESCO transparency को संदर्भ और प्रभाव के अनुसार तय करने तथा चुनौती और सुधार के अवसर से जोड़ता है। [UNESCO की Recommendation के आधिकारिक पाठ](https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence) में पारदर्शिता, व्याख्येयता और निर्णय को चुनौती देने के अवसर पर चर्चा है।
 
 ## 8. Human Autonomy और Meaningful Choice
 
@@ -135,7 +135,7 @@ AI Agent को निर्णय की स्वतंत्रता दे�
 - क्या लाभ संभावित नुकसान के अनुपात में है?
 - क्या नुकसान रोकने और सुधारने के उपाय मौजूद हैं?
 
-UNESCO के सिद्धांत proportionality, do no harm, safety, privacy और human oversight को AI lifecycle से जोड़ते हैं। <Cite refs={["turn923287search1","turn923287search4"]}/>
+UNESCO के सिद्धांत proportionality, do no harm, safety, privacy और human oversight को AI lifecycle से जोड़ते हैं। [UNESCO Recommendation](https://www.unesco.org/ethics-ai/en/recommendation) proportionality, do no harm, safety, privacy और human oversight को AI lifecycle से जोड़ती है।
 
 ## 12. Privacy, Consent और Data Dignity
 
@@ -220,7 +220,7 @@ AI के प्रशिक्षण और संचालन में ऊर
 - hardware lifecycle और e-waste पर विचार करें।
 - लाभ और पर्यावरणीय प्रभाव दोनों दर्ज करें।
 
-UNESCO और OECD दोनों AI के सामाजिक लाभ के साथ पर्यावरणीय स्थिरता पर भी ध्यान देते हैं। <Cite refs={["turn923287search1","turn923287search0"]}/>
+UNESCO और OECD दोनों AI के सामाजिक लाभ के साथ पर्यावरणीय स्थिरता पर भी ध्यान देते हैं। UNESCO और OECD दोनों AI के सामाजिक लाभ के साथ पर्यावरणीय स्थिरता पर भी ध्यान देते हैं: [UNESCO](https://www.unesco.org/ethics-ai/en/recommendation), [OECD](https://www.oecd.org/en/topics/sub-issues/ai-principles.html)।
 
 ## 18. शिकायत, Appeal और Remedy
 
