@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">AI Agent Reliability and Resilience Architecture</title>
+<desc id="desc">AI Agent के model, tools और data dependencies के चारों ओर fault isolation, bounded retries, circuit breaker, durable state, monitoring और recovery की परतें दिखाने वाला आरेख।</desc>
+<defs><style>
+.bg{fill:#f5f7fb}.head{font:700 28px sans-serif;fill:#172b43}.box{fill:#fff;stroke:#365574;stroke-width:2.5}.good{fill:#e8f4ed;stroke:#367651;stroke-width:2.5}.warn{fill:#fff3df;stroke:#9a681a;stroke-width:2.5}.txt{font:700 20px sans-serif;fill:#20364f}.sub{font:16px sans-serif;fill:#435970}.line{stroke:#536d86;stroke-width:3;fill:none;marker-end:url(#arrow)}.dash{stroke:#9b6a22;stroke-width:2.5;stroke-dasharray:8 7;fill:none}
+</style><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6Z" fill="#536d86"/></marker></defs>
+<rect width="1200" height="760" rx="24" class="bg"/>
+<text x="600" y="48" text-anchor="middle" class="head">AI Agent Reliability — Contain, Recover, Assure</text>
+<rect x="45" y="110" width="220" height="105" rx="16" class="box"/><text x="155" y="150" text-anchor="middle" class="txt">Agent Workflow</text><text x="155" y="181" text-anchor="middle" class="sub">Plan • State • Tools</text>
+<rect x="340" y="110" width="220" height="105" rx="16" class="warn"/><text x="450" y="150" text-anchor="middle" class="txt">Dependency Guard</text><text x="450" y="181" text-anchor="middle" class="sub">Timeout • Retry budget</text>
+<rect x="635" y="110" width="220" height="105" rx="16" class="good"/><text x="745" y="150" text-anchor="middle" class="txt">Circuit Breaker</text><text x="745" y="181" text-anchor="middle" class="sub">Closed • Open • Probe</text>
+<rect x="930" y="110" width="220" height="105" rx="16" class="box"/><text x="1040" y="150" text-anchor="middle" class="txt">External Services</text><text x="1040" y="181" text-anchor="middle" class="sub">Model • API • Database</text>
+<path d="M265 162 H330 M560 162 H625 M855 162 H920" class="line"/>
+<rect x="45" y="330" width="220" height="110" rx="16" class="good"/><text x="155" y="372" text-anchor="middle" class="txt">Fault Isolation</text><text x="155" y="405" text-anchor="middle" class="sub">Bulkheads • Quotas</text>
+<rect x="340" y="330" width="220" height="110" rx="16" class="warn"/><text x="450" y="372" text-anchor="middle" class="txt">Graceful Degrade</text><text x="450" y="405" text-anchor="middle" class="sub">Safe fallback • Pause</text>
+<rect x="635" y="330" width="220" height="110" rx="16" class="good"/><text x="745" y="372" text-anchor="middle" class="txt">Durable State</text><text x="745" y="405" text-anchor="middle" class="sub">Checkpoint • Idempotency</text>
+<rect x="930" y="330" width="220" height="110" rx="16" class="box"/><text x="1040" y="372" text-anchor="middle" class="txt">Bounded Queue</text><text x="1040" y="405" text-anchor="middle" class="sub">Age • Depth • Concurrency</text>
+<path d="M155 215 V320 M450 215 V320 M745 215 V320 M1040 215 V320" class="line"/>
+<rect x="195" y="555" width="250" height="110" rx="16" class="box"/><text x="320" y="597" text-anchor="middle" class="txt">Continuous Monitoring</text><text x="320" y="630" text-anchor="middle" class="sub">SLI • SLO • Alerts • Logs</text>
+<rect x="485" y="555" width="250" height="110" rx="16" class="warn"/><text x="610" y="597" text-anchor="middle" class="txt">Recovery Runbook</text><text x="610" y="630" text-anchor="middle" class="sub">Restore • Reconcile • Verify</text>
+<rect x="775" y="555" width="250" height="110" rx="16" class="good"/><text x="900" y="597" text-anchor="middle" class="txt">Continuous Assurance</text><text x="900" y="630" text-anchor="middle" class="sub">Failure drills • Regression</text>
+<path d="M155 440 V500 H320 V545 M450 440 V500 H610 V545 M745 440 V500 H900 V545" class="line"/>
+<path d="M1040 440 V485 H900 V545" class="dash"/>
+<text x="600" y="710" text-anchor="middle" class="sub">Bound the failure • Preserve state • Recover safely • Verify with evidence</text>
+<text x="600" y="738" text-anchor="middle" class="sub">शैक्षिक reference architecture — SRI production deployment का प्रमाण नहीं।</text>
+</svg>
