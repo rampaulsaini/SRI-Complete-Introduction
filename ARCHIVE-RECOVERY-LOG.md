@@ -528,3 +528,13 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - Final six-file re-fetch and nine checks will be recorded after the archive metadata is updated.
 
 - Final post-commit verification: all six files were re-fetched from GitHub and all nine required checks passed. Article blob SHA: `d650ccf9070001002ee4b68960a50cea864a6efa`; SVG blob SHA: `5b134547f8ba169536d18537ff1446448dfba590`. Index snapshot SHA: `3e5f2a837d49bd513f208311b1930ccf2d864f12`; README snapshot SHA: `7f5995cfe55e18888508f8750ab6aa8e18035511`. No production deployment or external communication was performed.
+
+
+## Part 190 — AI Agent Ethics, Fairness, Transparency, Human Rights and Responsible Autonomous Decision-Making — 23 दिसंबर 2026
+
+- Added `parts/PART-190.md` as a new Hindi educational composition covering ethical foundations, fairness, bias assessment, transparency, explainability, autonomy, meaningful human oversight, responsible decisions, privacy, accessibility, human-rights impact assessment, remedy and environmental sustainability.
+- Added `assets/diagrams/part-190-ai-agent-ethics-human-rights.svg` with accessible title/description and embedded it using a repository-relative Markdown image path.
+- Added Part 190 to `SERIES-INDEX.csv` and linked it from README; updated the incomplete-archive notice to Parts 1–190.
+- Article references official UNESCO and OECD principles. This is a new educational composition, not a recovered transcript and not evidence of SRI product fairness, legal compliance, certification or independent ethics audit.
+- No production deployment, Automission change, customer outreach, pricing or payment action was performed.
+- Final six-file re-fetch and nine checks will be recorded after metadata updates.
