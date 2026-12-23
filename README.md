@@ -34,7 +34,7 @@
 
 ## वर्तमान संरक्षण स्थिति
 
-**भाग 1–223 का पूर्ण संरक्षण अभी नहीं हुआ है।** सत्यापित Markdown भागों में 113–115, 141, 144 और 145 शामिल हैं। भाग 144 और 145 में repository के स्थानीय SVG चित्र Markdown के भीतर एम्बेड हैं। भाग 1–112 के मूल पाठ की पुनर्प्राप्ति बाकी है; भाग 116–143 में भी जिन फ़ाइलों की पुष्टि नहीं है, उन्हें संरक्षित नहीं माना जाएगा।
+**भाग 1–224 का पूर्ण संरक्षण अभी नहीं हुआ है।** सत्यापित Markdown भागों में 113–115, 141, 144 और 145 शामिल हैं। भाग 144 और 145 में repository के स्थानीय SVG चित्र Markdown के भीतर एम्बेड हैं। भाग 1–112 के मूल पाठ की पुनर्प्राप्ति बाकी है; भाग 116–143 में भी जिन फ़ाइलों की पुष्टि नहीं है, उन्हें संरक्षित नहीं माना जाएगा।
 
 सटीक स्थिति और भागवार गणना के लिए [ARCHIVE-STATUS.md](ARCHIVE-STATUS.md) तथा [SERIES-INDEX.csv](SERIES-INDEX.csv) देखें। चित्र-सहित लेखन के नियम [VISUAL-STANDARD.md](VISUAL-STANDARD.md) में हैं।
 
@@ -124,6 +124,7 @@
 - [भाग 221 — Enterprise Architecture, Strategic Planning, Organizational Design एवं Performance Management Frameworks](parts/PART-221.md)
 - [भाग 222 — Digital Transformation Strategy, Business Process Reengineering, Operating Model Transformation एवं Organizational Change Management](parts/PART-222.md)
 - [भाग 223 — Enterprise Data Governance, Data Quality, Master Data Management, Metadata, Data Lineage एवं Interoperability](parts/PART-223.md)
+- [भाग 224 — Enterprise Analytics Architecture, Data Warehousing, Data Lakes, Lakehouse, Data Mesh एवं Analytical Data Products](parts/PART-224.md)
 
 इन भागों के व्याख्यात्मक SVG चित्र लेख के भीतर एम्बेड हैं। प्रत्येक भाग की वास्तविक दृश्य स्थिति [ARCHIVE-STATUS.md](ARCHIVE-STATUS.md) में दर्ज है। certificate/licence/authority दस्तावेज़ों की सूची के लिए [AUTHORITY-DOCUMENT-REGISTER.md](AUTHORITY-DOCUMENT-REGISTER.md) देखें।
 
