@@ -706,3 +706,14 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - Verification snapshot: SERIES-INDEX.csv `b8acccdb33031bd0bfc96b1dabfd9ec9bc155236`; README.md `de26be7ff14845c5a3deb97ff6581e354d68c4ce`.
 - Archive Status and Recovery Log were updated after this check; their final blob SHAs will be recorded after the final re-fetch.
 - No production deployment, Automission change or external communication was performed.
+
+
+## भाग 201 — संरक्षण कार्य — 23 दिसंबर 2026
+
+- Added `parts/PART-201.md` as a new Hindi educational composition covering QA/QC, verification/validation, test strategy, AI-specific evaluation, acceptance criteria, UAT, release readiness, delivery manifest and post-delivery verification.
+- Added accessible SVG `assets/diagrams/part-201-ai-agent-product-qa-acceptance-delivery.svg` and embedded it using a relative Markdown path.
+- Added Part 201 to `SERIES-INDEX.csv` and README; updated the incomplete archive notice to Parts 1–201.
+- Sources include ISO/IEC 25010:2023, NASA Software Engineering Handbook, NIST Guide to Software Acceptance and NIST SSDF. This is a new educational composition, not a recovered original transcript.
+- This does not establish actual test PASS, customer acceptance, delivery completion, independent QA certification or sale-readiness for any SRI product.
+- No production deployment, Automission change, customer outreach, pricing or payment action was performed.
+- Final six-file fetch and nine-check verification, with actual blob SHAs, will be recorded after metadata updates.
