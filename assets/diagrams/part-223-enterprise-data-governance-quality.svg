@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">Enterprise Data Governance का जीवनचक्र</title>
+<desc id="desc">चित्र में डेटा शासन के केंद्र में जवाबदेही, नीतियाँ और निर्णय-अधिकार दिखाए गए हैं। इसके चारों ओर data ownership, quality, master data, metadata और lineage, interoperability, security and privacy तथा lifecycle management जुड़े हैं। नीचे metrics, audit और feedback से लगातार सुधार दिखाया गया है।</desc>
+<defs><style>
+.bg{fill:#f5f8fc}.core{fill:#173b5d;stroke:#102b44;stroke-width:3}.blue{fill:#e5f0fb;stroke:#28639a;stroke-width:2}.green{fill:#e7f3eb;stroke:#347653;stroke-width:2}.gold{fill:#fff1d7;stroke:#9b6b13;stroke-width:2}.purple{fill:#efe9fa;stroke:#7251a3;stroke-width:2}.ink{fill:#17283b;font:700 21px sans-serif}.sub{fill:#344b62;font:16px sans-serif}.small{fill:#344b62;font:14px sans-serif}.white{fill:#fff;font:700 23px sans-serif}.whiteSub{fill:#edf5ff;font:16px sans-serif}.arrow{fill:none;stroke:#526b82;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+</style><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3 z" fill="#526b82"/></marker></defs>
+<rect class="bg" width="1200" height="900" rx="22"/>
+<text class="ink" x="600" y="48" text-anchor="middle" style="font-size:30px">Enterprise Data Governance Framework</text>
+<rect class="blue" x="390" y="78" width="420" height="95" rx="16"/>
+<text class="ink" x="600" y="115" text-anchor="middle">Business Purpose & Data Strategy</text>
+<text class="sub" x="600" y="145" text-anchor="middle">उद्देश्य · उपयोगकर्ता · जोखिम · मूल्य</text>
+<path class="arrow" d="M600 173 V220" marker-end="url(#arr)"/>
+<rect class="core" x="390" y="232" width="420" height="128" rx="20"/>
+<text class="white" x="600" y="279" text-anchor="middle">DATA GOVERNANCE</text>
+<text class="whiteSub" x="600" y="311" text-anchor="middle">Authority · Policy · Accountability</text>
+<text class="whiteSub" x="600" y="338" text-anchor="middle">निर्णय-अधिकार और साझा नियम</text>
+<path class="arrow" d="M390 295 H250 V370" marker-end="url(#arr)"/>
+<path class="arrow" d="M810 295 H950 V370" marker-end="url(#arr)"/>
+<path class="arrow" d="M600 360 V410" marker-end="url(#arr)"/>
+<rect class="green" x="55" y="380" width="340" height="110" rx="15"/>
+<text class="ink" x="225" y="420" text-anchor="middle">Ownership & Stewardship</text>
+<text class="sub" x="225" y="450" text-anchor="middle">Owner · Steward · Custodian</text>
+<text class="small" x="225" y="474" text-anchor="middle">कौन उत्तरदायी है?</text>
+<rect class="gold" x="430" y="420" width="340" height="110" rx="15"/>
+<text class="ink" x="600" y="460" text-anchor="middle">Data Quality & Master Data</text>
+<text class="sub" x="600" y="490" text-anchor="middle">Accuracy · Completeness · Identity</text>
+<rect class="purple" x="805" y="380" width="340" height="110" rx="15"/>
+<text class="ink" x="975" y="420" text-anchor="middle">Metadata & Data Lineage</text>
+<text class="sub" x="975" y="450" text-anchor="middle">Meaning · Source · Transformation</text>
+<text class="small" x="975" y="474" text-anchor="middle">डेटा कहाँ से आया?</text>
+<path class="arrow" d="M225 490 V555 H390" marker-end="url(#arr)"/>
+<path class="arrow" d="M600 530 V555" marker-end="url(#arr)"/>
+<path class="arrow" d="M975 490 V555 H810" marker-end="url(#arr)"/>
+<rect class="blue" x="55" y="565" width="340" height="110" rx="15"/>
+<text class="ink" x="225" y="605" text-anchor="middle">Interoperability</text>
+<text class="sub" x="225" y="635" text-anchor="middle">APIs · Standards · Semantics</text>
+<rect class="green" x="430" y="565" width="340" height="110" rx="15"/>
+<text class="ink" x="600" y="605" text-anchor="middle">Security & Privacy</text>
+<text class="sub" x="600" y="635" text-anchor="middle">Access · Purpose · Retention</text>
+<rect class="gold" x="805" y="565" width="340" height="110" rx="15"/>
+<text class="ink" x="975" y="605" text-anchor="middle">Data Lifecycle</text>
+<text class="sub" x="975" y="635" text-anchor="middle">Create · Use · Archive · Delete</text>
+<path class="arrow" d="M225 675 V725 H600" marker-end="url(#arr)"/>
+<path class="arrow" d="M600 675 V725" marker-end="url(#arr)"/>
+<path class="arrow" d="M975 675 V725 H600"/>
+<rect class="core" x="300" y="735" width="600" height="100" rx="18"/>
+<text class="white" x="600" y="775" text-anchor="middle">Metrics · Audit · Issue Resolution</text>
+<text class="whiteSub" x="600" y="806" text-anchor="middle">मापें · समीक्षा करें · सुधार करें · फिर जाँचें</text>
+<text class="small" x="600" y="875" text-anchor="middle">चित्र शैक्षिक ढाँचा है; किसी संस्था के वास्तविक implementation का प्रमाण नहीं।</text>
+</svg>
