@@ -906,3 +906,14 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - Verification snapshot: SERIES-INDEX.csv `effae60d494315f6574d3737217f9a51cf2e5f9b`; README.md `b9339638bc94ff4a91f73e26fe8218c1a2fbe98a`।
 - इस record के बाद Archive Status और Recovery Log में अंतिम verification विवरण जोड़ा गया; इनके अंतिम blob SHA अंतिम पुनः-fetch के बाद रिपोर्ट किए जाएँगे।
 - कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+
+
+## भाग 211 — संरक्षण कार्य — 23 दिसंबर 2026
+
+- Added `parts/PART-211.md` as a new Hindi educational composition covering lifecycle stages, inventory, retention schedules, archive integrity, deletion layers, deletion propagation, AI/RAG derivatives, soft delete, versioning, immutable retention, media sanitization, cryptographic erasure, backups and audit evidence.
+- Added accessible SVG `assets/diagrams/part-211-data-lifecycle-retention-archival-deletion.svg` with `role="img"`, title, description and `aria-labelledby`; embedded it using a repository-relative Markdown path.
+- Added Part 211 to `SERIES-INDEX.csv` and README; updated the incomplete archive notice to Parts 1–211.
+- References: NIST SP 800-88 Rev. 2 (September 2025), Google Cloud Storage lifecycle/soft-delete/versioning documentation and AWS S3 Object Lock documentation. This is a new educational composition, not a recovered verbatim transcript.
+- This does not prove SRI has implemented retention schedules, archive controls, deletion propagation, backup expiry, cryptographic erasure, media sanitization or disposal certificates.
+- No production deployment, Automission change, customer outreach, pricing or payment action was performed.
+- Final six-file GitHub re-fetch and nine-check verification, with actual blob SHAs, will be recorded after metadata updates.
