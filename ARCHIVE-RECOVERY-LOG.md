@@ -1037,3 +1037,22 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - अंतिम सत्यापित README.md blob SHA: `93641dca0af257215ff4b801d736c987628c75df`।
 - ARCHIVE-STATUS.md और ARCHIVE-RECOVERY-LOG.md को भी इस metadata संशोधन के बाद पुनः fetch करके जाँचा गया।
 - लेख नया शैक्षिक लेख है; इससे SRI के किसी वास्तविक उत्पाद के test coverage, performance, uptime, reliability या AI Agent safety का प्रमाण नहीं मिलता। कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+
+
+## भाग 217 — Product Release Engineering — संरक्षण कार्य — 23 दिसंबर 2026
+
+- जोड़ा गया `parts/PART-217.md`: versioning/SemVer, release artifacts और provenance, change management, CI/CD, deployment strategies, database migration, rollback/roll-forward, DORA metrics, supply-chain governance तथा AI Agent release versioning पर हिंदी शैक्षिक लेख।
+- जोड़ा गया सुलभ SVG `assets/diagrams/part-217-product-release-versioning-change-ci-cd-deployment-reliability.svg`; इसमें `role="img"`, `aria-labelledby`, `<title>` और `<desc>` हैं। लेख में repository-relative path एम्बेड है।
+- Part 217 को README और SERIES-INDEX.csv में जोड़ा; README incomplete archive notice को Parts 1–217 किया।
+- संदर्भ: Semantic Versioning 2.0.0, DORA software delivery metrics, GitHub Actions environments/concurrency, Google SRE Canarying Releases और NIST SP 800-128।
+- यह नया शैक्षिक लेख है, किसी पूर्व भाग का शब्दशः पुनर्प्राप्त पाठ नहीं। यह SRI के वास्तविक release governance, CI/CD, artifact signing, SBOM, deployment, rollback या production reliability का प्रमाण नहीं है।
+- कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+
+### भाग 217 — अंतिम metadata-सहित सत्यापन
+
+- अंतिम छह-फाइल re-fetch के बाद 9/9 जाँचें सफल: लेख शीर्षक; relative SVG path; SVG root; accessible title/description; index row; README link; Parts 1–217 incomplete archive notice; Archive Status entry; Recovery Log entry।
+- Article blob SHA: `921903c8610edfb1daed0beb9df58ee1524945aa`।
+- SVG blob SHA: `2e8faa16b80b92677f51620cda37a2dad8cb50da`।
+- SERIES-INDEX.csv blob SHA: `758797575987facdf396a0bc0e4f2ec8365618c6`।
+- README.md blob SHA: `f17adf22f8c54bdfe06bae4e57b3bb04d259ab41`।
+- इस metadata update के बाद Archive Status और Recovery Log के अंतिम blob SHA अंतिम re-fetch के बाद दर्ज किए जाएँगे।
