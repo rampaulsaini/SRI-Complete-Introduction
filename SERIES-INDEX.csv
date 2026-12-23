@@ -191,3 +191,5 @@ part,title,status,file
 190,"AI Agent Ethics, Fairness, Transparency, Human Rights and Responsible Autonomous Decision-Making",NORMALIZED_TRANSCRIPTION,parts/PART-190.md
 191,"AI Agent Privacy Engineering, Data Protection, Consent Management and Digital Rights",NORMALIZED_TRANSCRIPTION,parts/PART-191.md
 192,"Privacy-Preserving AI, Differential Privacy, Federated Learning and Secure Computation",NORMALIZED_TRANSCRIPTION,parts/PART-192.md
+
+193,"AI Agent Safety Engineering, Runtime Protection, Adversarial Testing and Secure Autonomous Operations",NORMALIZED_TRANSCRIPTION,parts/PART-193.md
