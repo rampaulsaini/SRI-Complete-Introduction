@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">AI Ethics, Fairness, Transparency और Human Rights</title>
+<desc id="desc">Responsible AI का चक्र: मानव गरिमा और अधिकार, निष्पक्षता, पारदर्शिता, मानव स्वायत्तता और निगरानी, privacy और सुरक्षा, प्रभाव आकलन तथा शिकायत और सुधार।</desc>
+<defs><style>
+.bg{fill:#f6f8fc}.h{font:700 30px sans-serif;fill:#172b45}.sub{font:16px sans-serif;fill:#465970}
+.n{fill:#fff;stroke:#60758f;stroke-width:2;rx:18}.b{fill:#e8f1ff;stroke:#4778b8}.g{fill:#e9f6ef;stroke:#478b68}.a{fill:#fff3df;stroke:#b47c2d}.p{fill:#f1eaff;stroke:#8260ae}
+.t{font:700 21px sans-serif;fill:#172b45}.s{font:16px sans-serif;fill:#34475e}.ar{stroke:#52677f;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+</style><marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#52677f"/></marker></defs>
+<rect class="bg" width="1200" height="760" rx="24"/>
+<text class="h" x="600" y="52" text-anchor="middle">Responsible AI: Ethics एवं Human Rights</text>
+<text class="sub" x="600" y="82" text-anchor="middle">मानव गरिमा • निष्पक्षता • पारदर्शिता • जवाबदेही</text>
+<rect class="n b" x="55" y="135" width="245" height="130"/>
+<text class="t" x="177" y="175" text-anchor="middle">1. Human Dignity</text><text class="s" x="177" y="208" text-anchor="middle">मानव अधिकार और</text><text class="s" x="177" y="234" text-anchor="middle">मानव-केंद्रित उद्देश्य</text>
+<rect class="n a" x="345" y="135" width="245" height="130"/>
+<text class="t" x="467" y="175" text-anchor="middle">2. Fairness</text><text class="s" x="467" y="208" text-anchor="middle">bias और भेदभाव जाँच</text><text class="s" x="467" y="234" text-anchor="middle">समावेशन और समानता</text>
+<rect class="n p" x="635" y="135" width="245" height="130"/>
+<text class="t" x="757" y="175" text-anchor="middle">3. Transparency</text><text class="s" x="757" y="208" text-anchor="middle">AI भूमिका और सीमाएँ</text><text class="s" x="757" y="234" text-anchor="middle">समझने योग्य कारण</text>
+<rect class="n g" x="925" y="135" width="220" height="130"/>
+<text class="t" x="1035" y="175" text-anchor="middle">4. Human Agency</text><text class="s" x="1035" y="208" text-anchor="middle">सार्थक निगरानी</text><text class="s" x="1035" y="234" text-anchor="middle">चुनाव और override</text>
+<path class="ar" marker-end="url(#m)" d="M300 200H338"/><path class="ar" marker-end="url(#m)" d="M590 200H628"/><path class="ar" marker-end="url(#m)" d="M880 200H918"/>
+<rect class="n a" x="180" y="365" width="330" height="140"/>
+<text class="t" x="345" y="405" text-anchor="middle">5. Privacy &amp; Safety</text><text class="s" x="345" y="438" text-anchor="middle">डेटा सुरक्षा, do no harm</text><text class="s" x="345" y="466" text-anchor="middle">पर्यावरणीय प्रभाव</text>
+<rect class="n p" x="690" y="365" width="330" height="140"/>
+<text class="t" x="855" y="405" text-anchor="middle">6. Impact &amp; Remedy</text><text class="s" x="855" y="438" text-anchor="middle">प्रभाव आकलन, शिकायत</text><text class="s" x="855" y="466" text-anchor="middle">अपील और सुधार</text>
+<path class="ar" marker-end="url(#m)" d="M1035 265V315H345V357"/><path class="ar" marker-end="url(#m)" d="M510 435H682"/>
+<rect class="n g" x="345" y="590" width="510" height="110"/>
+<text class="t" x="600" y="630" text-anchor="middle">7. Responsible AI Lifecycle</text><text class="s" x="600" y="663" text-anchor="middle">परीक्षण • निगरानी • जवाबदेही • निरंतर सुधार</text><text class="s" x="600" y="687" text-anchor="middle">प्रमाण-आधारित मानव-केंद्रित निर्णय</text>
+<path class="ar" marker-end="url(#m)" d="M855 505V550H600V582"/>
+</svg>
