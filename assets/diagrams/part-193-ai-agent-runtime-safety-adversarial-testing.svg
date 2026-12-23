@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+<title id="title">AI Agent Runtime Safety Architecture</title>
+<desc id="desc">उपयोगकर्ता और अविश्वसनीय स्रोतों से आने वाले input को policy engine, tool gateway, sandbox, human approval और runtime monitoring से सुरक्षित करके सीमित actions तक पहुँचाने का आरेख।</desc>
+<defs><style>
+.bg{fill:#f5f7fb}.head{font:700 27px sans-serif;fill:#15263b}.box{fill:#fff;stroke:#34516f;stroke-width:2.5}.safe{fill:#e9f5ee;stroke:#2d7751;stroke-width:2.5}.gate{fill:#fff3df;stroke:#9b6815;stroke-width:2.5}.risk{fill:#fff0ed;stroke:#a94a40;stroke-width:2.5}.txt{font:700 20px sans-serif;fill:#20344c}.sub{font:16px sans-serif;fill:#40556e}.line{stroke:#536a83;stroke-width:3;fill:none;marker-end:url(#arr)}.dash{stroke:#a34a40;stroke-width:2.5;stroke-dasharray:8 7;fill:none}
+</style><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6Z" fill="#536a83"/></marker></defs>
+<rect width="1200" height="780" rx="24" class="bg"/>
+<text x="600" y="48" text-anchor="middle" class="head">AI Agent — Runtime Safety & Secure Operations</text>
+<rect x="45" y="110" width="220" height="115" rx="16" class="box"/>
+<text x="155" y="151" text-anchor="middle" class="txt">Inputs</text><text x="155" y="184" text-anchor="middle" class="sub">User • Files • Web • RAG</text>
+<rect x="340" y="110" width="220" height="115" rx="16" class="gate"/>
+<text x="450" y="151" text-anchor="middle" class="txt">Trust Boundary</text><text x="450" y="184" text-anchor="middle" class="sub">Label / validate / classify</text>
+<rect x="635" y="110" width="220" height="115" rx="16" class="safe"/>
+<text x="745" y="151" text-anchor="middle" class="txt">Agent Planner</text><text x="745" y="184" text-anchor="middle" class="sub">Propose, never self-authorize</text>
+<rect x="930" y="110" width="220" height="115" rx="16" class="gate"/>
+<text x="1040" y="151" text-anchor="middle" class="txt">Policy Engine</text><text x="1040" y="184" text-anchor="middle" class="sub">Identity • scope • risk</text>
+<path d="M265 168 H330 M560 168 H625 M855 168 H920" class="line"/>
+<rect x="340" y="320" width="220" height="115" rx="16" class="safe"/>
+<text x="450" y="361" text-anchor="middle" class="txt">Tool Gateway</text><text x="450" y="394" text-anchor="middle" class="sub">Schema • allowlist • quota</text>
+<rect x="635" y="320" width="220" height="115" rx="16" class="gate"/>
+<text x="745" y="361" text-anchor="middle" class="txt">Human Approval</text><text x="745" y="394" text-anchor="middle" class="sub">High-impact / irreversible</text>
+<rect x="930" y="320" width="220" height="115" rx="16" class="safe"/>
+<text x="1040" y="361" text-anchor="middle" class="txt">Sandbox</text><text x="1040" y="394" text-anchor="middle" class="sub">Isolation • egress • limits</text>
+<path d="M1040 225 V270 H450 V310 M560 378 H625 M855 378 H920" class="line"/>
+<rect x="340" y="535" width="220" height="115" rx="16" class="box"/>
+<text x="450" y="576" text-anchor="middle" class="txt">Runtime Monitor</text><text x="450" y="609" text-anchor="middle" class="sub">Logs • alerts • anomaly</text>
+<rect x="635" y="535" width="220" height="115" rx="16" class="safe"/>
+<text x="745" y="576" text-anchor="middle" class="txt">Audit & Recovery</text><text x="745" y="609" text-anchor="middle" class="sub">Checkpoint • rollback</text>
+<rect x="930" y="535" width="220" height="115" rx="16" class="risk"/>
+<text x="1040" y="576" text-anchor="middle" class="txt">External Action</text><text x="1040" y="609" text-anchor="middle" class="sub">Only after authorization</text>
+<path d="M1040 435 V490 H1040 V525 M930 592 H865 M635 592 H570" class="line"/>
+<path d="M450 225 V515" class="dash"/>
+<text x="600" y="720" text-anchor="middle" class="sub">Fail closed • least privilege • adversarial tests • observable evidence</text>
+<text x="600" y="750" text-anchor="middle" class="sub">यह शैक्षिक reference architecture है, किसी SRI production deployment का प्रमाण नहीं।</text>
+</svg>
