@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">AI Agent Integration and Interoperability Architecture</title>
+<desc id="desc">Diagram showing user and AI agent connecting through a policy and tool gateway to REST APIs, event webhooks, databases and external services, with security, contracts, monitoring and audit controls.</desc>
+<defs><style>
+.bg{fill:#f7f9fc}.box{fill:#fff;stroke:#263d55;stroke-width:2}.agent{fill:#e7f0ff;stroke:#2c63a5;stroke-width:2}.guard{fill:#fff2d9;stroke:#a56b12;stroke-width:2}.svc{fill:#e8f5ed;stroke:#28764b;stroke-width:2}.t{font:700 22px Arial,sans-serif;fill:#172b40}.s{font:17px Arial,sans-serif;fill:#344b61}.h{font:700 30px Arial,sans-serif;fill:#12263a}.a{stroke:#40566d;stroke-width:3;fill:none;marker-end:url(#m)}
+</style><marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3z" fill="#40566d"/></marker></defs>
+<rect class="bg" width="1200" height="760" rx="24"/>
+<text class="h" x="600" y="52" text-anchor="middle">AI Agent Integration Architecture</text>
+<text class="s" x="600" y="82" text-anchor="middle">Contracts • Identity • Permissions • Resilience • Observability</text>
+<rect class="box" x="55" y="155" width="190" height="110" rx="16"/>
+<text class="t" x="150" y="198" text-anchor="middle">User / App</text><text class="s" x="150" y="230" text-anchor="middle">Request + identity</text>
+<rect class="agent" x="320" y="155" width="220" height="110" rx="16"/>
+<text class="t" x="430" y="198" text-anchor="middle">AI Agent</text><text class="s" x="430" y="230" text-anchor="middle">Plan • select tool</text>
+<rect class="guard" x="615" y="135" width="270" height="150" rx="16"/>
+<text class="t" x="750" y="178" text-anchor="middle">Policy / Tool Gateway</text><text class="s" x="750" y="212" text-anchor="middle">AuthZ • schema validation</text><text class="s" x="750" y="242" text-anchor="middle">Approval • limits • audit</text>
+<path class="a" d="M245 210 H315"/><path class="a" d="M540 210 H610"/>
+<rect class="svc" x="960" y="120" width="190" height="100" rx="16"/>
+<text class="t" x="1055" y="160" text-anchor="middle">REST / GraphQL</text><text class="s" x="1055" y="190" text-anchor="middle">OpenAPI contract</text>
+<rect class="svc" x="960" y="270" width="190" height="100" rx="16"/>
+<text class="t" x="1055" y="310" text-anchor="middle">Events / Webhooks</text><text class="s" x="1055" y="340" text-anchor="middle">AsyncAPI • queues</text>
+<rect class="svc" x="960" y="420" width="190" height="100" rx="16"/>
+<text class="t" x="1055" y="460" text-anchor="middle">Database</text><text class="s" x="1055" y="490" text-anchor="middle">Scoped data access</text>
+<rect class="svc" x="960" y="570" width="190" height="100" rx="16"/>
+<text class="t" x="1055" y="610" text-anchor="middle">External Services</text><text class="s" x="1055" y="640" text-anchor="middle">Files • CRM • billing</text>
+<path class="a" d="M885 185 H925 V170 H955"/><path class="a" d="M885 210 H925 V320 H955"/><path class="a" d="M885 230 H925 V470 H955"/><path class="a" d="M885 250 H925 V620 H955"/>
+<rect class="box" x="170" y="385" width="700" height="130" rx="18"/>
+<text class="t" x="520" y="425" text-anchor="middle">Cross-cutting Integration Controls</text>
+<text class="s" x="520" y="462" text-anchor="middle">TLS • OAuth scopes • idempotency • retries • rate limits</text>
+<text class="s" x="520" y="490" text-anchor="middle">Data minimization • correlation IDs • monitoring • recovery</text>
+<path class="a" d="M750 285 V340 H750 V380"/>
+<path class="a" d="M430 265 V340 H430 V380"/>
+<rect class="agent" x="270" y="585" width="500" height="80" rx="16"/>
+<text class="t" x="520" y="620" text-anchor="middle">Verified Result + Audit Trail</text><text class="s" x="520" y="647" text-anchor="middle">Only authorized, validated outcomes return to user</text>
+<path class="a" d="M520 515 V580"/>
+<text class="s" x="600" y="720" text-anchor="middle">A connection is not proof of authorization, correctness or production readiness.</text>
+</svg>
