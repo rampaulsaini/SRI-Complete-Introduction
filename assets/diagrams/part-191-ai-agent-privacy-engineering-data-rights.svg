@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">AI Agent Privacy Engineering और Digital Rights</title>
+  <desc id="desc">डेटा संग्रह से लेकर AI Agent processing, सीमित पहुँच, consent और व्यक्ति के अधिकारों, retention और सत्यापित deletion तक privacy lifecycle का आरेख।</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f8fc}.panel{fill:#fff;stroke:#27364b;stroke-width:2}.blue{fill:#e8f1ff;stroke:#245b9e;stroke-width:2}.green{fill:#e8f6ef;stroke:#28734c;stroke-width:2}.amber{fill:#fff3dc;stroke:#98620b;stroke-width:2}.red{fill:#fff0ee;stroke:#a43e36;stroke-width:2}.h{font:700 27px sans-serif;fill:#172338}.t{font:20px sans-serif;fill:#263449}.s{font:16px sans-serif;fill:#40516a}.arrow{stroke:#41536c;stroke-width:3;fill:none;marker-end:url(#arr)}
+    </style>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6 Z" fill="#41536c"/></marker>
+  </defs>
+  <rect class="bg" width="1200" height="760" rx="24"/>
+  <text x="600" y="54" text-anchor="middle" class="h">AI Agent Privacy Engineering: सुरक्षित डेटा जीवनचक्र</text>
+  <rect x="55" y="100" width="250" height="145" rx="18" class="blue"/>
+  <text x="180" y="137" text-anchor="middle" class="h">1. व्यक्ति / स्रोत</text>
+  <text x="180" y="174" text-anchor="middle" class="t">Notice • Choice</text>
+  <text x="180" y="205" text-anchor="middle" class="s">न्यूनतम आवश्यक डेटा</text>
+  <rect x="365" y="100" width="280" height="145" rx="18" class="green"/>
+  <text x="505" y="137" text-anchor="middle" class="h">2. Privacy Gateway</text>
+  <text x="505" y="174" text-anchor="middle" class="t">Purpose • Consent</text>
+  <text x="505" y="205" text-anchor="middle" class="s">Redaction • Authorization</text>
+  <rect x="705" y="100" width="440" height="145" rx="18" class="blue"/>
+  <text x="925" y="137" text-anchor="middle" class="h">3. AI Agent Processing</text>
+  <text x="925" y="174" text-anchor="middle" class="t">Prompt • Context • Tools</text>
+  <text x="925" y="205" text-anchor="middle" class="s">Tenant isolation • Output checks</text>
+  <path class="arrow" d="M305 172 H360"/><path class="arrow" d="M645 172 H700"/>
+  <rect x="90" y="325" width="300" height="150" rx="18" class="amber"/>
+  <text x="240" y="365" text-anchor="middle" class="h">4. Storage &amp; Vendors</text>
+  <text x="240" y="401" text-anchor="middle" class="t">DB • Logs • Embeddings</text>
+  <text x="240" y="433" text-anchor="middle" class="s">Encryption • Retention • Audit</text>
+  <rect x="450" y="325" width="300" height="150" rx="18" class="green"/>
+  <text x="600" y="365" text-anchor="middle" class="h">5. Data Rights</text>
+  <text x="600" y="401" text-anchor="middle" class="t">Access • Correct • Erase</text>
+  <text x="600" y="433" text-anchor="middle" class="s">Withdraw • Grievance</text>
+  <rect x="810" y="325" width="300" height="150" rx="18" class="red"/>
+  <text x="960" y="365" text-anchor="middle" class="h">6. Risk &amp; Response</text>
+  <text x="960" y="401" text-anchor="middle" class="t">Threat model • DPIA</text>
+  <text x="960" y="433" text-anchor="middle" class="s">Incident • Human review</text>
+  <path class="arrow" d="M925 245 V285 H240 V320"/>
+  <path class="arrow" d="M390 400 H445"/><path class="arrow" d="M750 400 H805"/>
+  <rect x="160" y="555" width="880" height="125" rx="20" class="panel"/>
+  <text x="600" y="594" text-anchor="middle" class="h">सुरक्षा की निरंतर परतें</text>
+  <text x="600" y="632" text-anchor="middle" class="t">Least privilege  •  Purpose limitation  •  Data minimisation  •  Key management</text>
+  <text x="600" y="660" text-anchor="middle" class="s">Retention expiry → deletion verification → evidence and accountability</text>
+  <path class="arrow" d="M600 475 V550"/>
+</svg>
