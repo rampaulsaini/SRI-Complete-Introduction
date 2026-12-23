@@ -540,3 +540,13 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - Final six-file re-fetch and nine checks will be recorded after metadata updates.
 
 - Final post-commit verification: all six files re-fetched from GitHub; all nine required checks passed. Article SHA `7c9878a138efc94baf3774b041173723bd6342c5`; SVG SHA `bbce476c58cd0763d3c2dffb6521cb543052cc4c`; index snapshot `c1b07b73dd9434a8ada159e202d2ffea60453d6c`; README snapshot `81cadc2b15c0c7e74db520768403f9a096d6a34c`. No production deployment or external communication was performed.
+
+
+## Part 191 — AI Agent Privacy Engineering, Data Protection, Consent Management and Digital Rights — 23 दिसंबर 2026
+
+- Added `parts/PART-191.md` as a new Hindi educational composition covering privacy by design/default, data inventory and lineage, purpose limitation, data minimisation, consent, data rights, retention/deletion, AI-specific privacy risks, encryption, tenant isolation, processors, privacy impact assessment, data-subject requests, incident response and audit evidence.
+- Added `assets/diagrams/part-191-ai-agent-privacy-engineering-data-rights.svg` with accessible title/description and embedded it using a repository-relative Markdown image path.
+- Added Part 191 to `SERIES-INDEX.csv` and linked it from README; updated the incomplete-archive notice to Parts 1–191.
+- Article references official India DPDP Act/Rules, EU GDPR and NIST Privacy Framework sources. This is a new educational composition, not a recovered transcript and not evidence of SRI legal compliance, operational privacy controls, certification or independent audit.
+- No production deployment, Automission change, customer outreach, pricing or payment action was performed.
+- Initial article and SVG commits are complete; final six-file re-fetch and nine checks remain pending.
