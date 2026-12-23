@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">AI Agent Implementation Engineering Lifecycle</title>
+<desc id="desc">A flow diagram showing requirements, modular implementation, secure tool gateway, testing and evaluation, CI quality gates, controlled release, monitoring and feedback.</desc>
+<defs>
+  <style>
+    .bg{fill:#f7f9fc}.panel{fill:#fff;stroke:#24364b;stroke-width:2}.blue{fill:#e6f0ff;stroke:#2863a5;stroke-width:2}.green{fill:#e7f5ed;stroke:#28764b;stroke-width:2}.amber{fill:#fff3dc;stroke:#a56b12;stroke-width:2}.ink{fill:#18283a;font:600 22px Arial,sans-serif}.small{fill:#35485d;font:17px Arial,sans-serif}.head{fill:#12263a;font:700 30px Arial,sans-serif}.arrow{stroke:#40566d;stroke-width:3;fill:none;marker-end:url(#arr)}
+  </style>
+  <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#40566d"/></marker>
+</defs>
+<rect class="bg" x="0" y="0" width="1200" height="760" rx="24"/>
+<text class="head" x="600" y="54" text-anchor="middle">AI Agent Implementation Lifecycle</text>
+<text class="small" x="600" y="84" text-anchor="middle">Design decisions become tested, secure and maintainable software</text>
+<rect class="blue" x="55" y="130" width="250" height="112" rx="16"/>
+<text class="ink" x="180" y="170" text-anchor="middle">1. Requirements</text><text class="small" x="180" y="202" text-anchor="middle">Scope • criteria • risks</text>
+<rect class="blue" x="350" y="130" width="250" height="112" rx="16"/>
+<text class="ink" x="475" y="170" text-anchor="middle">2. Modular code</text><text class="small" x="475" y="202" text-anchor="middle">Orchestrator • adapters</text>
+<rect class="amber" x="645" y="130" width="250" height="112" rx="16"/>
+<text class="ink" x="770" y="170" text-anchor="middle">3. Secure tools</text><text class="small" x="770" y="202" text-anchor="middle">Schema • permissions • audit</text>
+<rect class="green" x="940" y="130" width="205" height="112" rx="16"/>
+<text class="ink" x="1042" y="170" text-anchor="middle">4. Tests</text><text class="small" x="1042" y="202" text-anchor="middle">Unit • AI • security</text>
+<path class="arrow" d="M305 186 H345"/><path class="arrow" d="M600 186 H640"/><path class="arrow" d="M895 186 H935"/>
+<rect class="panel" x="190" y="330" width="820" height="135" rx="18"/>
+<text class="ink" x="600" y="370" text-anchor="middle">5. CI Quality Gates</text>
+<text class="small" x="600" y="408" text-anchor="middle">Lint • type checks • regression evaluation • dependency/security scan</text>
+<text class="small" x="600" y="438" text-anchor="middle">Build identity • review • approval • evidence record</text>
+<path class="arrow" d="M1042 242 V285 H1010 V325"/>
+<path class="arrow" d="M180 242 V285 H190 V325"/>
+<rect class="green" x="55" y="545" width="300" height="112" rx="16"/>
+<text class="ink" x="205" y="585" text-anchor="middle">6. Controlled release</text><text class="small" x="205" y="617" text-anchor="middle">Staging • canary • rollback</text>
+<rect class="blue" x="450" y="545" width="300" height="112" rx="16"/>
+<text class="ink" x="600" y="585" text-anchor="middle">7. Operations</text><text class="small" x="600" y="617" text-anchor="middle">Metrics • logs • alerts • runbook</text>
+<rect class="amber" x="845" y="545" width="300" height="112" rx="16"/>
+<text class="ink" x="995" y="585" text-anchor="middle">8. Feedback</text><text class="small" x="995" y="617" text-anchor="middle">Incidents • fixes • re-evaluation</text>
+<path class="arrow" d="M600 465 V505 H205 V540"/>
+<path class="arrow" d="M355 601 H445"/><path class="arrow" d="M750 601 H840"/>
+<path class="arrow" d="M995 545 V500 H600 V470"/>
+<text class="small" x="600" y="710" text-anchor="middle">No release without evidence • No tool action without authorization • No claim without verification</text>
+</svg>
