@@ -638,3 +638,11 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 
 
 - Part 197 final verification: six GitHub files re-fetched; all nine required checks passed. Article blob SHA: `68299b41dc94e3c1c9b7173133bc53f60c982c1f`; SVG blob SHA: `498e6eeecbfba73fd522317e8374c01dba8abb67`; index snapshot SHA: `805e01061b31f30cdf940794c41ed63f82ddbff9`; README snapshot SHA: `e9361f14048c7864914502ab732b3b105a000b83`. Archive Status and Recovery Log were updated with this verification sequence. No production deployment or external communication was performed.
+
+
+## भाग 197 — अंतिम metadata सत्यापन — 23 दिसंबर 2026
+
+- छहों फाइलें GitHub `main` से पुनः प्राप्त की गईं: `parts/PART-197.md`, `assets/diagrams/part-197-ai-agent-change-management-safe-release.svg`, `SERIES-INDEX.csv`, `README.md`, `ARCHIVE-STATUS.md`, `ARCHIVE-RECOVERY-LOG.md`।
+- नौ जाँचें सफल: लेख का शीर्षक; लेख में सही relative SVG path; SVG root; SVG का accessible title/description और `aria-labelledby`; index row; README link; README में Parts 1–197 का incomplete archive notice; Archive Status entry; Recovery Log entry।
+- सत्यापित blob SHA: Article `68299b41dc94e3c1c9b7173133bc53f60c982c1f`; SVG `498e6eeecbfba73fd522317e8374c01dba8abb67`; Index `805e01061b31f30cdf940794c41ed63f82ddbff9`; README `e9361f14048c7864914502ab732b3b105a000b83`।
+- इस entry के बाद Archive Status और Recovery Log को पुनः update किया गया; अंतिम metadata SHA अंतिम fetch के बाद दर्ज किए जाएँगे। कोई production deployment, Automission परिवर्तन या बाहरी संचार नहीं किया गया।
