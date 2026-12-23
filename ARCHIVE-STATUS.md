@@ -1001,3 +1001,14 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - सत्यापन snapshot: SERIES-INDEX.csv `7c0c563d550dd3af33e5ae9654045fe37a635922`; README.md `583f9e2de865158cade27ef9200cf920d2a5c2e2`।
 - इस सत्यापन entry के बाद दोनों archive metadata files पुनः update किए गए; अंतिम metadata SHA अंतिम पुनः-fetch के बाद दर्ज होंगे।
 - कोई production deployment, Automission परिवर्तन या बाहरी संचार नहीं किया गया।
+
+
+## भाग 204 — संरक्षण कार्य — 23 दिसंबर 2026
+
+- नया हिंदी शैक्षिक लेख parts/PART-204.md जोड़ा गया; इसमें B2B/B2C, buying committee, ICP, TAM/SAM/SOM, market research, buyer problem validation, qualification, funnel stages, ethical contact, proposal, CRM और funnel metrics शामिल हैं।
+- सुलभ SVG assets/diagrams/part-204-ai-agent-b2b-acquisition-qualification-funnel.svg जोड़ा गया और लेख में relative Markdown path से एम्बेड किया गया।
+- Part 204 को SERIES-INDEX.csv में जोड़ा और README में लिंक किया; incomplete archive notice Parts 1–204 तक अद्यतन किया।
+- सार्वजनिक संदर्भों में Close की ICP/qualification guidance, LinkedIn buyer intent, TRAI sender guidance/TCCCPR और MeitY DPDP Act शामिल हैं। यह नया शैक्षिक लेख है, पुराने मूल संवाद का शब्दशः recovered transcript नहीं।
+- यह किसी वास्तविक SRI ICP, buyer demand, qualified lead, contact permission, proposal, contract, sale, payment या settled income का प्रमाण नहीं है।
+- कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+- अंतिम छह-फ़ाइल GitHub पुनः-fetch और नौ जाँचों के बाद वास्तविक blob SHA अगली entry में दर्ज किए जाएँगे।
