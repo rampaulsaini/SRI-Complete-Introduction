@@ -921,3 +921,14 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - सत्यापन snapshot: SERIES-INDEX.csv `3fdf7a89dbc4dd0abfc69ad23ff286b7c130eddc`; README.md `961eb5df84f5a117b0b9e654e5c75a0eb601acbf`।
 - इस सत्यापन entry के बाद दोनों archive metadata files पुनः update किए गए; अंतिम metadata SHA अंतिम पुनः-fetch के बाद दर्ज होंगे।
 - कोई production deployment, Automission परिवर्तन या बाहरी संचार नहीं किया गया।
+
+
+## भाग 200 — AI Agent Customer Support, Feedback Loops, Service Quality एवं Continuous Experience Improvement — 23 दिसंबर 2026
+
+- नया हिंदी शैक्षिक लेख `parts/PART-200.md` जोड़ा गया; इसमें support lifecycle, complaint classification, severity, AI-assisted triage, human review, feedback loops, customer metrics, root-cause analysis, corrective action, service recovery और PDCA शामिल हैं।
+- सुलभ SVG `assets/diagrams/part-200-ai-agent-customer-support-feedback-quality.svg` जोड़ा गया और लेख में relative Markdown path से एम्बेड किया गया।
+- Part 200 को `SERIES-INDEX.csv` में जोड़ा और README में लिंक किया; incomplete archive notice Parts 1–200 तक अद्यतन किया।
+- लेख ISO 10002:2018 के आधिकारिक विवरण तथा BIS के QMS standards compendium से प्राप्त सार्वजनिक मार्गदर्शन पर आधारित नया शैक्षिक लेख है; यह पुरानी बातचीत का recovered transcript नहीं है।
+- यह SRI के वास्तविक support desk, complaint portal, response-time SLA, trained team, satisfaction survey, feedback pipeline या corrective-action system का प्रमाण नहीं है।
+- कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+- अंतिम छह-फ़ाइल GitHub पुनः-fetch और नौ जाँचों के बाद वास्तविक blob SHA अगली entry में दर्ज किए जाएँगे।
