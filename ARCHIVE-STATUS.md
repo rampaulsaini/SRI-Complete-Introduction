@@ -1250,3 +1250,14 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - संदर्भ: ISO/IEC 25010:2023, ISTQB CTFL 4.0, Playwright Best Practices, Grafana k6 documentation, Google SRE SLI/SLO एवं Error Budget मार्गदर्शन, NIST SP 800-55 Vol. 2।
 - यह नया शैक्षिक लेख है, किसी पुराने भाग का शब्दशः पुनर्प्राप्त पाठ नहीं। यह SRI उत्पादों के वास्तविक test coverage, performance, uptime, reliability या AI Agent safety का प्रमाण नहीं है।
 - कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+
+### भाग 216 — अंतिम छह-फाइल सत्यापन
+
+- GitHub `main` से सभी छह फाइलें पुनः प्राप्त की गईं। अंतिम metadata update से पहले की जाँच में 9/9 जाँचें सफल रहीं; इस रिकॉर्ड के बाद अंतिम छह-फाइल re-fetch से पुनः पुष्टि की जाएगी।
+- Article blob SHA: `1f516557ea22d4ee616ce4b04a69a9c1f06d7933`
+- SVG blob SHA: `747df2a5a3a41215cff6cfa7033c5d916837c9b8`
+- SERIES-INDEX.csv blob SHA: `b1282d412e129b897d7ebaa312ad1f39a43a41b9`
+- README.md blob SHA: `93641dca0af257215ff4b801d736c987628c75df`
+- ARCHIVE-STATUS.md पिछला blob SHA: `a28c52a87dd086821a32732d8fef9070c385811c`
+- ARCHIVE-RECOVERY-LOG.md पिछला blob SHA: `ad89b196b3fb483f0d0b22bbd6f02c15a1cc6ac0`
+- नौ जाँचें: लेख शीर्षक; relative SVG path; SVG root; accessible title/description; index row; README link; incomplete archive notice; Archive Status entry; Recovery Log entry।
