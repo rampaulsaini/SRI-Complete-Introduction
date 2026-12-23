@@ -726,3 +726,14 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - Verification snapshot: SERIES-INDEX.csv `5923ea5f3ab8d1f27adf81f72cf8306f6bf377c3`; README.md `808a44d8f51dbb54d839c1a80a271e1aa7bef326`.
 - Archive Status and Recovery Log were updated after this check; their final blob SHAs will be recorded after the final re-fetch.
 - No production deployment, Automission change or external communication was performed.
+
+
+## भाग 202 — संरक्षण कार्य — 23 दिसंबर 2026
+
+- Added `parts/PART-202.md` as a new Hindi educational composition covering product identity, SemVer, release channels, package structure, manifest, dependencies/SBOM, licensing, ownership review, documentation, reproducible builds, checksums/signatures and commercial readiness.
+- Added accessible SVG `assets/diagrams/part-202-ai-agent-product-packaging-licensing-release.svg` and embedded it using a relative Markdown path.
+- Added Part 202 to `SERIES-INDEX.csv` and README; updated the incomplete archive notice to Parts 1–202.
+- Sources include Semantic Versioning, CMS Technical Reference Architecture, Apache Release Policy, SPDX and NIST SSDF. This is a new educational composition, not a recovered verbatim transcript.
+- This does not establish actual ownership, license clearance, package completeness, security review, commercial approval or sale-readiness for any SRI product.
+- No production deployment, Automission change, customer outreach, pricing or payment action was performed.
+- Final six-file fetch and nine-check verification, with actual blob SHAs, will be recorded after metadata updates.
