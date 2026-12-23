@@ -826,3 +826,14 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - सत्यापन snapshot: SERIES-INDEX.csv 9aa5ff015bc8d0872d34d83b84dc8bad5d3a85e0; README.md e1a99b0e0e9596a638c764191a8c43841087bb92।
 - इस verification record के बाद Archive Status और Recovery Log में यह entry जोड़ी गई; अंतिम छह-फ़ाइल पुनः-fetch से अंतिम metadata SHA और नौ checks फिर सत्यापित किए जाएँगे।
 - कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+
+
+## भाग 207 — संरक्षण कार्य — 23 दिसंबर 2026
+
+- Added `parts/PART-207.md` as a new Hindi educational composition covering maintainable implementation, modular Agent components, API/schema contracts, secure tool execution, state machines, testing, privacy, CI quality gates and documentation.
+- Added accessible SVG `assets/diagrams/part-207-ai-agent-implementation-engineering.svg` and embedded it using a repository-relative Markdown path.
+- Added Part 207 to `SERIES-INDEX.csv` and README; updated the incomplete archive notice to Parts 1–207.
+- References include NIST SSDF, NIST AI RMF, OWASP LLM guidance, OpenAPI, JSON Schema and Google SRE. This is a new educational composition, not a recovered verbatim transcript.
+- This does not prove that SRI has implemented or deployed the described modules, security controls, test suites, CI gates, privacy controls or production system.
+- No production deployment, Automission change, customer outreach, pricing or payment action was performed.
+- Final six-file GitHub re-fetch and nine-check verification will be recorded after metadata updates.
