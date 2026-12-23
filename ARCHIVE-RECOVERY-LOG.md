@@ -977,3 +977,12 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - This does not prove SRI has conducted vulnerability scans, applied patches, checked KEV exposure, established continuous monitoring, or implemented any security control or compliance program.
 - No production deployment, Automission change, customer outreach, pricing or payment action was performed.
 - Final six-file GitHub re-fetch and nine-check verification, with actual blob SHAs, will be recorded after metadata updates.
+
+
+## भाग 214 — अंतिम GitHub सत्यापन — 23 दिसंबर 2026
+
+- GitHub main से छहों आवश्यक फाइलें पुनः प्राप्त की गईं; सभी नौ जाँचें सफल: लेख शीर्षक, relative SVG path, SVG root, accessible title/description, index row, README link, incomplete archive notice, Archive Status entry और Recovery Log entry।
+- Article blob SHA: `ea0223ad0b89487f824f5e26176a155e0d84af2d`; SVG blob SHA: `3d88688d2fe9c6648694be6f124364ec6d761ef2`।
+- Verification snapshot: SERIES-INDEX.csv `3c586660b826123f2d36dfeed64fed8d452b731a`; README.md `309ab6a6ead63e69a6fa367a0fba287037c72c7d`।
+- इस verification record के बाद Archive Status और Recovery Log में अंतिम विवरण जोड़ा गया; अंतिम metadata SHA सहित छहों फाइलें पुनः प्राप्त कर नौों जाँचें एक बार फिर की जाएँगी।
+- कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
