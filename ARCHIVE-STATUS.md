@@ -677,8 +677,8 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 
 | फ़ाइल | प्रारंभिक संरक्षण |
 |---|---|
-| parts/PART-188.md | प्रारंभिक GitHub blob SHA: `pending-final-fetch` |
-| assets/diagrams/part-188-ai-agent-benchmarking-independent-verification.svg | प्रारंभिक GitHub blob SHA: `pending-final-fetch` |
+| parts/PART-188.md | प्रारंभिक GitHub blob SHA: `86fefc8d549aa487df8c46c905ba636ff5e8c4b5` |
+| assets/diagrams/part-188-ai-agent-benchmarking-independent-verification.svg | प्रारंभिक GitHub blob SHA: `7eb1fd3ed6a76a1a7234ebaf54cf23adfd44a0d0` |
 
 - लेख benchmark protocol, dataset leakage, समान परीक्षण परिस्थितियाँ, metrics, statistical uncertainty, human evaluation, security testing, composite scores, benchmark gaming, reproducibility और independent verification समझाता है।
 - SVG में accessible title/description हैं और लेख में repository-relative Markdown image path से एम्बेड है।
