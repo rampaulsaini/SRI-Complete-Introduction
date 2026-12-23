@@ -961,3 +961,14 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - सत्यापन snapshot: SERIES-INDEX.csv `5923ea5f3ab8d1f27adf81f72cf8306f6bf377c3`; README.md `808a44d8f51dbb54d839c1a80a271e1aa7bef326`।
 - इस सत्यापन entry के बाद दोनों archive metadata files पुनः update किए गए; अंतिम metadata SHA अंतिम पुनः-fetch के बाद दर्ज होंगे।
 - कोई production deployment, Automission परिवर्तन या बाहरी संचार नहीं किया गया।
+
+
+## भाग 202 — AI Agent Product Packaging, Licensing, Versioning, Documentation एवं Commercial Readiness — 23 दिसंबर 2026
+
+- नया हिंदी शैक्षिक लेख `parts/PART-202.md` जोड़ा गया; इसमें product identity, SemVer, release channels, package structure, manifest, dependencies/SBOM, licensing, ownership review, documentation, reproducible build, checksums/signatures और commercial readiness शामिल हैं।
+- सुलभ SVG `assets/diagrams/part-202-ai-agent-product-packaging-licensing-release.svg` जोड़ा गया और लेख में relative Markdown path से एम्बेड किया गया।
+- Part 202 को `SERIES-INDEX.csv` में जोड़ा और README में लिंक किया; incomplete archive notice Parts 1–202 तक अद्यतन किया।
+- लेख SemVer, CMS Technical Reference Architecture, Apache Release Policy, SPDX और NIST SSDF के सार्वजनिक संदर्भों पर आधारित नया शैक्षिक लेख है; यह पुराने मूल संवाद का शब्दशः recovered transcript नहीं है।
+- यह किसी SRI उत्पाद के वास्तविक ownership, license clearance, package completeness, security review, commercial approval या sale-readiness का प्रमाण नहीं है।
+- कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+- अंतिम छह-फ़ाइल GitHub पुनः-fetch और नौ जाँचों के बाद वास्तविक blob SHA अगली entry में दर्ज किए जाएँगे।
