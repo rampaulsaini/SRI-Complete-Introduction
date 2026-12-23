@@ -747,3 +747,13 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - भाग 1–191 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
 - कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
 - अंतिम छह-फ़ाइल पुनः-fetch और नौ जाँचों के बाद वास्तविक blob SHA तथा सत्यापन परिणाम दर्ज किए जाएँगे।
+
+
+## भाग 191 — अंतिम सत्यापन
+
+
+- अंतिम GitHub पुनः-fetch: लेख, SVG, SERIES-INDEX.csv, README.md, ARCHIVE-STATUS.md और ARCHIVE-RECOVERY-LOG.md।
+- सभी नौ जाँचें सफल: लेख शीर्षक, relative SVG path, SVG root, accessible title/description, index row, README link, incomplete-archive notice, Archive Status entry और Recovery Log entry।
+- अंतिम article blob SHA: `96de7eb57dd76b05bda095495ed42c0750e421fc`; SVG blob SHA: `0fd57c2b835def44de081752ebcc5aebddc8dc00`।
+- सत्यापन के समय metadata blob SHA: SERIES-INDEX.csv `1c68e4eb3ffbf0016fec9e362f26175ec8202342`; README.md `dca7d7430ba29c2a9551e9c7fa09373139126b50`।
+- अंतिम सत्यापन तिथि: 23 दिसंबर 2026।
