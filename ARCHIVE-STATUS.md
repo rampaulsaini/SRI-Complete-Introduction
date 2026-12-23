@@ -892,3 +892,12 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - यह SRI के वास्तविक GPU/token/cloud खर्च, प्रति स्वीकार परिणाम लागत, invoices, budget enforcement, carbon footprint या सकारात्मक unit economics का प्रमाण नहीं है।
 - कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
 - अंतिम छह-फ़ाइल पुनः-fetch और नौ जाँचों के बाद वास्तविक blob SHA तथा सत्यापन परिणाम दर्ज किए जाएँगे।
+
+
+## भाग 198 — अंतिम GitHub सत्यापन — 23 दिसंबर 2026
+
+- GitHub से लेख, SVG, SERIES-INDEX.csv, README.md, ARCHIVE-STATUS.md और ARCHIVE-RECOVERY-LOG.md पुनः प्राप्त किए गए।
+- सभी नौ जाँचें सफल: लेख शीर्षक, relative SVG path, SVG root, accessible title/description, index row, README link, incomplete archive notice, Archive Status entry और Recovery Log entry।
+- Article blob SHA: `2f419d2a3aedbccbe9ce6918cbca1e3271d48cb3`; SVG blob SHA: `ea350ff1ff46e4c286861fbaf0bf6d165a42989e`।
+- सत्यापन के समय metadata blob SHA: SERIES-INDEX.csv `b48dc4aeec8d71e6bd321cb683770bfb226c423a`; README.md `ea08be124e9c3691da7752e1459eb53fc9315b20`।
+- अंतिम metadata पुनः-fetch और जाँचें अगली entry में दर्ज होंगी। कोई production deployment या बाहरी संचार नहीं किया गया।
