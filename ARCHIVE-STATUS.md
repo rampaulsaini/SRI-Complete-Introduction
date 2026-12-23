@@ -686,3 +686,18 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - भाग 1–188 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
 - कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
 - अंतिम छह-फ़ाइल पुनः-fetch और नौ जाँचों के बाद वास्तविक blob SHA तथा सत्यापन परिणाम दर्ज किए जाएँगे।
+
+
+## भाग 189 — AI Agent Governance, Risk Management, Compliance, Audit एवं Accountability Frameworks
+
+| फ़ाइल | प्रारंभिक संरक्षण |
+|---|---|
+| parts/PART-189.md | प्रारंभिक GitHub blob SHA: `pending-final-fetch` |
+| assets/diagrams/part-189-ai-agent-governance-risk-audit-accountability.svg | प्रारंभिक GitHub blob SHA: `pending-final-fetch` |
+
+- लेख governance lifecycle, roles, risk register, autonomy, human oversight, technical controls, compliance frameworks, audit evidence, privacy, incident response, vendor governance और accountability समझाता है।
+- SVG में accessible title/description हैं और लेख में repository-relative Markdown image path से एम्बेड है।
+- यह नया शैक्षिक लेख है; SRI में किसी governance committee, certified management system, कानूनी compliance या operational audit के अस्तित्व का प्रमाण नहीं।
+- भाग 1–189 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
+- कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+- अंतिम छह-फ़ाइल पुनः-fetch और नौ जाँचों के बाद वास्तविक blob SHA तथा सत्यापन परिणाम दर्ज किए जाएँगे।
