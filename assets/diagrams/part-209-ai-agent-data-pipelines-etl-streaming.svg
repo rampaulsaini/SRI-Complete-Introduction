@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">AI Agent Data Pipeline: स्रोत से भरोसेमंद उपयोग तक</title>
+  <desc id="desc">डेटा स्रोतों से ingestion, validation, transformation और storage होकर analytics तथा AI retrieval तक जाने का प्रवाह। नीचे सुरक्षा, गुणवत्ता, निगरानी और lineage की साझा परत दिखाई गई है।</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#52677d"/></marker>
+    <style>
+      .h{font:700 30px sans-serif;fill:#14283d}.sub{font:18px sans-serif;fill:#40566b}
+      .box{fill:#f4f8fc;stroke:#42627f;stroke-width:2.5;rx:18}
+      .green{fill:#eaf7f1;stroke:#398568;stroke-width:2.5;rx:18}
+      .purple{fill:#f2effb;stroke:#7763a8;stroke-width:2.5;rx:18}
+      .orange{fill:#fff4e7;stroke:#bd7a32;stroke-width:2.5;rx:18}
+      .t{font:700 20px sans-serif;fill:#18334b;text-anchor:middle}
+      .s{font:16px sans-serif;fill:#40566b;text-anchor:middle}
+      .line{stroke:#52677d;stroke-width:3;fill:none;marker-end:url(#arrow)}
+      .band{fill:#eef2f6;stroke:#8798a8;stroke-width:2;rx:16}
+      .small{font:17px sans-serif;fill:#263f55;text-anchor:middle}
+    </style>
+  </defs>
+  <rect width="1200" height="700" fill="#ffffff"/>
+  <text x="600" y="54" class="h" text-anchor="middle">AI Agent Data Integration Pipeline</text>
+  <text x="600" y="86" class="sub" text-anchor="middle">स्रोत → प्राप्ति → जाँच → रूपांतरण → भंडारण → नियंत्रित उपयोग</text>
+
+  <rect x="42" y="150" width="210" height="132" class="box"/>
+  <text x="147" y="190" class="t">डेटा स्रोत</text>
+  <text x="147" y="222" class="s">Database • API</text>
+  <text x="147" y="248" class="s">Files • Events</text>
+
+  <rect x="300" y="150" width="190" height="132" class="box"/>
+  <text x="395" y="190" class="t">Ingestion</text>
+  <text x="395" y="222" class="s">Batch • CDC</text>
+  <text x="395" y="248" class="s">Queue • Stream</text>
+
+  <rect x="540" y="150" width="190" height="132" class="green"/>
+  <text x="635" y="190" class="t">Validation</text>
+  <text x="635" y="222" class="s">Schema • Quality</text>
+  <text x="635" y="248" class="s">Identity • Consent</text>
+
+  <rect x="780" y="150" width="180" height="132" class="box"/>
+  <text x="870" y="190" class="t">Transform</text>
+  <text x="870" y="222" class="s">ETL / ELT</text>
+  <text x="870" y="248" class="s">Clean • Enrich</text>
+
+  <rect x="1010" y="150" width="150" height="132" class="orange"/>
+  <text x="1085" y="190" class="t">Storage</text>
+  <text x="1085" y="222" class="s">DB • Lake</text>
+  <text x="1085" y="248" class="s">Warehouse</text>
+
+  <path d="M252 216 H292" class="line"/>
+  <path d="M490 216 H532" class="line"/>
+  <path d="M730 216 H772" class="line"/>
+  <path d="M960 216 H1002" class="line"/>
+
+  <path d="M1085 282 V350 H870 V390" class="line"/>
+  <rect x="760" y="390" width="220" height="112" class="purple"/>
+  <text x="870" y="430" class="t">AI Retrieval</text>
+  <text x="870" y="462" class="s">RAG • Search</text>
+
+  <rect x="1010" y="390" width="150" height="112" class="green"/>
+  <text x="1085" y="430" class="t">उपयोग</text>
+  <text x="1085" y="462" class="s">Agent • BI</text>
+  <path d="M980 446 H1002" class="line"/>
+
+  <rect x="42" y="390" width="650" height="112" class="band"/>
+  <text x="367" y="430" class="t">नियंत्रण और संचालन की साझा परत</text>
+  <text x="367" y="464" class="small">Security • Privacy • Access • Monitoring • Lineage • Recovery</text>
+
+  <path d="M635 282 V336 H367 V382" class="line"/>
+  <path d="M870 282 V336 H650 V382" class="line"/>
+
+  <rect x="42" y="560" width="1118" height="86" fill="#f8fafc" stroke="#c1ccd6" stroke-width="2" rx="16"/>
+  <text x="601" y="594" class="t">विश्वसनीय परिणाम का अर्थ</text>
+  <text x="601" y="622" class="small">सही स्रोत + वैध अनुमति + गुणवत्ता जाँच + दोहराने योग्य प्रक्रिया + सत्यापन योग्य रिकॉर्ड</text>
+</svg>
