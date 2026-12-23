@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860" role="img" aria-labelledby="title desc">
+<title id="title">B2B Discovery से Proposal और Acceptance तक</title>
+<desc id="desc">खरीदार की समस्या और उपयोगकर्ता प्रमाण से आवश्यकताओं, प्राथमिकता, scope, acceptance criteria, जोखिम, प्रस्ताव और स्वीकृति तक की क्रमबद्ध प्रक्रिया; बीच में change control और traceability का नियंत्रण।</desc>
+<defs><style>text{font-family:Arial,sans-serif;fill:#172033}.h{font-size:30px;font-weight:700}.b{font-size:20px;font-weight:700}.s{font-size:16px}.box{fill:#f1f5fb;stroke:#40536c;stroke-width:2}.blue{fill:#e8f1ff;stroke:#315f9b;stroke-width:2}.green{fill:#e8f5ec;stroke:#28734a;stroke-width:2}.amber{fill:#fff3dc;stroke:#a36b13;stroke-width:2}.line{stroke:#40536c;stroke-width:3;fill:none;marker-end:url(#arr)}</style><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#40536c"/></marker></defs>
+<rect width="1200" height="860" fill="#fff"/>
+<text x="600" y="48" text-anchor="middle" class="h">Discovery → Requirements → Scope → Proposal</text>
+<rect x="340" y="78" width="520" height="58" rx="12" class="blue"/><text x="600" y="114" text-anchor="middle" class="b">1. Discovery: Context + Problem + Evidence</text>
+<path d="M600 136 V157" class="line"/>
+<rect x="340" y="160" width="520" height="58" rx="12" class="box"/><text x="600" y="196" text-anchor="middle" class="b">2. Stakeholders + Current Workflow + Constraints</text>
+<path d="M600 218 V239" class="line"/>
+<rect x="340" y="242" width="520" height="58" rx="12" class="blue"/><text x="600" y="278" text-anchor="middle" class="b">3. User Needs → Functional / Non-functional</text>
+<path d="M600 300 V321" class="line"/>
+<rect x="340" y="324" width="520" height="58" rx="12" class="amber"/><text x="600" y="360" text-anchor="middle" class="b">4. Priorities + Dependencies + Risk Review</text>
+<path d="M600 382 V403" class="line"/>
+<rect x="340" y="406" width="520" height="58" rx="12" class="box"/><text x="600" y="442" text-anchor="middle" class="b">5. Scope / Out-of-Scope / Assumptions</text>
+<path d="M600 464 V485" class="line"/>
+<rect x="340" y="488" width="520" height="58" rx="12" class="blue"/><text x="600" y="524" text-anchor="middle" class="b">6. Acceptance Criteria + Test Evidence</text>
+<path d="M600 546 V567" class="line"/>
+<rect x="340" y="570" width="520" height="58" rx="12" class="green"/><text x="600" y="606" text-anchor="middle" class="b">7. Proposal + Price + Schedule + Responsibilities</text>
+<path d="M600 628 V649" class="line"/>
+<rect x="340" y="652" width="520" height="58" rx="12" class="green"/><text x="600" y="688" text-anchor="middle" class="b">8. Review → Approval → Baseline → Delivery</text>
+<rect x="35" y="250" width="255" height="220" rx="14" class="amber"/><text x="162" y="290" text-anchor="middle" class="b">Change Control</text><text x="162" y="330" text-anchor="middle" class="s">New need / change</text><text x="162" y="365" text-anchor="middle" class="s">Impact on cost / time</text><text x="162" y="400" text-anchor="middle" class="s">Written approval</text><text x="162" y="435" text-anchor="middle" class="s">New version / baseline</text><path d="M340 435 H295" class="line"/>
+<rect x="910" y="250" width="255" height="220" rx="14" class="blue"/><text x="1037" y="290" text-anchor="middle" class="b">Traceability</text><text x="1037" y="330" text-anchor="middle" class="s">Need ID → Requirement ID</text><text x="1037" y="365" text-anchor="middle" class="s">→ Test ID → Evidence</text><text x="1037" y="400" text-anchor="middle" class="s">→ Acceptance record</text><text x="1037" y="435" text-anchor="middle" class="s">Owner + status + date</text><path d="M860 435 H905" class="line"/>
+<text x="600" y="780" text-anchor="middle" class="b">No written scope + no measurable acceptance = no reliable commitment</text>
+<text x="600" y="820" text-anchor="middle" class="s">Unknowns remain visible; assumptions are not customer-approved facts.</text>
+</svg>
