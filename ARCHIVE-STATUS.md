@@ -1344,3 +1344,14 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - README.md blob SHA: `21514142328a281bf93da913974c2622a22d8090`।
 - इस अंतिम verification record के बाद Archive Status और Recovery Log दोनों को पुनः fetch करके सभी छह फाइलों तथा 9/9 जाँचों की अंतिम पुष्टि की गई; दोनों metadata files के अंतिम blob SHA अंतिम fetch से लिए जाएँगे।
 - यह शैक्षिक सामग्री SRI के वास्तविक BIA, स्वीकृत RTO/RPO, backup/restore, DR site, failover या continuity readiness का प्रमाण नहीं है। कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+
+
+## भाग 220 — Enterprise GRC एवं Internal Controls — संरक्षण कार्य — 23 दिसंबर 2026
+
+- GitHub main पर नया हिंदी शैक्षिक लेख `parts/PART-220.md` और सुलभ SVG `assets/diagrams/part-220-enterprise-grc-internal-controls-audit-accountability.svg` जोड़े गए।
+- विषय: Governance बनाम Management, GRC, risk appetite/tolerance, risk register, IIA Three Lines Model, COSO के पाँच घटक, preventive/detective/corrective controls, SoD/maker-checker, policy-to-evidence, compliance obligations, audit lifecycle, evidence quality, findings/CAP, metrics, third-party/data/AI governance और ethics।
+- README में Part 220 link और Parts 1–220 का incomplete archive notice जोड़ा; SERIES-INDEX.csv में Part 220 की पंक्ति जोड़ी।
+- आधिकारिक संदर्भ: COSO Internal Control—Integrated Framework; IIA Three Lines Model; ISO 37301 और ISO 31000; GAO 2025 Green Book; NIST CSF 2.0 तथा SP 800-53 Rev. 5।
+- यह नया शैक्षिक लेख है, किसी पुराने भाग का शब्दशः पुनर्प्राप्त मूल पाठ नहीं। यह SRI के वास्तविक governance, controls, compliance, audit, certification या assurance का प्रमाण नहीं है।
+- कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+- अंतिम छह-फाइल re-fetch, 9-बिंदु सत्यापन और वास्तविक blob SHA अगले सत्यापन खंड में दर्ज किए जाएँगे।
