@@ -853,3 +853,14 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - Article blob SHA: `53df2581b09025ee0e0f2e781a50aef1d068f51e`; SVG blob SHA: `659c0438a64ac8b8307066560b2f615cdda8460b`।
 - सत्यापन के समय metadata blob SHA: SERIES-INDEX.csv `6064fae679d427f1d3ad34b9ff63bb7fa2116a76`; README.md `2c31f1ee2010fdc524c9141bef4ca9a0cebc61c6`।
 - अंतिम metadata पुनः-fetch और जाँचें अगली verification entry में दर्ज होंगी। कोई production deployment या बाहरी संचार नहीं किया गया।
+
+
+## भाग 197 — AI Agent Change Management, Version Control, Release Engineering एवं Safe Deployment Governance — 23 दिसंबर 2026
+
+- नया हिंदी शैक्षिक लेख `parts/PART-197.md` जोड़ा गया; इसमें change request, configuration baseline, component versioning, risk review, automated evaluation, build provenance, branch protection, canary/blue-green/shadow releases, rollback और monitoring शामिल हैं।
+- सुलभ SVG `assets/diagrams/part-197-ai-agent-change-management-safe-release.svg` जोड़ा गया और लेख में relative Markdown path से एम्बेड किया गया।
+- Part 197 को `SERIES-INDEX.csv` में जोड़ा और README में लिंक किया; incomplete archive notice Parts 1–197 तक अद्यतन किया।
+- लेख NIST SP 800-128, NIST SP 800-53 Rev. 5, GitHub protected branches, Google SRE release guidance और SLSA provenance के सार्वजनिक स्रोतों पर आधारित नया शैक्षिक लेख है; यह पुरानी बातचीत का recovered transcript नहीं है।
+- यह SRI में formal change approvals, branch protection, reproducible builds, signed provenance, canary deployment या tested rollback लागू होने का प्रमाण नहीं है।
+- कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+- अंतिम छह-फ़ाइल पुनः-fetch और नौ जाँचों के बाद वास्तविक blob SHA तथा सत्यापन परिणाम दर्ज किए जाएँगे।
