@@ -1101,3 +1101,14 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - Verification snapshot: SERIES-INDEX.csv `5410d9ad1f53b215a4e53d4f2168045e605ce1f4`; README.md `6fbc8a4f8b316afb39fdd963a1f38c1c0962ca4e`।
 - Archive Status और Recovery Log में यह अंतिम verification record जोड़ा गया; इनके अंतिम SHA सहित सभी छह फाइलें फिर से fetch कर अंतिम जाँच की जाएगी।
 - कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+
+
+## भाग 209 — संरक्षण कार्य — 23 दिसंबर 2026
+
+- Added `parts/PART-209.md` as a new Hindi educational composition covering data integration, ETL/ELT, batch and streaming, CDC, schemas, orchestration, idempotency, data quality, storage, RAG ingestion, synchronization, privacy, recovery and lineage.
+- Added accessible SVG `assets/diagrams/part-209-ai-agent-data-pipelines-etl-streaming.svg` with `role="img"`, title, description and `aria-labelledby`; embedded it using a repository-relative Markdown path.
+- Added Part 209 to `SERIES-INDEX.csv` and README; updated the incomplete archive notice to Parts 1–209.
+- References: official Google Cloud Dataflow, Apache Kafka, Debezium, Apache Airflow and Google Cloud Data Lineage documentation. This is a new educational composition, not a recovered verbatim transcript.
+- This does not prove SRI has functioning data pipelines, CDC, Kafka, Airflow, Dataflow, RAG ingestion, synchronization, production data governance or verified data quality.
+- No production deployment, Automission change, customer outreach, pricing or payment action was performed.
+- Final six-file GitHub re-fetch and nine-check verification, with actual blob SHAs, will be recorded after metadata updates.
