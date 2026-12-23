@@ -1021,3 +1021,14 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - सत्यापन snapshot: SERIES-INDEX.csv eaf1684a1d7f381beef6091fb0510f7ad3aa4ead; README.md 16635733328b30a09ecdc7d8fb4e0014407b1371।
 - इस entry के बाद दोनों archive metadata files फिर update किए गए; उनके अंतिम SHA अंतिम पुनः-fetch के बाद दर्ज होंगे।
 - कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+
+
+## भाग 205 — संरक्षण कार्य — 23 दिसंबर 2026
+
+- नया हिंदी शैक्षिक लेख parts/PART-205.md जोड़ा गया। विषय: B2B discovery, user/business/functional/non-functional requirements, requirement prioritization, scope/exclusions, acceptance criteria, traceability, risk/security review, proposal structure और change control।
+- सुलभ SVG assets/diagrams/part-205-b2b-discovery-requirements-scope-proposal.svg जोड़ा गया और लेख में relative Markdown path से एम्बेड किया गया।
+- भाग 205 को SERIES-INDEX.csv में जोड़ा, README में लिंक जोड़ा और incomplete archive notice को Parts 1–205 तक अद्यतन किया।
+- संदर्भ: GOV.UK user research और user needs guidance, GOV.UK user stories/acceptance criteria, तथा UK Government Functional Standard GovS 005 Digital। यह नया शैक्षिक लेख है, किसी पुराने संवाद का शब्दशः recovered transcript नहीं।
+- यह किसी वास्तविक SRI discovery, ग्राहक requirement, proposal, approval, contract, payment या income का प्रमाण नहीं है।
+- कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+- अंतिम छह-फ़ाइल GitHub पुनः-fetch और नौ जाँचों के बाद वास्तविक blob SHA अगली entry में दर्ज किए जाएँगे।
