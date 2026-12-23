@@ -1300,3 +1300,14 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - SERIES-INDEX.csv blob SHA: `758797575987facdf396a0bc0e4f2ec8365618c6`। README.md blob SHA: `f17adf22f8c54bdfe06bae4e57b3bb04d259ab41`।
 - इस अंतिम metadata record के बाद Archive Status और Recovery Log दोनों को पुनः fetch कर उनकी उपस्थिति तथा Part 217 entry जाँची जाएगी; अंतिम blob SHA उत्तर में दिए जाएँगे।
 - शैक्षिक सामग्री SRI के वास्तविक production release controls या deployment safety का प्रमाण नहीं है। कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+
+
+## भाग 218 — Software Product Operations — संरक्षण कार्य — 23 दिसंबर 2026
+
+- जोड़ा गया `parts/PART-218.md`: Product Operations, monitoring बनाम observability, OpenTelemetry signals, Golden Signals, SLI/SLO/SLA, error budget, alert design, incident response, on-call, blameless postmortem, reliability metrics, patch/vulnerability management, dependencies/SBOM, capacity, backup/restore, access, customer support lifecycle और AI Agent operations पर हिंदी शैक्षिक लेख।
+- जोड़ा गया सुलभ SVG `assets/diagrams/part-218-software-product-operations-observability-patch-management.svg`; इसमें `role="img"`, `aria-labelledby`, `<title id="title">` और `<desc id="desc">` हैं। लेख में repository-relative path एम्बेड है।
+- Part 218 को README और SERIES-INDEX.csv में जोड़ा; incomplete archive notice को Parts 1–218 किया।
+- संदर्भ: Google SRE monitoring और postmortem chapters, OpenTelemetry signals, Prometheus alerting, NIST SP 800-40 Rev. 4 तथा GitHub Dependabot security updates।
+- यह नया शैक्षिक लेख है, किसी पुराने भाग का शब्दशः पुनर्प्राप्त पाठ नहीं। यह SRI के वास्तविक observability, uptime, patch compliance, incident response, backup/restore, disaster recovery, customer support या operational readiness का प्रमाण नहीं है।
+- कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+- अंतिम छह-फाइल re-fetch और 9-बिंदु सत्यापन के वास्तविक blob SHA नीचे अंतिम सत्यापन रिकॉर्ड में जोड़े जाएँगे।
