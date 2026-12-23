@@ -717,3 +717,12 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - This does not establish actual test PASS, customer acceptance, delivery completion, independent QA certification or sale-readiness for any SRI product.
 - No production deployment, Automission change, customer outreach, pricing or payment action was performed.
 - Final six-file fetch and nine-check verification, with actual blob SHAs, will be recorded after metadata updates.
+
+
+## भाग 201 — अंतिम GitHub सत्यापन — 23 दिसंबर 2026
+
+- Re-fetched all six required files from GitHub `main`; all nine checks passed: article title, relative SVG path, SVG root, accessible title/description, index row, README link, incomplete archive notice, Archive Status entry and Recovery Log entry.
+- Article blob SHA: `ed435597825708523aefc9e2cdfebd36223163c1`; SVG blob SHA: `f6fd78568d6a36d2f55f8e7e5c7c97526f9bb144`.
+- Verification snapshot: SERIES-INDEX.csv `5923ea5f3ab8d1f27adf81f72cf8306f6bf377c3`; README.md `808a44d8f51dbb54d839c1a80a271e1aa7bef326`.
+- Archive Status and Recovery Log were updated after this check; their final blob SHAs will be recorded after the final re-fetch.
+- No production deployment, Automission change or external communication was performed.
