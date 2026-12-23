@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">AI Agent Benchmarking और Independent Verification</title>
+  <desc id="desc">आरेख में benchmark protocol और versioned dataset से समान परिस्थितियों में systems का परीक्षण, metrics और uncertainty का विश्लेषण, स्वतंत्र पुनःपरीक्षण तथा सीमाओं सहित रिपोर्टिंग का क्रम दिखाया गया है।</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f9fc}.head{font:700 30px sans-serif;fill:#14233b}.sub{font:16px sans-serif;fill:#43536b}
+      .box{fill:#fff;stroke:#71839c;stroke-width:2;rx:18}.blue{fill:#e8f1ff;stroke:#4778b8}.green{fill:#e8f6ef;stroke:#438b67}.amber{fill:#fff4df;stroke:#b88432}.purple{fill:#f1eaff;stroke:#8060ad}
+      .label{font:700 21px sans-serif;fill:#172b46}.small{font:16px sans-serif;fill:#34445b}.arrow{stroke:#52677f;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#52677f"/></marker>
+  </defs>
+  <rect class="bg" width="1200" height="760" rx="24"/>
+  <text class="head" x="600" y="55" text-anchor="middle">AI Agent Benchmarking एवं स्वतंत्र सत्यापन</text>
+  <text class="sub" x="600" y="85" text-anchor="middle">समान नियम • मापने योग्य परिणाम • पुनरुत्पादन योग्य प्रमाण</text>
+
+  <rect class="box blue" x="55" y="135" width="245" height="130"/>
+  <text class="label" x="177" y="175" text-anchor="middle">1. Protocol</text>
+  <text class="small" x="177" y="207" text-anchor="middle">उद्देश्य, tasks, rubric</text>
+  <text class="small" x="177" y="233" text-anchor="middle">version और acceptance</text>
+
+  <rect class="box blue" x="345" y="135" width="245" height="130"/>
+  <text class="label" x="467" y="175" text-anchor="middle">2. Dataset</text>
+  <text class="small" x="467" y="207" text-anchor="middle">provenance, split, hash</text>
+  <text class="small" x="467" y="233" text-anchor="middle">leakage नियंत्रण</text>
+
+  <rect class="box blue" x="635" y="135" width="245" height="130"/>
+  <text class="label" x="757" y="175" text-anchor="middle">3. समान परीक्षण</text>
+  <text class="small" x="757" y="207" text-anchor="middle">models, tools, limits</text>
+  <text class="small" x="757" y="233" text-anchor="middle">repetitions और logs</text>
+
+  <rect class="box green" x="925" y="135" width="220" height="130"/>
+  <text class="label" x="1035" y="175" text-anchor="middle">4. Metrics</text>
+  <text class="small" x="1035" y="207" text-anchor="middle">quality, latency, cost</text>
+  <text class="small" x="1035" y="233" text-anchor="middle">safety और uncertainty</text>
+
+  <path class="arrow" marker-end="url(#arrow)" d="M300 200 H338"/>
+  <path class="arrow" marker-end="url(#arrow)" d="M590 200 H628"/>
+  <path class="arrow" marker-end="url(#arrow)" d="M880 200 H918"/>
+
+  <rect class="box amber" x="180" y="360" width="330" height="145"/>
+  <text class="label" x="345" y="402" text-anchor="middle">5. Human Review</text>
+  <text class="small" x="345" y="434" text-anchor="middle">rubric, blind review</text>
+  <text class="small" x="345" y="460" text-anchor="middle">disagreement समाधान</text>
+  <text class="small" x="345" y="486" text-anchor="middle">automated judge की जाँच</text>
+
+  <rect class="box purple" x="690" y="360" width="330" height="145"/>
+  <text class="label" x="855" y="402" text-anchor="middle">6. Independent Check</text>
+  <text class="small" x="855" y="434" text-anchor="middle">protocol और raw evidence</text>
+  <text class="small" x="855" y="460" text-anchor="middle">sample rerun और audit</text>
+  <text class="small" x="855" y="486" text-anchor="middle">bias, exclusions, limits</text>
+
+  <path class="arrow" marker-end="url(#arrow)" d="M1035 265 V315 H345 V352"/>
+  <path class="arrow" marker-end="url(#arrow)" d="M510 432 H682"/>
+
+  <rect class="box green" x="345" y="585" width="510" height="115"/>
+  <text class="label" x="600" y="625" text-anchor="middle">7. Evidence-based Report</text>
+  <text class="small" x="600" y="657" text-anchor="middle">परिणाम + अनिश्चितता + विफलताएँ</text>
+  <text class="small" x="600" y="682" text-anchor="middle">सीमाएँ + पुनरुत्पादन + निर्णय संदर्भ</text>
+  <path class="arrow" marker-end="url(#arrow)" d="M855 505 V545 H600 V577"/>
+</svg>
