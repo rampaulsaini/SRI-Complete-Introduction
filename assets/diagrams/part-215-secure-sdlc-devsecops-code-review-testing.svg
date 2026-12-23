@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+  <title id="title">AI Agent सुरक्षित सॉफ्टवेयर विकास जीवनचक्र</title>
+  <desc id="desc">आवश्यकता और threat modeling से सुरक्षित coding, code review, CI security tests, release approval, deployment और monitoring तक SSDLC का चक्र। AI agent के tool permissions, prompt injection, data isolation और model supply chain हर चरण में जाँचे जाते हैं।</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#315b79"/></marker>
+    <style>
+      .bg{fill:#f5f8fb}.h{font:700 30px sans-serif;fill:#16324a}.sub{font:18px sans-serif;fill:#496273}
+      .n{fill:#fff;stroke:#46718d;stroke-width:2.5;rx:18}.t{font:700 19px sans-serif;fill:#173b55}.s{font:15px sans-serif;fill:#36566b}
+      .a{stroke:#315b79;stroke-width:3;fill:none;marker-end:url(#arrow)}.band{fill:#e4eef5;stroke:#7a9bb1;stroke-width:2;rx:18}
+      .bt{font:700 19px sans-serif;fill:#244d68}.bs{font:16px sans-serif;fill:#3f6178}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="780" rx="24"/>
+  <text class="h" x="600" y="50" text-anchor="middle">Secure Software Development Lifecycle</text>
+  <text class="sub" x="600" y="80" text-anchor="middle">सुरक्षा हर चरण में — केवल release के समय नहीं</text>
+  <rect class="n" x="55" y="135" width="235" height="108"/>
+  <text class="t" x="172" y="174" text-anchor="middle">1. योजना व आवश्यकता</text><text class="s" x="172" y="204" text-anchor="middle">Scope · Security criteria</text>
+  <rect class="n" x="345" y="135" width="235" height="108"/>
+  <text class="t" x="462" y="174" text-anchor="middle">2. Architecture</text><text class="s" x="462" y="204" text-anchor="middle">Threat model · Trust boundary</text>
+  <rect class="n" x="635" y="135" width="235" height="108"/>
+  <text class="t" x="752" y="174" text-anchor="middle">3. Secure coding</text><text class="s" x="752" y="204" text-anchor="middle">Least privilege · Secrets</text>
+  <rect class="n" x="925" y="135" width="220" height="108"/>
+  <text class="t" x="1035" y="174" text-anchor="middle">4. Code review</text><text class="s" x="1035" y="204" text-anchor="middle">Peer · Security review</text>
+  <path class="a" d="M290 189 H337"/><path class="a" d="M580 189 H627"/><path class="a" d="M870 189 H917"/>
+  <rect class="n" x="925" y="350" width="220" height="108"/>
+  <text class="t" x="1035" y="389" text-anchor="middle">5. CI security tests</text><text class="s" x="1035" y="419" text-anchor="middle">SAST · SCA · DAST</text>
+  <rect class="n" x="635" y="350" width="235" height="108"/>
+  <text class="t" x="752" y="389" text-anchor="middle">6. Release gate</text><text class="s" x="752" y="419" text-anchor="middle">Approval · Risk exception</text>
+  <rect class="n" x="345" y="350" width="235" height="108"/>
+  <text class="t" x="462" y="389" text-anchor="middle">7. Deploy / rollback</text><text class="s" x="462" y="419" text-anchor="middle">Canary · Provenance</text>
+  <rect class="n" x="55" y="350" width="235" height="108"/>
+  <text class="t" x="172" y="389" text-anchor="middle">8. Operate व सुधार</text><text class="s" x="172" y="419" text-anchor="middle">Monitor · Patch · Respond</text>
+  <path class="a" d="M1035 243 V342"/><path class="a" d="M925 404 H878"/><path class="a" d="M635 404 H588"/><path class="a" d="M345 404 H298"/>
+  <path class="a" d="M172 350 V292 H172 V251"/>
+  <rect class="band" x="90" y="535" width="1020" height="180"/>
+  <text class="bt" x="600" y="574" text-anchor="middle">AI Agent सुरक्षा की सतत जाँच</text>
+  <text class="bs" x="315" y="615" text-anchor="middle">Prompt injection · RAG provenance</text>
+  <text class="bs" x="315" y="645" text-anchor="middle">Tenant isolation · Data leakage</text>
+  <path d="M600 590 V685" stroke="#9bb4c5" stroke-width="2"/>
+  <text class="bs" x="850" y="615" text-anchor="middle">Tool authorization · Least privilege</text>
+  <text class="bs" x="850" y="645" text-anchor="middle">Model supply chain · Human approval</text>
+  <text class="bs" x="600" y="687" text-anchor="middle">हर चरण: evidence · owner · test · review · residual risk</text>
+</svg>
