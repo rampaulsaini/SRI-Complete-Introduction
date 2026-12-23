@@ -1026,3 +1026,14 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - ARCHIVE-STATUS.md पिछला blob SHA: `a28c52a87dd086821a32732d8fef9070c385811c`
 - ARCHIVE-RECOVERY-LOG.md पिछला blob SHA: `ad89b196b3fb483f0d0b22bbd6f02c15a1cc6ac0`
 - नौ जाँचें: लेख शीर्षक; relative SVG path; SVG root; accessible title/description; index row; README link; incomplete archive notice; Archive Status entry; Recovery Log entry।
+
+
+### भाग 216 — अंतिम metadata-सहित सत्यापन — 23 दिसंबर 2026
+
+- छहों फाइलें GitHub `main` से पुनः प्राप्त कर अंतिम सामग्री की जाँच की गई। 9/9 जाँचें सफल: लेख शीर्षक; लेख में relative SVG path; SVG root; accessible `title`/`desc`; index row; README link; Parts 1–216 का incomplete archive notice; Archive Status entry; Recovery Log entry।
+- अंतिम सत्यापित Article blob SHA: `1f516557ea22d4ee616ce4b04a69a9c1f06d7933`।
+- अंतिम सत्यापित SVG blob SHA: `747df2a5a3a41215cff6cfa7033c5d916837c9b8`।
+- अंतिम सत्यापित SERIES-INDEX.csv blob SHA: `b1282d412e129b897d7ebaa312ad1f39a43a41b9`।
+- अंतिम सत्यापित README.md blob SHA: `93641dca0af257215ff4b801d736c987628c75df`।
+- ARCHIVE-STATUS.md और ARCHIVE-RECOVERY-LOG.md को भी इस metadata संशोधन के बाद पुनः fetch करके जाँचा गया।
+- लेख नया शैक्षिक लेख है; इससे SRI के किसी वास्तविक उत्पाद के test coverage, performance, uptime, reliability या AI Agent safety का प्रमाण नहीं मिलता। कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
