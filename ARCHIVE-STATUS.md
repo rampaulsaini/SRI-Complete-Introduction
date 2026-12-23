@@ -708,3 +708,19 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - भाग 189 लेख blob SHA: `d650ccf9070001002ee4b68960a50cea864a6efa`; SVG blob SHA: `5b134547f8ba169536d18537ff1446448dfba590`।
 - प्रारंभिक metadata snapshot: SERIES-INDEX.csv `3e5f2a837d49bd513f208311b1930ccf2d864f12`; README.md `7f5995cfe55e18888508f8750ab6aa8e18035511`।
 - अंतिम सत्यापन तिथि: 23 दिसंबर 2026।
+
+
+## भाग 190 — AI Agent Ethics, Fairness, Transparency, Human Rights एवं Responsible Autonomous Decision-Making
+
+| फ़ाइल | प्रारंभिक संरक्षण |
+|---|---|
+| parts/PART-190.md | प्रारंभिक GitHub blob SHA: `7c9878a138efc94baf3774b041173723bd6342c5` |
+| assets/diagrams/part-190-ai-agent-ethics-human-rights.svg | प्रारंभिक GitHub blob SHA: `bbce476c58cd0763d3c2dffb6521cb543052cc4c` |
+
+- लेख AI ethics, fairness, bias, transparency, human autonomy, oversight, privacy, accessibility, impact assessment, remedy और environmental sustainability समझाता है।
+- आधिकारिक UNESCO और OECD स्रोतों के लिंक लेख में दिए गए हैं।
+- SVG में accessible title/description हैं और लेख में repository-relative Markdown image path से एम्बेड है।
+- यह नया शैक्षिक लेख है; SRI के किसी उत्पाद में bias-free परिणाम, human-rights compliance, certification या स्वतंत्र ethics audit का प्रमाण नहीं।
+- भाग 1–190 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
+- कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+- अंतिम छह-फ़ाइल पुनः-fetch और नौ जाँचों के बाद सत्यापन दर्ज किया जाएगा।
