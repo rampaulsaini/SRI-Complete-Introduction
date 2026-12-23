@@ -658,8 +658,8 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 
 | फ़ाइल | प्रारंभिक संरक्षण |
 |---|---|
-| parts/PART-187.md | नया शैक्षिक लेख; अंतिम GitHub blob SHA अंतिम सत्यापन के बाद दर्ज होगा |
-| assets/diagrams/part-187-ai-agent-testing-simulation-quality-assurance.svg | नया accessible SVG चित्र; अंतिम GitHub blob SHA अंतिम सत्यापन के बाद दर्ज होगा |
+| parts/PART-187.md | अंतिम GitHub blob SHA: `446b71b80b7a553c9717c7aea97d193633b53a57` |
+| assets/diagrams/part-187-ai-agent-testing-simulation-quality-assurance.svg | अंतिम GitHub blob SHA: `9cf11aa2f167f466333bc44461bcd3b177543b72` |
 
 - लेख unit/component/integration/end-to-end tests, regression, test datasets, simulation, evaluation metrics, human review, security testing, RAG/memory evaluation, release gates और continuous QA समझाता है।
 - SVG में accessible title/description हैं और लेख में repository-relative Markdown path से एम्बेड है।
@@ -667,3 +667,8 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - भाग 1–187 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
 - कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
 - प्रारंभिक लेख और SVG commit हो चुके हैं; अंतिम छह-फ़ाइल पुनः-fetch और नौ जाँचें अभी शेष हैं।
+
+
+- अंतिम metadata snapshot: SERIES-INDEX.csv `652c4c8e05fdab5fb7380e30272ac4d62c1038db`; README.md `7d85f70070b9283d1af778555d2934437b2963aa`.
+- अंतिम छह-फ़ाइल GitHub पुनः-fetch से नौ जाँचें सफल: लेख शीर्षक, relative SVG path, SVG root, accessible title/description, index row, README link, incomplete-archive notice, Archive Status entry और Recovery Log entry।
+- अंतिम सत्यापन तिथि: 23 दिसंबर 2026।
