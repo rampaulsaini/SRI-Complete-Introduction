@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">AI Agent Testing, Simulation, Evaluation और Continuous QA</title>
+  <desc id="desc">आरेख में test data और scenarios से unit, integration तथा end-to-end परीक्षण, simulation और evaluation, release gate, फिर monitoring तथा feedback से regression suite सुधारने का चक्र दिखाया गया है।</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f9fc}.head{font:700 30px sans-serif;fill:#14233b}.sub{font:16px sans-serif;fill:#43536b}
+      .box{fill:#fff;stroke:#71839c;stroke-width:2;rx:18}.blue{fill:#e8f1ff;stroke:#4778b8}.green{fill:#e8f6ef;stroke:#438b67}.amber{fill:#fff4df;stroke:#b88432}.purple{fill:#f1eaff;stroke:#8060ad}
+      .label{font:700 19px sans-serif;fill:#172b45}.body{font:15px sans-serif;fill:#34465f}.arrow{stroke:#506782;stroke-width:3;fill:none;marker-end:url(#arr)}
+      .foot{font:14px sans-serif;fill:#526176}
+    </style>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6 Z" fill="#506782"/></marker>
+  </defs>
+  <rect class="bg" width="1200" height="760" rx="24"/>
+  <text class="head" x="600" y="54" text-anchor="middle">AI Agent Testing &amp; Continuous Quality Assurance</text>
+  <text class="sub" x="600" y="82" text-anchor="middle">Test design → controlled execution → evaluation → release decision → feedback</text>
+
+  <rect class="box blue" x="55" y="135" width="320" height="165"/>
+  <text class="label" x="215" y="172" text-anchor="middle">1. Test Design</text>
+  <text class="body" x="85" y="210">• Test cases और datasets</text>
+  <text class="body" x="85" y="238">• Edge / adversarial scenarios</text>
+  <text class="body" x="85" y="266">• Expected result और rubric</text>
+
+  <rect class="box purple" x="440" y="135" width="320" height="165"/>
+  <text class="label" x="600" y="172" text-anchor="middle">2. Test Execution</text>
+  <text class="body" x="470" y="210">• Unit / component tests</text>
+  <text class="body" x="470" y="238">• Integration / end-to-end</text>
+  <text class="body" x="470" y="266">• Tool और workflow simulation</text>
+
+  <rect class="box amber" x="825" y="135" width="320" height="165"/>
+  <text class="label" x="985" y="172" text-anchor="middle">3. Evaluation</text>
+  <text class="body" x="855" y="210">• Correctness / task success</text>
+  <text class="body" x="855" y="238">• Safety / robustness</text>
+  <text class="body" x="855" y="266">• Latency / cost / variance</text>
+
+  <path class="arrow" d="M375 218 H430"/>
+  <path class="arrow" d="M760 218 H815"/>
+
+  <rect class="box green" x="825" y="385" width="320" height="165"/>
+  <text class="label" x="985" y="422" text-anchor="middle">4. Release Gate</text>
+  <text class="body" x="855" y="460">• Critical tests must pass</text>
+  <text class="body" x="855" y="488">• Known risks and rollback</text>
+  <text class="body" x="855" y="516">• Approve / hold / reject</text>
+  <path class="arrow" d="M985 300 V375"/>
+
+  <rect class="box blue" x="440" y="385" width="320" height="165"/>
+  <text class="label" x="600" y="422" text-anchor="middle">5. Monitor &amp; Learn</text>
+  <text class="body" x="470" y="460">• Production feedback (redacted)</text>
+  <text class="body" x="470" y="488">• Drift / incident signals</text>
+  <text class="body" x="470" y="516">• New regression cases</text>
+  <path class="arrow" d="M825 468 H770"/>
+
+  <rect class="box" x="55" y="385" width="320" height="165"/>
+  <text class="label" x="215" y="422" text-anchor="middle">6. Evidence &amp; Governance</text>
+  <text class="body" x="85" y="460">• Versioned test reports</text>
+  <text class="body" x="85" y="488">• Dataset / model provenance</text>
+  <text class="body" x="85" y="516">• Limits, failures, reviewer notes</text>
+  <path class="arrow" d="M440 468 H385"/>
+
+  <path class="arrow" d="M215 385 V330 H600 V310"/>
+  <text class="foot" x="600" y="625" text-anchor="middle">Feedback और failures अगली test-suite revision का आधार बनते हैं।</text>
+  <rect class="box" x="190" y="650" width="820" height="60"/>
+  <text class="body" x="600" y="687" text-anchor="middle">Continuous QA = repeatable tests + meaningful metrics + human review + traceable evidence</text>
+  <text class="foot" x="600" y="740" text-anchor="middle">चित्र शैक्षिक रूपरेखा है; यह SRI के किसी उत्पाद का वास्तविक test result नहीं।</text>
+</svg>
