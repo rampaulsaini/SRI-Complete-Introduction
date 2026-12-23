@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">AI Agent Governance, Risk Management, Compliance और Accountability</title>
+<desc id="desc">AI agent governance का चक्र: उद्देश्य और नीति, जोखिम पहचान, भूमिका एवं अधिकार, तकनीकी नियंत्रण, निगरानी और audit, incident response तथा निरंतर सुधार।</desc>
+<defs><style>
+.bg{fill:#f6f8fc}.h{font:700 30px sans-serif;fill:#172b45}.sub{font:16px sans-serif;fill:#465970}
+.n{fill:#fff;stroke:#60758f;stroke-width:2;rx:18}.b{fill:#e8f1ff;stroke:#4778b8}.g{fill:#e9f6ef;stroke:#478b68}.a{fill:#fff3df;stroke:#b47c2d}.p{fill:#f1eaff;stroke:#8260ae}
+.t{font:700 21px sans-serif;fill:#172b45}.s{font:16px sans-serif;fill:#34475e}.ar{stroke:#52677f;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+</style><marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#52677f"/></marker></defs>
+<rect class="bg" width="1200" height="760" rx="24"/>
+<text class="h" x="600" y="52" text-anchor="middle">AI Agent Governance एवं Accountability</text>
+<text class="sub" x="600" y="82" text-anchor="middle">नीति → जोखिम → नियंत्रण → प्रमाण → जवाबदेही → सुधार</text>
+<rect class="n b" x="55" y="135" width="245" height="130"/>
+<text class="t" x="177" y="175" text-anchor="middle">1. उद्देश्य और नीति</text><text class="s" x="177" y="208" text-anchor="middle">उपयोग-सीमा, निषेध</text><text class="s" x="177" y="234" text-anchor="middle">और स्वीकार्य परिणाम</text>
+<rect class="n a" x="345" y="135" width="245" height="130"/>
+<text class="t" x="467" y="175" text-anchor="middle">2. Risk Assessment</text><text class="s" x="467" y="208" text-anchor="middle">खतरा, संभावना, प्रभाव</text><text class="s" x="467" y="234" text-anchor="middle">और residual risk</text>
+<rect class="n p" x="635" y="135" width="245" height="130"/>
+<text class="t" x="757" y="175" text-anchor="middle">3. Roles &amp; Rights</text><text class="s" x="757" y="208" text-anchor="middle">owner, reviewer, approver</text><text class="s" x="757" y="234" text-anchor="middle">least privilege</text>
+<rect class="n g" x="925" y="135" width="220" height="130"/>
+<text class="t" x="1035" y="175" text-anchor="middle">4. Controls</text><text class="s" x="1035" y="208" text-anchor="middle">tool limits, approvals</text><text class="s" x="1035" y="234" text-anchor="middle">security, privacy</text>
+<path class="ar" marker-end="url(#m)" d="M300 200H338"/><path class="ar" marker-end="url(#m)" d="M590 200H628"/><path class="ar" marker-end="url(#m)" d="M880 200H918"/>
+<rect class="n b" x="180" y="365" width="330" height="140"/>
+<text class="t" x="345" y="405" text-anchor="middle">5. Monitoring &amp; Audit</text><text class="s" x="345" y="438" text-anchor="middle">logs, approvals, evidence</text><text class="s" x="345" y="466" text-anchor="middle">control testing और review</text>
+<rect class="n a" x="690" y="365" width="330" height="140"/>
+<text class="t" x="855" y="405" text-anchor="middle">6. Incident Response</text><text class="s" x="855" y="438" text-anchor="middle">contain, investigate, notify</text><text class="s" x="855" y="466" text-anchor="middle">recover और सुधार</text>
+<path class="ar" marker-end="url(#m)" d="M1035 265V315H345V357"/><path class="ar" marker-end="url(#m)" d="M510 435H682"/>
+<rect class="n g" x="345" y="590" width="510" height="110"/>
+<text class="t" x="600" y="630" text-anchor="middle">7. Accountability &amp; Improvement</text><text class="s" x="600" y="663" text-anchor="middle">जिम्मेदारी, lessons learned, पुनर्मूल्यांकन</text><text class="s" x="600" y="687" text-anchor="middle">प्रमाण के आधार पर निरंतर सुधार</text>
+<path class="ar" marker-end="url(#m)" d="M855 505V550H600V582"/>
+</svg>
