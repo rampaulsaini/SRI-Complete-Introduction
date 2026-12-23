@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+  <title id="title">Business Continuity और Disaster Recovery का चक्र</title>
+  <desc id="desc">जोखिम और Business Impact Analysis से आवश्यक कार्य और RTO/RPO तय होते हैं। Backup, वैकल्पिक संसाधन और recovery योजना व्यवधान के दौरान सेवाएँ जारी रखते हैं। Restore और failover के बाद सत्यापन, संचार, अभ्यास और सुधार होते हैं।</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f8fb}.panel{fill:#fff;stroke:#344a61;stroke-width:2}.blue{fill:#e8f1fb;stroke:#28639a;stroke-width:2}.green{fill:#e8f5ee;stroke:#347653;stroke-width:2}.gold{fill:#fff3d8;stroke:#9b6b13;stroke-width:2}.ink{fill:#17283b;font:700 22px sans-serif}.sub{fill:#344b62;font:17px sans-serif}.small{fill:#344b62;font:15px sans-serif}.arrow{fill:none;stroke:#50677f;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.head{fill:#17283b;font:700 30px sans-serif}
+    </style>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3 z" fill="#50677f"/></marker>
+  </defs>
+  <rect class="bg" width="1200" height="780" rx="22"/>
+  <text class="head" x="600" y="52" text-anchor="middle">Continuity: Prepare → Continue → Recover → Learn</text>
+  <rect class="panel" x="55" y="88" width="1090" height="96" rx="16"/>
+  <text class="ink" x="600" y="128" text-anchor="middle">Governance और Risk Assessment</text>
+  <text class="sub" x="600" y="158" text-anchor="middle">Threats · Vulnerabilities · Owners · Risk treatment</text>
+  <path class="arrow" marker-end="url(#arr)" d="M600 184 V215"/>
+  <rect class="blue" x="70" y="220" width="315" height="125" rx="14"/>
+  <text class="ink" x="227" y="262" text-anchor="middle">Business Impact Analysis</text>
+  <text class="sub" x="227" y="296" text-anchor="middle">Critical functions · Dependencies</text>
+  <text class="small" x="227" y="324" text-anchor="middle">Impact · Priority · Minimum resources</text>
+  <rect class="blue" x="442" y="220" width="315" height="125" rx="14"/>
+  <text class="ink" x="599" y="262" text-anchor="middle">Recovery Objectives</text>
+  <text class="sub" x="599" y="296" text-anchor="middle">MTD · RTO · RPO · WRT</text>
+  <text class="small" x="599" y="324" text-anchor="middle">Approved targets, tested in exercises</text>
+  <rect class="gold" x="814" y="220" width="315" height="125" rx="14"/>
+  <text class="ink" x="971" y="262" text-anchor="middle">Prepared Capabilities</text>
+  <text class="sub" x="971" y="296" text-anchor="middle">Backups · Alternate site · Suppliers</text>
+  <text class="small" x="971" y="324" text-anchor="middle">People · Communications · Runbooks</text>
+  <path class="arrow" marker-end="url(#arr)" d="M385 282 H434"/>
+  <path class="arrow" marker-end="url(#arr)" d="M757 282 H806"/>
+  <path class="arrow" marker-end="url(#arr)" d="M971 345 V382 H600 V407"/>
+  <rect class="gold" x="70" y="412" width="315" height="135" rx="14"/>
+  <text class="ink" x="227" y="455" text-anchor="middle">Disruption</text>
+  <text class="sub" x="227" y="489" text-anchor="middle">Detect · Declare · Prioritize</text>
+  <text class="small" x="227" y="519" text-anchor="middle">Safety and essential functions first</text>
+  <rect class="green" x="442" y="412" width="315" height="135" rx="14"/>
+  <text class="ink" x="599" y="455" text-anchor="middle">Continue & Recover</text>
+  <text class="sub" x="599" y="489" text-anchor="middle">Workaround · Restore · Failover</text>
+  <text class="small" x="599" y="519" text-anchor="middle">Clean environment · Data reconciliation</text>
+  <rect class="green" x="814" y="412" width="315" height="135" rx="14"/>
+  <text class="ink" x="971" y="455" text-anchor="middle">Verify & Reconstitute</text>
+  <text class="sub" x="971" y="489" text-anchor="middle">Service tests · Failback · Normal work</text>
+  <text class="small" x="971" y="519" text-anchor="middle">Customer and stakeholder updates</text>
+  <path class="arrow" marker-end="url(#arr)" d="M385 479 H434"/>
+  <path class="arrow" marker-end="url(#arr)" d="M757 479 H806"/>
+  <path class="arrow" marker-end="url(#arr)" d="M971 547 V590 H227 V557"/>
+  <rect class="panel" x="70" y="610" width="1060" height="115" rx="14"/>
+  <text class="ink" x="600" y="650" text-anchor="middle">Exercise, Evidence और Continuous Improvement</text>
+  <text class="sub" x="600" y="683" text-anchor="middle">Restore drills · Tabletop · RTO/RPO results · Action owners</text>
+  <text class="small" x="600" y="708" text-anchor="middle">Plan written ≠ capability tested</text>
+</svg>
