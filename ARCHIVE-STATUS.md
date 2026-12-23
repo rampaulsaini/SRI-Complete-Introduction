@@ -1221,3 +1221,14 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - Verification snapshot: SERIES-INDEX.csv `3c586660b826123f2d36dfeed64fed8d452b731a`; README.md `309ab6a6ead63e69a6fa367a0fba287037c72c7d`।
 - इस verification record के बाद Archive Status और Recovery Log में अंतिम विवरण जोड़ा गया; अंतिम metadata SHA सहित छहों फाइलें पुनः प्राप्त कर नौों जाँचें एक बार फिर की जाएँगी।
 - कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+
+
+## भाग 215 — संरक्षण कार्य — 23 दिसंबर 2026
+
+- Added `parts/PART-215.md` as a new Hindi educational composition covering SSDLC, NIST SSDF, governance, security requirements, threat modeling, secure coding, peer review, DevSecOps pipeline gates, SAST/DAST/SCA, supply-chain controls, AI Agent security testing, release governance and vulnerability response.
+- Added accessible SVG `assets/diagrams/part-215-secure-sdlc-devsecops-code-review-testing.svg` with `role="img"`, `<title>`, `<desc>` and `aria-labelledby`; embedded it using a repository-relative Markdown path.
+- Added Part 215 to `SERIES-INDEX.csv` and README; updated the incomplete archive notice to Parts 1–215.
+- References: NIST SP 800-218 SSDF v1.1 and NIST SSDF project/SP 800-218A, OWASP SAMM, OWASP ASVS 5.0.0, OWASP Top 10 for LLM Applications, and NIST AI 600-1. This is a new educational composition, not a recovered verbatim transcript.
+- This does not prove SRI has implemented SSDLC, DevSecOps, security gates, SAST/SCA/DAST, code review policy, AI red-team tests, signed builds, or vulnerability disclosure operations.
+- No production deployment, Automission change, customer outreach, pricing or payment action was performed.
+- Final six-file GitHub re-fetch and nine-check verification, with actual blob SHAs, will be recorded after metadata updates.
