@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">AI Agent Cost Engineering, FinOps और Sustainable Operations</title>
+<desc id="desc">AI workloads के उपयोग और लागत डेटा से allocation, unit economics, budget guardrails, optimization, quality और sustainability मापकर निरंतर सुधार करने का चक्र।</desc>
+<defs><style>text{font-family:Arial,sans-serif;fill:#172033}.h{font-size:30px;font-weight:700}.b{font-size:21px;font-weight:700}.s{font-size:17px}.box{fill:#f1f5fb;stroke:#40536c;stroke-width:2}.blue{fill:#e8f1ff;stroke:#315f9b;stroke-width:2}.green{fill:#e8f5ec;stroke:#28734a;stroke-width:2}.amber{fill:#fff3dc;stroke:#a36b13;stroke-width:2}.line{stroke:#40536c;stroke-width:3;fill:none;marker-end:url(#arr)}</style><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#40536c"/></marker></defs>
+<rect width="1200" height="820" fill="#fff"/>
+<text x="600" y="48" text-anchor="middle" class="h">AI Agent Cost Engineering &amp; Sustainable FinOps</text>
+<rect x="360" y="78" width="480" height="82" rx="14" class="blue"/><text x="600" y="110" text-anchor="middle" class="b">1. Usage &amp; Cost Data</text><text x="600" y="137" text-anchor="middle" class="s">Tokens • GPU/CPU • storage • network • human effort</text>
+<path d="M600 160 V190" class="line"/>
+<rect x="360" y="193" width="480" height="82" rx="14" class="box"/><text x="600" y="225" text-anchor="middle" class="b">2. Allocation &amp; Visibility</text><text x="600" y="252" text-anchor="middle" class="s">Product • workload • environment • owner • invoice</text>
+<path d="M600 275 V305" class="line"/>
+<rect x="360" y="308" width="480" height="82" rx="14" class="amber"/><text x="600" y="340" text-anchor="middle" class="b">3. Unit Economics &amp; Budget</text><text x="600" y="367" text-anchor="middle" class="s">Cost per request • accepted outcome • forecast • limits</text>
+<path d="M600 390 V420" class="line"/>
+<rect x="360" y="423" width="480" height="82" rx="14" class="blue"/><text x="600" y="455" text-anchor="middle" class="b">4. Optimize Resources</text><text x="600" y="482" text-anchor="middle" class="s">Model routing • prompt • cache • right-size • batch</text>
+<path d="M600 505 V535" class="line"/>
+<rect x="360" y="538" width="480" height="82" rx="14" class="green"/><text x="600" y="570" text-anchor="middle" class="b">5. Quality, Safety &amp; Reliability Gates</text><text x="600" y="597" text-anchor="middle" class="s">Accepted results • privacy • security • availability</text>
+<path d="M600 620 V650" class="line"/>
+<rect x="360" y="653" width="480" height="82" rx="14" class="green"/><text x="600" y="685" text-anchor="middle" class="b">6. Sustainability &amp; Re-measure</text><text x="600" y="712" text-anchor="middle" class="s">Energy • emissions estimates • efficiency • trade-offs</text>
+<path d="M840 694 H1010 V119 H850" class="line"/>
+<text x="1020" y="405" transform="rotate(90 1020 405)" text-anchor="middle" class="s">मापें • तुलना करें • सुधारें</text>
+<rect x="75" y="325" width="220" height="170" rx="14" class="amber"/><text x="185" y="360" text-anchor="middle" class="b">Guardrails</text><text x="185" y="395" text-anchor="middle" class="s">Budget alerts</text><text x="185" y="423" text-anchor="middle" class="s">Hard limits</text><text x="185" y="451" text-anchor="middle" class="s">Human approval</text><path d="M295 410 H355" class="line"/>
+<text x="600" y="785" text-anchor="middle" class="s">लक्ष्य: उचित लागत पर सुरक्षित, विश्वसनीय और उपयोगी परिणाम</text>
+</svg>
