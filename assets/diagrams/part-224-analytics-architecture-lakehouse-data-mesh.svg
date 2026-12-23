@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 920" role="img" aria-labelledby="title desc">
+<title id="title">Analytical Data Architecture: स्रोत से निर्णय तक</title>
+<desc id="desc">आरेख में operational स्रोतों से ingestion और transformation, फिर warehouse, data lake या lakehouse जैसे storage विकल्प, data products और BI या AI उपयोगकर्ताओं तक प्रवाह दिखाया गया है। पूरे ढाँचे पर governance, security, quality, catalog, lineage और observability की साझा परत लागू है।</desc>
+<defs>
+<style>
+.bg{fill:#f7f8fb}.box{stroke:#334155;stroke-width:2}.source{fill:#dbeafe}.pipe{fill:#fef3c7}.store{fill:#dcfce7}.product{fill:#ede9fe}.consumer{fill:#cffafe}.gov{fill:#e2e8f0}.ink{font: bold 24px Arial,sans-serif;fill:#172033}.sub{font:18px Arial,sans-serif;fill:#334155}.small{font:15px Arial,sans-serif;fill:#475569}.arrow{stroke:#475569;stroke-width:3;fill:none}.dash{stroke-dasharray:9 7}
+</style>
+<marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3 z" fill="#475569"/></marker>
+</defs>
+<rect class="bg" width="1200" height="920" rx="24"/>
+<text class="ink" x="600" y="55" text-anchor="middle">विश्लेषणात्मक डेटा प्लेटफ़ॉर्म</text>
+<text class="sub" x="600" y="88" text-anchor="middle">Operational data → trusted analytical data → informed decisions</text>
+<rect class="box source" x="45" y="145" width="235" height="155" rx="16"/>
+<text class="ink" x="162" y="185" text-anchor="middle">1. स्रोत</text>
+<text class="sub" x="162" y="220" text-anchor="middle">ERP · CRM · Finance</text>
+<text class="sub" x="162" y="249" text-anchor="middle">Apps · Events · Files</text>
+<text class="small" x="162" y="278" text-anchor="middle">Operational systems</text>
+<path class="arrow" d="M280 220 H345" marker-end="url(#arr)"/>
+<rect class="box pipe" x="355" y="145" width="235" height="155" rx="16"/>
+<text class="ink" x="472" y="185" text-anchor="middle">2. Ingestion</text>
+<text class="sub" x="472" y="220" text-anchor="middle">Batch · CDC · Events</text>
+<text class="sub" x="472" y="249" text-anchor="middle">ETL / ELT</text>
+<text class="small" x="472" y="278" text-anchor="middle">Validate · Transform</text>
+<path class="arrow" d="M590 220 H655" marker-end="url(#arr)"/>
+<rect class="box store" x="665" y="125" width="490" height="205" rx="16"/>
+<text class="ink" x="910" y="164" text-anchor="middle">3. Analytical storage choices</text>
+<rect class="box" x="690" y="190" width="130" height="100" rx="12" fill="#fff"/>
+<text class="sub" x="755" y="230" text-anchor="middle">Warehouse</text><text class="small" x="755" y="260" text-anchor="middle">Curated BI</text>
+<rect class="box" x="840" y="190" width="130" height="100" rx="12" fill="#fff"/>
+<text class="sub" x="905" y="230" text-anchor="middle">Data Lake</text><text class="small" x="905" y="260" text-anchor="middle">Raw + diverse</text>
+<rect class="box" x="990" y="190" width="140" height="100" rx="12" fill="#fff"/>
+<text class="sub" x="1060" y="230" text-anchor="middle">Lakehouse</text><text class="small" x="1060" y="260" text-anchor="middle">Combined pattern</text>
+<path class="arrow" d="M910 330 V390" marker-end="url(#arr)"/>
+<rect class="box product" x="355" y="400" width="800" height="145" rx="16"/>
+<text class="ink" x="755" y="440" text-anchor="middle">4. Curated datasets / Data Products</text>
+<text class="sub" x="755" y="478" text-anchor="middle">Bronze → Silver → Gold (one optional pattern)</text>
+<text class="small" x="755" y="514" text-anchor="middle">Owner · Meaning · Quality · Freshness · Lineage · Access</text>
+<path class="arrow" d="M755 545 V600" marker-end="url(#arr)"/>
+<rect class="box consumer" x="355" y="610" width="800" height="120" rx="16"/>
+<text class="ink" x="755" y="650" text-anchor="middle">5. उपयोग और निर्णय</text>
+<text class="sub" x="755" y="687" text-anchor="middle">BI Reports · Dashboards · Analytics · Data Science · AI</text>
+<rect class="box gov" x="45" y="390" width="250" height="340" rx="16"/>
+<text class="ink" x="170" y="435" text-anchor="middle">साझा नियंत्रण</text>
+<text class="sub" x="170" y="485" text-anchor="middle">Governance</text>
+<text class="sub" x="170" y="530" text-anchor="middle">Security & Privacy</text>
+<text class="sub" x="170" y="575" text-anchor="middle">Quality & Catalog</text>
+<text class="sub" x="170" y="620" text-anchor="middle">Lineage & Audit</text>
+<text class="sub" x="170" y="665" text-anchor="middle">Observability & Cost</text>
+<path class="arrow dash" d="M295 560 H330 V470 H355" marker-end="url(#arr)"/>
+<path class="arrow dash" d="M295 560 H325 V670 H355" marker-end="url(#arr)"/>
+<rect class="box" x="45" y="790" width="1110" height="75" rx="14" fill="#fff"/>
+<text class="sub" x="600" y="822" text-anchor="middle">Architecture का चुनाव workload, skills, security, reliability और कुल लागत के प्रमाण पर करें।</text>
+<text class="small" x="600" y="849" text-anchor="middle">यह अवधारणात्मक चित्र है; किसी SRI system के वास्तविक implementation का प्रमाण नहीं।</text>
+</svg>
