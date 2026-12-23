@@ -566,3 +566,13 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 
 
 - Final post-commit verification: all six files re-fetched from GitHub; all nine required checks passed. Article blob SHA: `7827bbe9c6a15a75f097b9b17f5663377e09c977`; SVG blob SHA: `62f66dbcc27d456696c6e9be936a7bafc22bd5ec`. Metadata snapshot: SERIES-INDEX.csv `853bf987bfc097dddffd0a846b2635b2437fb1d0`; README.md `4b63f1f545e216f3e54358ce207e9a5c49587f69`. Final verification date: 23 December 2026. No production deployment or external communication was performed.
+
+
+## भाग 193 — AI Agent Safety Engineering, Runtime Protection, Adversarial Testing एवं Secure Autonomous Operations — 23 दिसंबर 2026
+
+- नया हिंदी शैक्षिक लेख `parts/PART-193.md` जोड़ा गया; इसमें runtime safety layers, threat modeling, prompt injection, independent policy enforcement, least privilege, tool validation, sandboxing, human approval, transaction safety, adversarial testing, metrics, incident response और supply-chain risk शामिल हैं।
+- सुलभ SVG `assets/diagrams/part-193-ai-agent-runtime-safety-adversarial-testing.svg` जोड़ा गया और लेख में repository-relative path से एम्बेड किया गया।
+- Part 193 को `SERIES-INDEX.csv` में जोड़ा और README में लिंक किया; अपूर्ण archive notice को Parts 1–193 तक अद्यतन किया।
+- यह नया शैक्षिक लेख है, मूल transcript की पुनर्प्राप्ति नहीं। यह SRI Agent में runtime controls, sandbox, policy engine, adversarial tests, certification या production security लागू होने का प्रमाण नहीं है।
+- कोई production deployment, Automission परिवर्तन, customer outreach, pricing या payment action नहीं किया गया।
+- प्रारंभिक commit के बाद छह फाइलों का re-fetch और नौ checks लंबित हैं।
