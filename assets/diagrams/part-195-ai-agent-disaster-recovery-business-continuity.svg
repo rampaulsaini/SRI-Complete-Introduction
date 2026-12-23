@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">AI Agent Disaster Recovery और Business Continuity</title>
+<desc id="desc">व्यवसाय प्रभाव विश्लेषण से Recovery Objectives, सुरक्षित बैकअप, वैकल्पिक वातावरण, नियंत्रित Restore, सत्यापन और सेवा बहाली तक आपदा-पुनर्प्राप्ति का क्रम।</desc>
+<defs><style>
+text{font-family:Arial,sans-serif;fill:#172033}.h{font-size:30px;font-weight:700}.s{font-size:19px}.b{font-size:21px;font-weight:700}.box{fill:#f4f7fb;stroke:#40516b;stroke-width:2}.green{fill:#e7f5ec;stroke:#28734a;stroke-width:2}.amber{fill:#fff3dc;stroke:#a36b13;stroke-width:2}.blue{fill:#e8f1ff;stroke:#315f9b;stroke-width:2}.line{stroke:#42536b;stroke-width:3;fill:none;marker-end:url(#arr)}
+</style><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#42536b"/></marker></defs>
+<rect width="1200" height="760" fill="#fff"/>
+<text x="600" y="52" text-anchor="middle" class="h">AI Agent Disaster Recovery एवं Business Continuity</text>
+<rect x="360" y="88" width="480" height="76" rx="15" class="blue"/><text x="600" y="120" text-anchor="middle" class="b">1. Business Impact Analysis (BIA)</text><text x="600" y="146" text-anchor="middle" class="s">महत्वपूर्ण सेवाएँ, निर्भरताएँ, प्रभाव और प्राथमिकता</text>
+<path d="M600 164 V205" class="line"/>
+<rect x="360" y="208" width="480" height="76" rx="15" class="box"/><text x="600" y="240" text-anchor="middle" class="b">2. Recovery Objectives</text><text x="600" y="266" text-anchor="middle" class="s">RTO • RPO • MTD • स्वीकार्य डेटा-हानि</text>
+<path d="M600 284 V325" class="line"/>
+<rect x="70" y="330" width="320" height="116" rx="15" class="green"/><text x="230" y="366" text-anchor="middle" class="b">3A. सुरक्षित बैकअप</text><text x="230" y="397" text-anchor="middle" class="s">अलग / ऑफलाइन / immutable</text><text x="230" y="424" text-anchor="middle" class="s">एन्क्रिप्टेड और Restore-tested</text>
+<rect x="440" y="330" width="320" height="116" rx="15" class="amber"/><text x="600" y="366" text-anchor="middle" class="b">3B. Recovery Environment</text><text x="600" y="397" text-anchor="middle" class="s">Backup-Restore / Pilot Light</text><text x="600" y="424" text-anchor="middle" class="s">Warm Standby / Active-Active</text>
+<rect x="810" y="330" width="320" height="116" rx="15" class="blue"/><text x="970" y="366" text-anchor="middle" class="b">3C. संचालन योजना</text><text x="970" y="397" text-anchor="middle" class="s">भूमिकाएँ • Runbooks • संपर्क</text><text x="970" y="424" text-anchor="middle" class="s">अनुमोदन • सुरक्षित निर्णय</text>
+<path d="M230 446 V490 H600 V520" class="line"/><path d="M600 446 V520" class="line"/><path d="M970 446 V490 H600" class="line"/>
+<rect x="360" y="522" width="480" height="84" rx="15" class="amber"/><text x="600" y="555" text-anchor="middle" class="b">4. नियंत्रित Restore एवं Failover</text><text x="600" y="582" text-anchor="middle" class="s">स्वच्छ वातावरण • निर्भरता क्रम • मानव स्वीकृति</text>
+<path d="M600 606 V642" class="line"/>
+<rect x="360" y="645" width="480" height="76" rx="15" class="green"/><text x="600" y="676" text-anchor="middle" class="b">5. सत्यापन और सेवा बहाली</text><text x="600" y="702" text-anchor="middle" class="s">डेटा अखंडता • सुरक्षा जाँच • RTO/RPO समीक्षा</text>
+</svg>
