@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">AI Agent Backup, Disaster Recovery और Business Continuity</title>
+<desc id="desc">मुख्य प्रणाली और डेटा से सुरक्षित अलग backup बनता है। व्यवधान पर incident assessment, clean recovery environment, restore और validation होते हैं। Business continuity के लिए वैकल्पिक प्रक्रियाएँ चलती हैं और परीक्षण से resilience सुधरती है।</desc>
+<defs>
+ <marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12Z" fill="#53697e"/></marker>
+ <style>
+ .t{font:700 29px sans-serif;fill:#17324a}.s{font:18px sans-serif;fill:#53697e}
+ .h{font:700 19px sans-serif;fill:#19364d;text-anchor:middle}.p{font:15px sans-serif;fill:#40566b;text-anchor:middle}
+ .b{stroke-width:2.5;rx:18}.blue{fill:#edf5fc;stroke:#47769d}.green{fill:#eaf7f0;stroke:#43866b}.gold{fill:#fff5e7;stroke:#b98035}.purple{fill:#f2effa;stroke:#7967a5}.red{fill:#fff0ef;stroke:#b65e59}
+ .a{fill:none;stroke:#53697e;stroke-width:3;marker-end:url(#arr)}
+ .dash{fill:none;stroke:#71869a;stroke-width:2.5;stroke-dasharray:8 7}
+ </style>
+</defs>
+<rect width="1200" height="760" fill="#fff"/>
+<text x="600" y="48" class="t" text-anchor="middle">Backup → Recovery → Business Continuity → Resilience</text>
+<text x="600" y="80" class="s" text-anchor="middle">प्रति बनाना पर्याप्त नहीं — restore और business validation का परीक्षण आवश्यक है</text>
+
+<rect x="55" y="145" width="240" height="135" class="b blue"/>
+<text x="175" y="185" class="h">Primary System</text><text x="175" y="216" class="p">Application • Database</text><text x="175" y="242" class="p">Files • AI/RAG • Config</text>
+
+<rect x="395" y="145" width="240" height="135" class="b green"/>
+<text x="515" y="185" class="h">Protected Backup</text><text x="515" y="216" class="p">Encrypted • Isolated</text><text x="515" y="242" class="p">Versioned • Retained</text>
+<path d="M295 212H387" class="a"/>
+
+<rect x="735" y="145" width="390" height="135" class="b gold"/>
+<text x="930" y="185" class="h">Recovery Objectives</text><text x="930" y="216" class="p">RTO • RPO • MTD</text><text x="930" y="242" class="p">BIA • Service Priority</text>
+<path d="M635 212H727" class="a"/>
+
+<path d="M515 280V345H175V385" class="a"/>
+<rect x="55" y="385" width="240" height="125" class="b red"/>
+<text x="175" y="425" class="h">Disruption</text><text x="175" y="456" class="p">Outage / Attack / Loss</text><text x="175" y="480" class="p">Detect • Contain • Assess</text>
+
+<rect x="395" y="385" width="240" height="125" class="b purple"/>
+<text x="515" y="425" class="h">Clean Recovery</text><text x="515" y="456" class="p">Isolated Environment</text><text x="515" y="480" class="p">Restore Data &amp; Config</text>
+<path d="M295 447H387" class="a"/>
+
+<rect x="735" y="385" width="240" height="125" class="b green"/>
+<text x="855" y="425" class="h">Validate</text><text x="855" y="456" class="p">Integrity • Security</text><text x="855" y="480" class="p">Business Workflows</text>
+<path d="M635 447H727" class="a"/>
+
+<rect x="1010" y="385" width="150" height="125" class="b blue"/>
+<text x="1085" y="425" class="h">Resume</text><text x="1085" y="456" class="p">Failover</text><text x="1085" y="480" class="p">Monitor</text>
+<path d="M975 447H1002" class="a"/>
+
+<rect x="75" y="585" width="310" height="105" class="b gold"/>
+<text x="230" y="625" class="h">Business Continuity</text><text x="230" y="656" class="p">People • Process • Communication</text>
+<rect x="445" y="585" width="310" height="105" class="b blue"/>
+<text x="600" y="625" class="h">DR Testing</text><text x="600" y="656" class="p">Restore Drill • Tabletop • Failover</text>
+<rect x="815" y="585" width="310" height="105" class="b green"/>
+<text x="970" y="625" class="h">Resilience Improvement</text><text x="970" y="656" class="p">Lessons • Controls • Re-test</text>
+<path d="M1085 510V550H230V577" class="dash"/>
+<path d="M385 637H437 M755 637H807" class="a"/>
+<path d="M970 585V550H600V518" class="dash"/>
+</svg>
