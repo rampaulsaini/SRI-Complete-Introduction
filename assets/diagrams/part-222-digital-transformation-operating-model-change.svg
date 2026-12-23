@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">Digital Transformation: समस्या से स्थायी परिणाम तक</title>
+<desc id="desc">चित्र में डिजिटल परिवर्तन की छह जुड़ी अवस्थाएँ दिखाई गई हैं: उपयोगकर्ता की समस्या और baseline की खोज, end-to-end प्रक्रिया का पुनः डिजाइन, target operating model, तकनीक और डेटा का सुरक्षित एकीकरण, लोगों का परिवर्तन-अंगीकरण, तथा परिणाम और लाभ का मापन। नीचे feedback loop से लगातार सुधार दिखाया गया है।</desc>
+<defs><style>
+.bg{fill:#f5f8fc}.panel{fill:#fff;stroke:#40566f;stroke-width:2}.blue{fill:#e7f0fb;stroke:#28639a;stroke-width:2}.green{fill:#e7f3eb;stroke:#347653;stroke-width:2}.gold{fill:#fff1d7;stroke:#9b6b13;stroke-width:2}.purple{fill:#efe9fa;stroke:#7251a3;stroke-width:2}.ink{fill:#17283b;font:700 22px sans-serif}.sub{fill:#344b62;font:17px sans-serif}.small{fill:#344b62;font:15px sans-serif}.head{fill:#17283b;font:700 31px sans-serif}.arrow{fill:none;stroke:#50677f;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+</style><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3 z" fill="#50677f"/></marker></defs>
+<rect class="bg" width="1200" height="900" rx="22"/>
+<text class="head" x="600" y="48" text-anchor="middle">Digital Transformation — Outcome-led Change</text>
+<rect class="panel" x="285" y="72" width="630" height="82" rx="15"/>
+<text class="ink" x="600" y="106" text-anchor="middle">User Need · Business Problem · Desired Outcome</text>
+<text class="sub" x="600" y="133" text-anchor="middle">समस्या, baseline और सफलता का माप पहले स्पष्ट करें</text>
+<path class="arrow" d="M600 154 V188" marker-end="url(#arr)"/>
+<rect class="blue" x="75" y="198" width="320" height="112" rx="15"/>
+<text class="ink" x="235" y="238" text-anchor="middle">1. Discover</text><text class="sub" x="235" y="269" text-anchor="middle">Journey · Data · Baseline</text><text class="small" x="235" y="292" text-anchor="middle">वास्तविक काम और बाधाएँ समझें</text>
+<rect class="green" x="440" y="198" width="320" height="112" rx="15"/>
+<text class="ink" x="600" y="238" text-anchor="middle">2. Redesign</text><text class="sub" x="600" y="269" text-anchor="middle">BPR · Process · Controls</text><text class="small" x="600" y="292" text-anchor="middle">अनावश्यक चरण हटाएँ, नियंत्रण बचाएँ</text>
+<rect class="gold" x="805" y="198" width="320" height="112" rx="15"/>
+<text class="ink" x="965" y="238" text-anchor="middle">3. Target Operating Model</text><text class="sub" x="965" y="269" text-anchor="middle">Roles · Decisions · Skills</text><text class="small" x="965" y="292" text-anchor="middle">कौन, क्या और कैसे करेगा?</text>
+<path class="arrow" d="M235 310 V345 H600 V370" marker-end="url(#arr)"/>
+<path class="arrow" d="M600 310 V370" marker-end="url(#arr)"/>
+<path class="arrow" d="M965 310 V345 H600"/>
+<rect class="purple" x="250" y="380" width="700" height="112" rx="15"/>
+<text class="ink" x="600" y="421" text-anchor="middle">4. Secure Digital Architecture</text>
+<text class="sub" x="600" y="452" text-anchor="middle">Data · Applications · Integration · Security · Privacy</text>
+<text class="small" x="600" y="475" text-anchor="middle">सही तकनीक, सुरक्षित डेटा और संचालन-तैयारी</text>
+<path class="arrow" d="M600 492 V530" marker-end="url(#arr)"/>
+<rect class="blue" x="250" y="540" width="700" height="112" rx="15"/>
+<text class="ink" x="600" y="580" text-anchor="middle">5. Organizational Change & Adoption</text>
+<text class="sub" x="600" y="611" text-anchor="middle">Sponsor · Participation · Training · Support · Feedback</text>
+<text class="small" x="600" y="635" text-anchor="middle">लोग बदलाव समझें, अभ्यास करें और सुरक्षित उपयोग करें</text>
+<path class="arrow" d="M600 652 V690" marker-end="url(#arr)"/>
+<rect class="green" x="250" y="700" width="700" height="112" rx="15"/>
+<text class="ink" x="600" y="740" text-anchor="middle">6. Measure Benefits & Improve</text>
+<text class="sub" x="600" y="771" text-anchor="middle">Adoption · Quality · Time · Cost · Reliability · User Outcomes</text>
+<text class="small" x="600" y="795" text-anchor="middle">baseline से तुलना, review और corrective action</text>
+<path class="arrow" d="M250 756 H125 V255 H70" marker-end="url(#arr)"/>
+<text class="small" x="95" y="735" transform="rotate(-90 95 735)" text-anchor="middle">Feedback loop — सीखें और सुधारें</text>
+<text class="small" x="600" y="860" text-anchor="middle">Framework केवल मार्गदर्शक है; वास्तविक परिणाम के लिए परीक्षण और प्रमाण आवश्यक हैं।</text>
+</svg>
