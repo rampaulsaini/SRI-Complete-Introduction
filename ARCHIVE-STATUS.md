@@ -941,3 +941,14 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - सत्यापन snapshot: SERIES-INDEX.csv `b8acccdb33031bd0bfc96b1dabfd9ec9bc155236`; README.md `de26be7ff14845c5a3deb97ff6581e354d68c4ce`।
 - इस सत्यापन entry के बाद दोनों archive metadata files पुनः update किए गए; अंतिम metadata SHA अंतिम पुनः-fetch के बाद दर्ज होंगे।
 - कोई production deployment, Automission परिवर्तन या बाहरी संचार नहीं किया गया।
+
+
+## भाग 201 — AI Agent Product Quality Assurance, Acceptance Testing, Customer Delivery एवं Post-Delivery Verification — 23 दिसंबर 2026
+
+- नया हिंदी शैक्षिक लेख `parts/PART-201.md` जोड़ा गया; इसमें QA/QC, verification/validation, test strategy, AI-specific evaluation, acceptance criteria, UAT, release readiness, delivery manifest और post-delivery verification शामिल हैं।
+- सुलभ SVG `assets/diagrams/part-201-ai-agent-product-qa-acceptance-delivery.svg` जोड़ा गया और लेख में relative Markdown path से एम्बेड किया गया।
+- Part 201 को `SERIES-INDEX.csv` में जोड़ा और README में लिंक किया; incomplete archive notice Parts 1–201 तक अद्यतन किया।
+- लेख ISO/IEC 25010:2023, NASA Software Engineering Handbook, NIST Guide to Software Acceptance और NIST SSDF के सार्वजनिक स्रोतों पर आधारित नया शैक्षिक लेख है; यह पुराने मूल संवाद का recovered transcript नहीं है।
+- यह किसी SRI उत्पाद के वास्तविक test PASS, customer acceptance, delivery completion, independent QA certificate या sale-readiness का प्रमाण नहीं है।
+- कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+- अंतिम छह-फ़ाइल GitHub पुनः-fetch और नौ जाँचों के बाद वास्तविक blob SHA अगली entry में दर्ज किए जाएँगे।
