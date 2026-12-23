@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">AI Agent architecture और integration planning</title>
+<desc id="desc">उपयोगकर्ता से API और identity layer, agent orchestrator, model तथा retrieval, नियंत्रित tools, data stores, human approval और monitoring तक request flow का architecture diagram।</desc>
+<defs>
+  <style>
+    .bg{fill:#f7f9fc}.panel{fill:#fff;stroke:#31506f;stroke-width:2}.core{fill:#eaf2ff;stroke:#235a9f;stroke-width:3}.safe{fill:#edf8f1;stroke:#28734b;stroke-width:2}.human{fill:#fff5e8;stroke:#a65a16;stroke-width:2}.txt{font: bold 21px Arial,sans-serif;fill:#17324d}.sub{font:16px Arial,sans-serif;fill:#38536d}.small{font:14px Arial,sans-serif;fill:#38536d}.line{stroke:#42617e;stroke-width:3;fill:none;marker-end:url(#arrow)}.dash{stroke:#a65a16;stroke-width:2.5;stroke-dasharray:8 7;fill:none;marker-end:url(#arrow2)}
+  </style>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6Z" fill="#42617e"/></marker>
+  <marker id="arrow2" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6Z" fill="#a65a16"/></marker>
+</defs>
+<rect class="bg" width="1200" height="760" rx="22"/>
+<text x="600" y="48" text-anchor="middle" class="txt" font-size="29">AI Agent — उच्च-स्तरीय Solution Architecture</text>
+<rect class="panel" x="430" y="78" width="340" height="76" rx="14"/>
+<text x="600" y="109" text-anchor="middle" class="txt">उपयोगकर्ता / Operator</text>
+<text x="600" y="134" text-anchor="middle" class="sub">Web • Mobile • External Client</text>
+<path class="line" d="M600 154V190"/>
+<rect class="panel" x="390" y="192" width="420" height="84" rx="14"/>
+<text x="600" y="226" text-anchor="middle" class="txt">API Gateway + Identity</text>
+<text x="600" y="252" text-anchor="middle" class="sub">Validation • AuthZ • Rate limits</text>
+<path class="line" d="M600 276V315"/>
+<rect class="core" x="350" y="317" width="500" height="100" rx="16"/>
+<text x="600" y="355" text-anchor="middle" class="txt">Agent Orchestrator</text>
+<text x="600" y="385" text-anchor="middle" class="sub">Task state • Policy • Step limits • Tool routing</text>
+<path class="line" d="M450 417L270 480"/>
+<path class="line" d="M600 417V480"/>
+<path class="line" d="M750 417L930 480"/>
+<rect class="panel" x="80" y="482" width="350" height="100" rx="14"/>
+<text x="255" y="520" text-anchor="middle" class="txt">Model + Retrieval</text>
+<text x="255" y="550" text-anchor="middle" class="sub">LLM • RAG • Source context</text>
+<rect class="safe" x="450" y="482" width="300" height="100" rx="14"/>
+<text x="600" y="520" text-anchor="middle" class="txt">Tool Gateway</text>
+<text x="600" y="550" text-anchor="middle" class="sub">Allowlist • Schema • Permissions</text>
+<rect class="panel" x="770" y="482" width="350" height="100" rx="14"/>
+<text x="945" y="520" text-anchor="middle" class="txt">Data + External APIs</text>
+<text x="945" y="550" text-anchor="middle" class="sub">Database • Storage • Queue</text>
+<path class="line" d="M430 532H448"/>
+<path class="line" d="M750 532H768"/>
+<rect class="human" x="350" y="630" width="300" height="76" rx="14"/>
+<text x="500" y="660" text-anchor="middle" class="txt">Human Approval</text>
+<text x="500" y="685" text-anchor="middle" class="sub">High-impact actions only</text>
+<path class="dash" d="M600 582V628"/>
+<rect class="safe" x="730" y="630" width="390" height="76" rx="14"/>
+<text x="925" y="660" text-anchor="middle" class="txt">Observability + Recovery</text>
+<text x="925" y="685" text-anchor="middle" class="sub">Logs • Metrics • Traces • Backup</text>
+<path class="dash" d="M850 417L925 628"/>
+<text x="600" y="740" text-anchor="middle" class="small">चित्र वैचारिक है; वास्तविक घटक उपयोग-मामले, जोखिम और प्रमाण के अनुसार चुनें।</text>
+</svg>
