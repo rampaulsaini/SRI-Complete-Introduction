@@ -1291,3 +1291,12 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - SERIES-INDEX.csv blob SHA: `758797575987facdf396a0bc0e4f2ec8365618c6`।
 - README.md blob SHA: `f17adf22f8c54bdfe06bae4e57b3bb04d259ab41`।
 - इस metadata update के बाद Archive Status और Recovery Log के अंतिम blob SHA अंतिम re-fetch के बाद दर्ज किए जाएँगे।
+
+
+### भाग 217 — अंतिम छह-फाइल पुनः-जाँच — 23 दिसंबर 2026
+
+- GitHub `main` से छहों फाइलें पुनः प्राप्त कर सभी 9/9 जाँचें सफल पाईं: article title, relative SVG path, SVG root, accessible title/description, index row, README link, incomplete archive notice (Parts 1–217), Archive Status entry और Recovery Log entry।
+- Article blob SHA: `921903c8610edfb1daed0beb9df58ee1524945aa`। SVG blob SHA: `2e8faa16b80b92677f51620cda37a2dad8cb50da`।
+- SERIES-INDEX.csv blob SHA: `758797575987facdf396a0bc0e4f2ec8365618c6`। README.md blob SHA: `f17adf22f8c54bdfe06bae4e57b3bb04d259ab41`।
+- इस अंतिम metadata record के बाद Archive Status और Recovery Log दोनों को पुनः fetch कर उनकी उपस्थिति तथा Part 217 entry जाँची जाएगी; अंतिम blob SHA उत्तर में दिए जाएँगे।
+- शैक्षिक सामग्री SRI के वास्तविक production release controls या deployment safety का प्रमाण नहीं है। कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
