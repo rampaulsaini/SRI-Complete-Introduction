@@ -497,3 +497,12 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - This is a new explanatory composition, not a recovered original transcript and not evidence of active SRI high availability, tested backups, automatic failover, RTO/RPO compliance or production disaster recovery.
 - No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
 - Initial GitHub commits are complete; final six-file re-fetch and nine checks remain pending.
+
+## Part 187 — AI Agent Testing, Simulation, Evaluation and Continuous Quality Assurance — 23 दिसंबर 2026
+
+- Added `parts/PART-187.md` as a new Hindi educational composition covering unit/component/integration/end-to-end testing, regression, test data design, simulation, evaluation metrics, human review, adversarial testing, RAG/memory evaluation, release gates and continuous QA.
+- Added `assets/diagrams/part-187-ai-agent-testing-simulation-quality-assurance.svg` with accessible title/description and embedded it using a repository-relative Markdown image path.
+- Added Part 187 to `SERIES-INDEX.csv` and linked it from README; updated the incomplete-archive notice to Parts 1–187.
+- This is a new explanatory composition, not a recovered original transcript and not evidence of actual SRI product test passes, benchmark scores, independent audit, customer acceptance or production readiness.
+- No Automission, Heart View, production deployment, customer outreach, pricing or payment flow was changed.
+- Initial GitHub commits are complete; final six-file re-fetch and nine checks remain pending.
