@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">AI Agent Customer Support और Continuous Feedback Loop</title>
+<desc id="desc">ग्राहक की शिकायत प्राप्त करने से वर्गीकरण, प्राथमिकता, जाँच, समाधान, ग्राहक पुष्टि, मूल कारण विश्लेषण और सेवा सुधार तक का चक्र; AI सहायता और मानव समीक्षा के बीच सीमाएँ भी दर्शाई गई हैं।</desc>
+<defs><style>text{font-family:Arial,sans-serif;fill:#172033}.h{font-size:30px;font-weight:700}.b{font-size:21px;font-weight:700}.s{font-size:17px}.box{fill:#f1f5fb;stroke:#40536c;stroke-width:2}.blue{fill:#e8f1ff;stroke:#315f9b;stroke-width:2}.green{fill:#e8f5ec;stroke:#28734a;stroke-width:2}.amber{fill:#fff3dc;stroke:#a36b13;stroke-width:2}.line{stroke:#40536c;stroke-width:3;fill:none;marker-end:url(#arr)}</style><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#40536c"/></marker></defs>
+<rect width="1200" height="820" fill="#fff"/>
+<text x="600" y="48" text-anchor="middle" class="h">AI Agent Customer Support &amp; Improvement Loop</text>
+<rect x="370" y="78" width="460" height="70" rx="13" class="blue"/><text x="600" y="108" text-anchor="middle" class="b">1. Customer Feedback / Complaint</text><text x="600" y="132" text-anchor="middle" class="s">सुनें • सुरक्षित रूप से दर्ज करें • reference ID दें</text>
+<path d="M600 148 V174" class="line"/>
+<rect x="370" y="177" width="460" height="70" rx="13" class="box"/><text x="600" y="207" text-anchor="middle" class="b">2. Classify &amp; Prioritize</text><text x="600" y="231" text-anchor="middle" class="s">Support • Incident • Complaint • Severity</text>
+<path d="M600 247 V273" class="line"/>
+<rect x="370" y="276" width="460" height="70" rx="13" class="amber"/><text x="600" y="306" text-anchor="middle" class="b">3. Investigation &amp; Ownership</text><text x="600" y="330" text-anchor="middle" class="s">Evidence • Reproduction • Human escalation</text>
+<path d="M600 346 V372" class="line"/>
+<rect x="370" y="375" width="460" height="70" rx="13" class="blue"/><text x="600" y="405" text-anchor="middle" class="b">4. Resolution &amp; Customer Update</text><text x="600" y="429" text-anchor="middle" class="s">Workaround • Fix • Delivery • Clear status</text>
+<path d="M600 445 V471" class="line"/>
+<rect x="370" y="474" width="460" height="70" rx="13" class="green"/><text x="600" y="504" text-anchor="middle" class="b">5. Customer Confirmation</text><text x="600" y="528" text-anchor="middle" class="s">Accepted • Still unresolved • Reopened</text>
+<path d="M600 544 V570" class="line"/>
+<rect x="370" y="573" width="460" height="70" rx="13" class="amber"/><text x="600" y="603" text-anchor="middle" class="b">6. Root Cause &amp; Corrective Action</text><text x="600" y="627" text-anchor="middle" class="s">Trend • Cause • Owner • Regression test</text>
+<path d="M600 643 V669" class="line"/>
+<rect x="370" y="672" width="460" height="70" rx="13" class="green"/><text x="600" y="702" text-anchor="middle" class="b">7. Measure &amp; Improve Service</text><text x="600" y="726" text-anchor="middle" class="s">PDCA • Quality metrics • Prevention</text>
+<path d="M830 707 H1030 V113 H840" class="line"/>
+<text x="1043" y="408" transform="rotate(90 1043 408)" text-anchor="middle" class="s">Feedback वापस सुधार में</text>
+<rect x="48" y="280" width="265" height="250" rx="14" class="blue"/>
+<text x="180" y="317" text-anchor="middle" class="b">AI Support Assistant</text>
+<text x="180" y="360" text-anchor="middle" class="s">Case summary</text>
+<text x="180" y="397" text-anchor="middle" class="s">Suggested category</text>
+<text x="180" y="434" text-anchor="middle" class="s">Knowledge search</text>
+<text x="180" y="471" text-anchor="middle" class="s">Draft response</text>
+<text x="180" y="507" text-anchor="middle" class="s">Human review boundary</text>
+<path d="M313 405 H365" class="line"/>
+<rect x="887" y="280" width="265" height="250" rx="14" class="amber"/>
+<text x="1019" y="317" text-anchor="middle" class="b">Quality Signals</text>
+<text x="1019" y="360" text-anchor="middle" class="s">CSAT / CES</text>
+<text x="1019" y="397" text-anchor="middle" class="s">Response / resolution</text>
+<text x="1019" y="434" text-anchor="middle" class="s">Reopen / repeat cases</text>
+<text x="1019" y="471" text-anchor="middle" class="s">Acceptance / root cause</text>
+<text x="1019" y="507" text-anchor="middle" class="s">Evidence and trend</text>
+<path d="M887 405 H835" class="line"/>
+<text x="600" y="790" text-anchor="middle" class="s">लक्ष्य: शिकायत बंद करना नहीं, ग्राहक की समस्या हल करना और पुनरावृत्ति रोकना।</text>
+</svg>
