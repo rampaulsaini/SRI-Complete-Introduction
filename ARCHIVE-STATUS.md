@@ -653,3 +653,17 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - अंतिम metadata snapshot: SERIES-INDEX.csv `e1b6890f0c49543ee3a1c8eca0fb53a13e596690`; README.md `771bd83e372f455cd0abef8da813e8593fab5b4b`.
 - अंतिम छह-फ़ाइल GitHub पुनः-fetch से नौ जाँचें सफल: लेख शीर्षक, relative SVG path, SVG root, accessible title/description, index row, README link, incomplete-archive notice, Archive Status entry और Recovery Log entry।
 - अंतिम सत्यापन तिथि: 23 दिसंबर 2026।
+
+## भाग 187 — AI Agent Testing, Simulation, Evaluation एवं Continuous Quality Assurance
+
+| फ़ाइल | प्रारंभिक संरक्षण |
+|---|---|
+| parts/PART-187.md | नया शैक्षिक लेख; अंतिम GitHub blob SHA अंतिम सत्यापन के बाद दर्ज होगा |
+| assets/diagrams/part-187-ai-agent-testing-simulation-quality-assurance.svg | नया accessible SVG चित्र; अंतिम GitHub blob SHA अंतिम सत्यापन के बाद दर्ज होगा |
+
+- लेख unit/component/integration/end-to-end tests, regression, test datasets, simulation, evaluation metrics, human review, security testing, RAG/memory evaluation, release gates और continuous QA समझाता है।
+- SVG में accessible title/description हैं और लेख में repository-relative Markdown path से एम्बेड है।
+- यह नया शैक्षिक लेख है; किसी SRI agent/product के वास्तविक test pass, benchmark score, independent audit, customer acceptance या production readiness का प्रमाण नहीं।
+- भाग 1–187 या पूरी श्रृंखला के पूर्ण संरक्षण का दावा नहीं किया जाता।
+- कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+- प्रारंभिक लेख और SVG commit हो चुके हैं; अंतिम छह-फ़ाइल पुनः-fetch और नौ जाँचें अभी शेष हैं।
