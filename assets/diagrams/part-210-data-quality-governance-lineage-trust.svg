@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">AI Agent Data Quality, Governance, Lineage और Trust Framework</title>
+<desc id="desc">डेटा स्रोत से गुणवत्ता सत्यापन, शासन और lineage के नियंत्रणों से गुजरकर अधिकृत AI Agent या रिपोर्ट तक पहुँचता है। नीचे प्रमाण-पैक, निगरानी और सुधार का चक्र दिखाया गया है।</desc>
+<defs>
+ <marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12Z" fill="#52677d"/></marker>
+ <style>
+ .title{font:700 30px sans-serif;fill:#18334b}.subtitle{font:18px sans-serif;fill:#52677d}
+ .b{stroke-width:2.5;rx:18}.blue{fill:#eef5fc;stroke:#48749b}.green{fill:#eaf7f0;stroke:#43866b}.purple{fill:#f2effa;stroke:#7b69a7}.gold{fill:#fff5e7;stroke:#b98035}
+ .h{font:700 20px sans-serif;fill:#18334b;text-anchor:middle}.p{font:16px sans-serif;fill:#40566b;text-anchor:middle}
+ .a{fill:none;stroke:#52677d;stroke-width:3;marker-end:url(#arr)}
+ .band{fill:#f4f7fa;stroke:#9aa9b7;stroke-width:2;rx:16}
+ </style>
+</defs>
+<rect width="1200" height="720" fill="#fff"/>
+<text x="600" y="50" class="title" text-anchor="middle">Trustworthy Data Operations</text>
+<text x="600" y="82" class="subtitle" text-anchor="middle">स्रोत से निर्णय तक: गुणवत्ता + शासन + वंशावली + प्रमाण</text>
+
+<rect x="40" y="150" width="190" height="125" class="b blue"/>
+<text x="135" y="190" class="h">डेटा स्रोत</text><text x="135" y="222" class="p">Owner • Permission</text><text x="135" y="248" class="p">Version • Context</text>
+
+<rect x="285" y="150" width="205" height="125" class="b green"/>
+<text x="387" y="190" class="h">Quality Checks</text><text x="387" y="222" class="p">Accuracy • Completeness</text><text x="387" y="248" class="p">Validity • Freshness</text>
+
+<rect x="545" y="150" width="190" height="125" class="b purple"/>
+<text x="640" y="190" class="h">Governance</text><text x="640" y="222" class="p">Roles • Policy</text><text x="640" y="248" class="p">Access • Privacy</text>
+
+<rect x="790" y="150" width="175" height="125" class="b gold"/>
+<text x="877" y="190" class="h">Lineage</text><text x="877" y="222" class="p">Source → Transform</text><text x="877" y="248" class="p">Run → Output</text>
+
+<rect x="1020" y="150" width="145" height="125" class="b blue"/>
+<text x="1092" y="190" class="h">उपयोग</text><text x="1092" y="222" class="p">AI Agent</text><text x="1092" y="248" class="p">Report</text>
+
+<path d="M230 212H277" class="a"/><path d="M490 212H537" class="a"/><path d="M735 212H782" class="a"/><path d="M965 212H1012" class="a"/>
+
+<rect x="70" y="360" width="320" height="120" class="b blue"/>
+<text x="230" y="400" class="h">Metadata &amp; Catalog</text><text x="230" y="432" class="p">Definition • Owner • Schema</text><text x="230" y="458" class="p">Classification • Retention</text>
+
+<rect x="440" y="360" width="320" height="120" class="b green"/>
+<text x="600" y="400" class="h">Observability</text><text x="600" y="432" class="p">Freshness • Volume • Drift</text><text x="600" y="458" class="p">Tests • Alerts • Run IDs</text>
+
+<rect x="810" y="360" width="320" height="120" class="b purple"/>
+<text x="970" y="400" class="h">Evidence &amp; Audit</text><text x="970" y="432" class="p">Quality Report • Reconciliation</text><text x="970" y="458" class="p">Approval • Incident History</text>
+
+<path d="M387 275V320H230V352" class="a"/>
+<path d="M640 275V352" class="a"/>
+<path d="M877 275V320H970V352" class="a"/>
+
+<rect x="70" y="545" width="1060" height="95" class="band"/>
+<text x="600" y="582" class="h">सुधार का नियंत्रित चक्र</text>
+<text x="600" y="612" class="p">Detect → Quarantine → Investigate → Correct → Re-test → Approve → Record</text>
+<path d="M600 480V537" class="a"/>
+</svg>
