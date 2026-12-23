@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">AI Agent SLI, SLO, SLA और Customer Experience Engineering</title>
+<desc id="desc">ग्राहक अपेक्षा से SLI मापन, SLO लक्ष्य, Error Budget, SLA अनुबंध, निगरानी और ग्राहक अनुभव सुधार तक की प्रक्रिया; नीचे AI Agent के विभिन्न service boundaries दिखाए गए हैं।</desc>
+<defs><style>text{font-family:Arial,sans-serif;fill:#172033}.h{font-size:30px;font-weight:700}.b{font-size:21px;font-weight:700}.s{font-size:17px}.box{fill:#f1f5fb;stroke:#40536c;stroke-width:2}.blue{fill:#e8f1ff;stroke:#315f9b;stroke-width:2}.green{fill:#e8f5ec;stroke:#28734a;stroke-width:2}.amber{fill:#fff3dc;stroke:#a36b13;stroke-width:2}.line{stroke:#40536c;stroke-width:3;fill:none;marker-end:url(#arr)}</style><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#40536c"/></marker></defs>
+<rect width="1200" height="820" fill="#fff"/>
+<text x="600" y="46" text-anchor="middle" class="h">AI Agent Service-Level Engineering</text>
+<rect x="360" y="75" width="480" height="68" rx="13" class="blue"/><text x="600" y="103" text-anchor="middle" class="b">1. Customer Expectations</text><text x="600" y="128" text-anchor="middle" class="s">उपलब्धता • गति • सही परिणाम • सुरक्षा • सहायता</text>
+<path d="M600 143 V168" class="line"/>
+<rect x="360" y="171" width="480" height="68" rx="13" class="box"/><text x="600" y="199" text-anchor="middle" class="b">2. SLI — वास्तविक मापन</text><text x="600" y="224" text-anchor="middle" class="s">Availability • latency • task success • safety</text>
+<path d="M600 239 V264" class="line"/>
+<rect x="360" y="267" width="480" height="68" rx="13" class="blue"/><text x="600" y="295" text-anchor="middle" class="b">3. SLO — आंतरिक सेवा लक्ष्य</text><text x="600" y="320" text-anchor="middle" class="s">स्पष्ट metric • denominator • window • target</text>
+<path d="M600 335 V360" class="line"/>
+<rect x="360" y="363" width="480" height="68" rx="13" class="amber"/><text x="600" y="391" text-anchor="middle" class="b">4. Error Budget &amp; Release Policy</text><text x="600" y="416" text-anchor="middle" class="s">लक्ष्य से विचलन • जोखिम • सुधार प्राथमिकता</text>
+<path d="M600 431 V456" class="line"/>
+<rect x="360" y="459" width="480" height="68" rx="13" class="green"/><text x="600" y="487" text-anchor="middle" class="b">5. SLA — ग्राहक अनुबंध</text><text x="600" y="512" text-anchor="middle" class="s">Scope • measurement • remedies • support</text>
+<path d="M600 527 V552" class="line"/>
+<rect x="360" y="555" width="480" height="68" rx="13" class="blue"/><text x="600" y="583" text-anchor="middle" class="b">6. Observe &amp; Respond</text><text x="600" y="608" text-anchor="middle" class="s">Metrics • logs • traces • alerts • incident updates</text>
+<path d="M600 623 V648" class="line"/>
+<rect x="360" y="651" width="480" height="68" rx="13" class="green"/><text x="600" y="679" text-anchor="middle" class="b">7. Customer Experience Improvement</text><text x="600" y="704" text-anchor="middle" class="s">Feedback • acceptance • recovery • iteration</text>
+<path d="M840 685 H1040 V109 H850" class="line"/>
+<text x="1052" y="405" transform="rotate(90 1052 405)" text-anchor="middle" class="s">निरंतर मापन और सुधार</text>
+<rect x="55" y="260" width="245" height="300" rx="14" class="amber"/>
+<text x="177" y="295" text-anchor="middle" class="b">Service Boundaries</text>
+<text x="177" y="338" text-anchor="middle" class="s">Frontend / API</text>
+<text x="177" y="375" text-anchor="middle" class="s">Identity / Database</text>
+<text x="177" y="412" text-anchor="middle" class="s">Model Provider</text>
+<text x="177" y="449" text-anchor="middle" class="s">Retrieval / Tools</text>
+<text x="177" y="486" text-anchor="middle" class="s">Queue / Delivery</text>
+<text x="177" y="527" text-anchor="middle" class="s">हर सीमा का अलग माप</text>
+<path d="M300 410 H355" class="line"/>
+<rect x="885" y="260" width="255" height="300" rx="14" class="box"/>
+<text x="1012" y="295" text-anchor="middle" class="b">AI-specific SLIs</text>
+<text x="1012" y="338" text-anchor="middle" class="s">Task completion</text>
+<text x="1012" y="375" text-anchor="middle" class="s">Groundedness / quality</text>
+<text x="1012" y="412" text-anchor="middle" class="s">Tool-call success</text>
+<text x="1012" y="449" text-anchor="middle" class="s">Human escalation</text>
+<text x="1012" y="486" text-anchor="middle" class="s">Safety / freshness</text>
+<text x="1012" y="527" text-anchor="middle" class="s">ग्राहक acceptance</text>
+<path d="M885 410 H845" class="line"/>
+<text x="600" y="780" text-anchor="middle" class="s">मापे बिना वादा नहीं; प्रमाण के बिना SLA या गुणवत्ता दावा नहीं।</text>
+</svg>
