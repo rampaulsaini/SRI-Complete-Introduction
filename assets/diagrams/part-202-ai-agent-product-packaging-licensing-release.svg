@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
+<title id="title">AI Agent Product Packaging, Licensing और Commercial Readiness</title>
+<desc id="desc">Product identity और source से versioning, rights review, dependency inventory, packaging, documentation, integrity checks और release approval होते हुए customer delivery तक का प्रवाह।</desc>
+<defs><style>text{font-family:Arial,sans-serif;fill:#172033}.h{font-size:30px;font-weight:700}.b{font-size:20px;font-weight:700}.s{font-size:16px}.box{fill:#f1f5fb;stroke:#40536c;stroke-width:2}.blue{fill:#e8f1ff;stroke:#315f9b;stroke-width:2}.green{fill:#e8f5ec;stroke:#28734a;stroke-width:2}.amber{fill:#fff3dc;stroke:#a36b13;stroke-width:2}.line{stroke:#40536c;stroke-width:3;fill:none;marker-end:url(#arr)}</style><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#40536c"/></marker></defs>
+<rect width="1200" height="850" fill="#fff"/>
+<text x="600" y="45" text-anchor="middle" class="h">From Product Identity to Trusted Release</text>
+<rect x="390" y="72" width="420" height="58" rx="12" class="blue"/><text x="600" y="108" text-anchor="middle" class="b">1. Product Identity + Source Revision</text>
+<path d="M600 130 V151" class="line"/>
+<rect x="390" y="154" width="420" height="58" rx="12" class="box"/><text x="600" y="190" text-anchor="middle" class="b">2. Version + Release Channel</text>
+<path d="M600 212 V233" class="line"/>
+<rect x="390" y="236" width="420" height="58" rx="12" class="amber"/><text x="600" y="272" text-anchor="middle" class="b">3. Ownership + License Review</text>
+<path d="M600 294 V315" class="line"/>
+<rect x="390" y="318" width="420" height="58" rx="12" class="box"/><text x="600" y="354" text-anchor="middle" class="b">4. Dependencies + SBOM Inventory</text>
+<path d="M600 376 V397" class="line"/>
+<rect x="390" y="400" width="420" height="58" rx="12" class="blue"/><text x="600" y="436" text-anchor="middle" class="b">5. Package + Manifest</text>
+<path d="M600 458 V479" class="line"/>
+<rect x="390" y="482" width="420" height="58" rx="12" class="box"/><text x="600" y="518" text-anchor="middle" class="b">6. Documentation + Limitations</text>
+<path d="M600 540 V561" class="line"/>
+<rect x="390" y="564" width="420" height="58" rx="12" class="amber"/><text x="600" y="600" text-anchor="middle" class="b">7. QA + Digest / Signature Checks</text>
+<path d="M600 622 V643" class="line"/>
+<rect x="390" y="646" width="420" height="58" rx="12" class="green"/><text x="600" y="682" text-anchor="middle" class="b">8. Authorized Release Decision</text>
+<path d="M600 704 V725" class="line"/>
+<rect x="390" y="728" width="420" height="58" rx="12" class="green"/><text x="600" y="764" text-anchor="middle" class="b">9. Customer Delivery + Support</text>
+<rect x="35" y="250" width="290" height="235" rx="14" class="amber"/>
+<text x="180" y="288" text-anchor="middle" class="b">Rights &amp; Compliance</text>
+<text x="180" y="331" text-anchor="middle" class="s">Ownership / permissions</text>
+<text x="180" y="367" text-anchor="middle" class="s">Third-party licenses</text>
+<text x="180" y="403" text-anchor="middle" class="s">Notices / attribution</text>
+<text x="180" y="439" text-anchor="middle" class="s">Unresolved → release hold</text>
+<path d="M325 367 H385" class="line"/>
+<rect x="875" y="250" width="290" height="235" rx="14" class="blue"/>
+<text x="1020" y="288" text-anchor="middle" class="b">Release Evidence</text>
+<text x="1020" y="331" text-anchor="middle" class="s">Version + source commit</text>
+<text x="1020" y="367" text-anchor="middle" class="s">Manifest + SBOM</text>
+<text x="1020" y="403" text-anchor="middle" class="s">Tests + checksum</text>
+<text x="1020" y="439" text-anchor="middle" class="s">Approval + delivery record</text>
+<path d="M875 367 H815" class="line"/>
+<text x="600" y="824" text-anchor="middle" class="s">Package completeness ≠ legal clearance ≠ commercial approval</text>
+</svg>
