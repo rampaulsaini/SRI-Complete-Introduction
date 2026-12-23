@@ -93,6 +93,7 @@
 - [भाग 190 — AI Agent Ethics, Fairness, Transparency, Human Rights एवं Responsible Autonomous Decision-Making](parts/PART-190.md)
 - [भाग 191 — AI Agent Privacy Engineering, Data Protection, Consent Management एवं Digital Rights](parts/PART-191.md)
 - [भाग 192 — Privacy-Preserving AI, Differential Privacy, Federated Learning एवं Secure Computation](parts/PART-192.md)
+- [भाग 193 — AI Agent Safety Engineering, Runtime Protection, Adversarial Testing एवं Secure Autonomous Operations](parts/PART-193.md)
 
 इन भागों के व्याख्यात्मक SVG चित्र लेख के भीतर एम्बेड हैं। प्रत्येक भाग की वास्तविक दृश्य स्थिति [ARCHIVE-STATUS.md](ARCHIVE-STATUS.md) में दर्ज है। certificate/licence/authority दस्तावेज़ों की सूची के लिए [AUTHORITY-DOCUMENT-REGISTER.md](AUTHORITY-DOCUMENT-REGISTER.md) देखें।
 
