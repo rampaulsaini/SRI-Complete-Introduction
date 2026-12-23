@@ -766,3 +766,14 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - Verification snapshot: SERIES-INDEX.csv `7c0c563d550dd3af33e5ae9654045fe37a635922`; README.md `583f9e2de865158cade27ef9200cf920d2a5c2e2`.
 - Archive Status and Recovery Log were updated after this check; their final blob SHAs will be recorded after the final re-fetch.
 - No production deployment, Automission change or external communication was performed.
+
+
+## भाग 204 — संरक्षण कार्य — 23 दिसंबर 2026
+
+- Added parts/PART-204.md as a new Hindi educational composition covering B2B/B2C, buying committees, ICP, TAM/SAM/SOM, market research, buyer problem validation, qualification, funnel stages, ethical contact, proposals, CRM and funnel metrics.
+- Added accessible SVG assets/diagrams/part-204-ai-agent-b2b-acquisition-qualification-funnel.svg and embedded it using a relative Markdown path.
+- Added Part 204 to SERIES-INDEX.csv and README; updated the incomplete archive notice to Parts 1–204.
+- Public references include Close ICP/qualification guidance, LinkedIn buyer intent, TRAI sender guidance/TCCCPR and the MeitY DPDP Act. This is a new educational composition, not a recovered verbatim transcript.
+- This does not establish any actual SRI ICP, buyer demand, qualified lead, contact permission, proposal, contract, sale, payment or settled income.
+- No production deployment, Automission change, customer outreach, pricing or payment action was performed.
+- Final six-file fetch and nine-check verification, with actual blob SHAs, will be recorded after metadata updates.
