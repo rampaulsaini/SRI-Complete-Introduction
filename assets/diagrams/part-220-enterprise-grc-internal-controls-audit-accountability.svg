@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 790" role="img" aria-labelledby="title desc">
+  <title id="title">Enterprise GRC: शासन, जोखिम, अनुपालन और आश्वासन</title>
+  <desc id="desc">ऊपर governing body दिशा और निगरानी देती है। संचालन प्रबंधन प्रथम पंक्ति में काम और नियंत्रण चलाता है; जोखिम तथा अनुपालन सहायता दूसरी पंक्ति में निगरानी और सलाह देती है; स्वतंत्र internal audit तीसरी पंक्ति में आश्वासन देता है। नीचे साझा चक्र में दायित्व, जोखिम, नियंत्रण, प्रमाण, परीक्षण और सुधार जुड़े हैं।</desc>
+  <defs>
+    <style>
+      .bg{fill:#f6f8fb}.panel{fill:#fff;stroke:#354b63;stroke-width:2}.blue{fill:#e8f1fb;stroke:#28639a;stroke-width:2}.green{fill:#e8f4ed;stroke:#347653;stroke-width:2}.gold{fill:#fff2d8;stroke:#9b6b13;stroke-width:2}.purple{fill:#f0eafb;stroke:#7251a3;stroke-width:2}.ink{fill:#17283b;font:700 23px sans-serif}.sub{fill:#344b62;font:17px sans-serif}.small{fill:#344b62;font:15px sans-serif}.head{fill:#17283b;font:700 30px sans-serif}.arrow{fill:none;stroke:#50677f;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3 z" fill="#50677f"/></marker>
+  </defs>
+  <rect class="bg" width="1200" height="790" rx="22"/>
+  <text class="head" x="600" y="48" text-anchor="middle">GRC: Clear Authority → Managed Risk → Reliable Assurance</text>
+  <rect class="panel" x="350" y="75" width="500" height="90" rx="16"/>
+  <text class="ink" x="600" y="111" text-anchor="middle">Governing Body</text>
+  <text class="sub" x="600" y="141" text-anchor="middle">दिशा · अधिकार · निगरानी · जवाबदेही</text>
+  <path class="arrow" marker-end="url(#arr)" d="M600 165 V196 H200 V220"/>
+  <path class="arrow" marker-end="url(#arr)" d="M600 165 V220"/>
+  <path class="arrow" marker-end="url(#arr)" d="M600 196 H1000 V220"/>
+  <rect class="blue" x="45" y="225" width="310" height="145" rx="16"/>
+  <text class="ink" x="200" y="265" text-anchor="middle">First Line</text>
+  <text class="sub" x="200" y="298" text-anchor="middle">संचालन प्रबंधन</text>
+  <text class="small" x="200" y="329" text-anchor="middle">काम चलाना · जोखिम संभालना</text>
+  <text class="small" x="200" y="351" text-anchor="middle">दैनिक नियंत्रण लागू करना</text>
+  <rect class="gold" x="445" y="225" width="310" height="145" rx="16"/>
+  <text class="ink" x="600" y="265" text-anchor="middle">Second Line</text>
+  <text class="sub" x="600" y="298" text-anchor="middle">Risk / Compliance Support</text>
+  <text class="small" x="600" y="329" text-anchor="middle">सलाह · निगरानी · चुनौती</text>
+  <text class="small" x="600" y="351" text-anchor="middle">विशेषज्ञ समीक्षा</text>
+  <rect class="purple" x="845" y="225" width="310" height="145" rx="16"/>
+  <text class="ink" x="1000" y="265" text-anchor="middle">Third Line</text>
+  <text class="sub" x="1000" y="298" text-anchor="middle">Internal Audit</text>
+  <text class="small" x="1000" y="329" text-anchor="middle">स्वतंत्र और वस्तुनिष्ठ</text>
+  <text class="small" x="1000" y="351" text-anchor="middle">आश्वासन और अंतर्दृष्टि</text>
+  <path class="arrow" marker-end="url(#arr)" d="M200 370 V405 H600 V425"/>
+  <path class="arrow" marker-end="url(#arr)" d="M600 370 V425"/>
+  <path class="arrow" marker-end="url(#arr)" d="M1000 370 V405 H600"/>
+  <rect class="panel" x="55" y="430" width="1090" height="95" rx="15"/>
+  <text class="ink" x="600" y="469" text-anchor="middle">एकीकृत GRC कार्य-चक्र</text>
+  <text class="sub" x="600" y="499" text-anchor="middle">दायित्व पहचानें → जोखिम आँकें → नियंत्रण बनाएँ → प्रमाण रखें → परीक्षण करें → सुधारें</text>
+  <path class="arrow" marker-end="url(#arr)" d="M600 525 V558"/>
+  <rect class="green" x="55" y="565" width="340" height="135" rx="15"/>
+  <text class="ink" x="225" y="605" text-anchor="middle">Internal Controls</text>
+  <text class="sub" x="225" y="638" text-anchor="middle">Prevent · Detect · Correct</text>
+  <text class="small" x="225" y="670" text-anchor="middle">COSO के पाँच जुड़े घटक</text>
+  <rect class="blue" x="430" y="565" width="340" height="135" rx="15"/>
+  <text class="ink" x="600" y="605" text-anchor="middle">Evidence & Audit</text>
+  <text class="sub" x="600" y="638" text-anchor="middle">Scope · Test · Findings</text>
+  <text class="small" x="600" y="670" text-anchor="middle">स्वतंत्रता और प्रमाण की गुणवत्ता</text>
+  <rect class="gold" x="805" y="565" width="340" height="135" rx="15"/>
+  <text class="ink" x="975" y="605" text-anchor="middle">Corrective Action</text>
+  <text class="sub" x="975" y="638" text-anchor="middle">Owner · Due date · Retest</text>
+  <text class="small" x="975" y="670" text-anchor="middle">मूल कारण और प्रभावशीलता</text>
+  <path class="arrow" marker-end="url(#arr)" d="M395 632 H421"/>
+  <path class="arrow" marker-end="url(#arr)" d="M770 632 H796"/>
+  <text class="small" x="600" y="750" text-anchor="middle">Framework का वर्णन वास्तविक implementation या certification का प्रमाण नहीं है।</text>
+</svg>
