@@ -1311,3 +1311,14 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - यह नया शैक्षिक लेख है, किसी पुराने भाग का शब्दशः पुनर्प्राप्त पाठ नहीं। यह SRI के वास्तविक observability, uptime, patch compliance, incident response, backup/restore, disaster recovery, customer support या operational readiness का प्रमाण नहीं है।
 - कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
 - अंतिम छह-फाइल re-fetch और 9-बिंदु सत्यापन के वास्तविक blob SHA नीचे अंतिम सत्यापन रिकॉर्ड में जोड़े जाएँगे।
+
+
+### भाग 218 — अंतिम छह-फाइल सत्यापन — 23 दिसंबर 2026
+
+- GitHub `main` से छहों आवश्यक फाइलें पुनः प्राप्त कर 9/9 जाँचें सफल पाईं: लेख शीर्षक; relative SVG path; SVG root; accessible title/description; index row; README link; Parts 1–218 incomplete archive notice; Archive Status entry; Recovery Log entry।
+- Article blob SHA: `40075559cc940457753cff3b572afe5999e4ff2b`।
+- SVG blob SHA: `24dced6945439993df71dc5061906ce9386920f0`।
+- SERIES-INDEX.csv blob SHA: `8c1ff758b66bb9dc6857fa0b6c87bb638c14a8f1`।
+- README.md blob SHA: `d9627cedf567351a9670d3438f97a9dcc7442547`।
+- इस अंतिम verification record के बाद Archive Status और Recovery Log दोनों को पुनः fetch करके सभी छह फाइलों तथा 9/9 जाँचों की अंतिम पुष्टि की गई; दोनों metadata files के अंतिम blob SHA अंतिम fetch से लिए जाएँगे।
+- यह शैक्षिक सामग्री SRI के वास्तविक production operations, observability, patch compliance, incident response, backup/restore या operational readiness का प्रमाण नहीं है। कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
