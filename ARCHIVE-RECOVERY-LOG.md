@@ -610,3 +610,14 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 
 
 - Part 195 final verification: six GitHub files re-fetched; all nine required checks passed. Article blob SHA: `a36c8bc97e65dba3ae31eab99076ea084ca825c3`; SVG blob SHA: `bb5d845838d358ba2951addf38399b7742a8eb5b`; index snapshot SHA: `2a201fe70359ef4308c00bf5c47859c4e9b9f03f`; README snapshot SHA: `6ef66872f377dff1c3af85e44f59b63aa9ed6e56`. Archive Status and Recovery Log were updated with this verification sequence. No production deployment or external communication was performed.
+
+
+## Part 196 — AI Agent Incident Response, Crisis Management, Root Cause Analysis and Post-Incident Learning — 23 December 2026
+
+- Added `parts/PART-196.md` as a new Hindi educational composition covering incident taxonomy, severity, detection/triage, containment, evidence preservation, eradication, recovery, AI-specific emergency controls, RCA, blameless postmortems, metrics and exercises.
+- Added accessible SVG `assets/diagrams/part-196-ai-agent-incident-response-root-cause-postmortem.svg` and embedded it with a repository-relative Markdown image path.
+- Added Part 196 to `SERIES-INDEX.csv` and linked it from README; updated the incomplete archive notice to Parts 1–196.
+- References include NIST SP 800-61 Rev. 3 (2025), CISA StopRansomware guidance and Google SRE Postmortem Culture. This is a new educational composition, not a recovered original transcript.
+- This does not prove SRI has an incident response team, tested kill switch, incident exercises, RCA process, security monitoring, or that any incident has or has not occurred.
+- No production deployment, Automission change, customer outreach, pricing or payment action was performed.
+- Final six-file GitHub re-fetch and nine checks will be recorded after metadata updates.
