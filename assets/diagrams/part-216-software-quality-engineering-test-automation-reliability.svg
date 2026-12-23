@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">Software Quality Engineering: परीक्षण से विश्वसनीयता तक</title>
+  <desc id="desc">आवश्यकता और जोखिम से test design, unit तथा integration testing, system और acceptance testing, CI quality gate, release और production SLI-SLO monitoring तक गुणवत्ता का चक्र। नीचे performance, security, usability, reliability और AI Agent evaluation के पहलू दिखाए गए हैं।</desc>
+  <defs>
+    <style>
+      .bg{fill:#f5f8fb}.head{font:700 31px sans-serif;fill:#17364d}.sub{font:18px sans-serif;fill:#486477}
+      .card{fill:#fff;stroke:#527b96;stroke-width:2.5;rx:18}.t{font:700 19px sans-serif;fill:#173e59}.s{font:15px sans-serif;fill:#36596f}
+      .arrow{stroke:#315f7c;stroke-width:3;fill:none}.band{fill:#e4eef5;stroke:#85a5b9;stroke-width:2;rx:18}
+      .bt{font:700 20px sans-serif;fill:#244c67}.bs{font:16px sans-serif;fill:#3b5f76}
+    </style>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3z" fill="#315f7c"/></marker>
+  </defs>
+  <rect class="bg" width="1200" height="820" rx="24"/>
+  <text class="head" x="600" y="52" text-anchor="middle">Software Quality Engineering</text>
+  <text class="sub" x="600" y="82" text-anchor="middle">गुणवत्ता: आवश्यकता → परीक्षण → रिलीज → सतत मापन</text>
+  <rect class="card" x="65" y="135" width="235" height="112"/>
+  <text class="t" x="182" y="176" text-anchor="middle">1. आवश्यकता</text><text class="s" x="182" y="207" text-anchor="middle">उपयोगकर्ता · जोखिम · मानदंड</text>
+  <rect class="card" x="350" y="135" width="235" height="112"/>
+  <text class="t" x="467" y="176" text-anchor="middle">2. Test design</text><text class="s" x="467" y="207" text-anchor="middle">Cases · Data · Expected result</text>
+  <rect class="card" x="635" y="135" width="235" height="112"/>
+  <text class="t" x="752" y="176" text-anchor="middle">3. Test levels</text><text class="s" x="752" y="207" text-anchor="middle">Unit · API · Integration</text>
+  <rect class="card" x="920" y="135" width="215" height="112"/>
+  <text class="t" x="1027" y="176" text-anchor="middle">4. System test</text><text class="s" x="1027" y="207" text-anchor="middle">Regression · Acceptance</text>
+  <path class="arrow" marker-end="url(#arr)" d="M300 191 H342 M585 191 H627 M870 191 H912"/>
+  <rect class="card" x="920" y="340" width="215" height="112"/>
+  <text class="t" x="1027" y="381" text-anchor="middle">5. CI quality gate</text><text class="s" x="1027" y="412" text-anchor="middle">Evidence · Review · Decision</text>
+  <rect class="card" x="635" y="340" width="235" height="112"/>
+  <text class="t" x="752" y="381" text-anchor="middle">6. Release</text><text class="s" x="752" y="412" text-anchor="middle">Version · Approval · Rollback</text>
+  <rect class="card" x="350" y="340" width="235" height="112"/>
+  <text class="t" x="467" y="381" text-anchor="middle">7. Production</text><text class="s" x="467" y="412" text-anchor="middle">Observe · Support · Recover</text>
+  <rect class="card" x="65" y="340" width="235" height="112"/>
+  <text class="t" x="182" y="381" text-anchor="middle">8. सुधार</text><text class="s" x="182" y="412" text-anchor="middle">Defect · Root cause · Retest</text>
+  <path class="arrow" marker-end="url(#arr)" d="M1027 247 V332 M920 396 H878 M635 396 H593 M350 396 H308"/>
+  <path class="arrow" marker-end="url(#arr)" d="M182 340 V285 H182 V255"/>
+  <rect class="band" x="75" y="520" width="1050" height="235"/>
+  <text class="bt" x="600" y="562" text-anchor="middle">हर स्तर पर गुणवत्ता के आयाम</text>
+  <path d="M600 580 V720 M110 650 H1090" stroke="#9ab4c5" stroke-width="2"/>
+  <text class="bs" x="330" y="615" text-anchor="middle">कार्यात्मकता · उपयोगिता · पहुँच</text>
+  <text class="bs" x="330" y="645" text-anchor="middle">Security · Compatibility · Maintainability</text>
+  <text class="bs" x="865" y="615" text-anchor="middle">Performance · Reliability · Safety</text>
+  <text class="bs" x="865" y="645" text-anchor="middle">Latency percentiles · Error rate · Recovery</text>
+  <text class="bt" x="600" y="692" text-anchor="middle">SLI माप → SLO लक्ष्य → Error Budget निर्णय</text>
+  <text class="bs" x="600" y="725" text-anchor="middle">AI Agent: factuality · tool authorization · prompt injection · model drift</text>
+</svg>
