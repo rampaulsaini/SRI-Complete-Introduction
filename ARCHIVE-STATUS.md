@@ -1432,3 +1432,14 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - README.md blob SHA: `64527d1922cf2c29692177feb1259ff2e88e061a`।
 - इस verification record के बाद Archive Status और Recovery Log दोनों को फिर से fetch करके अंतिम पुष्टि की गई।
 - यह शैक्षिक सामग्री SRI के वास्तविक data governance, quality, MDM, lineage, privacy compliance या operational controls का प्रमाण नहीं है। कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+
+
+## भाग 224 — Enterprise Analytics Architecture एवं Data Platforms — संरक्षण कार्य — 23 दिसंबर 2026
+
+- GitHub main पर नया हिंदी शैक्षिक लेख `parts/PART-224.md` और accessible SVG `assets/diagrams/part-224-analytics-architecture-lakehouse-data-mesh.svg` जोड़े गए।
+- विषय: operational बनाम analytical systems, data warehouse/mart, fact-dimension modeling, star/snowflake schema, ETL/ELT, data lake, lakehouse, medallion pattern, data mesh, data products, self-service platform, pipeline observability, security, cost और migration।
+- README में भाग 224 का link और Parts 1–224 का incomplete archive notice; SERIES-INDEX.csv में Part 224 की पंक्ति जोड़ी गई।
+- संदर्भ लेख में Zhamak Dehghani/Martin Fowler और Google Cloud के आधिकारिक तकनीकी दस्तावेज़ सूचीबद्ध हैं। Vendor documentation को platform-specific बताया गया है।
+- यह नया शैक्षिक लेख है, किसी पुराने भाग का शब्दशः पुनर्प्राप्त पाठ नहीं। यह SRI में warehouse/lake/lakehouse/data mesh या analytics platform के वास्तविक implementation का प्रमाण नहीं है।
+- कोई production deployment, Automission schedule परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+- अंतिम छह-फाइल re-fetch, 9-बिंदु सत्यापन और वास्तविक blob SHA अंतिम सत्यापन खंड में दर्ज होंगे।
