@@ -1161,3 +1161,14 @@ Heart View और Automission अलग कार्य-क्षेत्र �
 - Verification snapshot: SERIES-INDEX.csv `887239224d6a4b71a0440401cd91992146c6a2de`; README.md `882a2a117d60e2c1c9eea31bcf20ea623d877b12`।
 - इस record के बाद Archive Status और Recovery Log में अंतिम verification विवरण जोड़ा गया; इनके अंतिम blob SHA अंतिम पुनः-fetch के बाद रिपोर्ट किए जाएँगे।
 - कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+
+
+## भाग 212 — संरक्षण कार्य — 23 दिसंबर 2026
+
+- Added `parts/PART-212.md` as a new Hindi educational composition covering backup types, BIA, RTO/RPO/MTD, 3-2-1, database and AI/RAG recovery, DR strategies, failover/failback, business continuity, restore testing, resilience and recovery evidence.
+- Added accessible SVG `assets/diagrams/part-212-backup-disaster-recovery-business-continuity.svg` with `role="img"`, title, description and `aria-labelledby`; embedded it using a repository-relative Markdown path.
+- Added Part 212 to `SERIES-INDEX.csv` and README; updated the incomplete archive notice to Parts 1–212.
+- References: NIST SP 800-34 Rev. 1, CISA StopRansomware guidance, AWS disaster recovery strategies and business continuity guidance. This is a new educational composition, not a recovered verbatim transcript.
+- This does not prove SRI has configured backups, tested restores, achieved RTO/RPO, established a DR site or verified business continuity.
+- No production deployment, Automission change, customer outreach, pricing or payment action was performed.
+- Final six-file GitHub re-fetch and nine-check verification, with actual blob SHAs, will be recorded after metadata updates.
