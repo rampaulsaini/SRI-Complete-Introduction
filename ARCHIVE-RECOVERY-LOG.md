@@ -946,3 +946,14 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 - Verification snapshot: SERIES-INDEX.csv `3c2004908f2bb761ac1a055992c9c3f9d0242158`; README.md `acdd595b9bee6f3b6444e07a2eaabfd374052e88`।
 - इस record के बाद Archive Status और Recovery Log में अंतिम verification विवरण जोड़ा गया; इनके अंतिम blob SHA अंतिम पुनः-fetch के बाद रिपोर्ट किए जाएँगे।
 - कोई production deployment, Automission परिवर्तन, ग्राहक संपर्क, मूल्य निर्धारण या भुगतान कार्रवाई नहीं की गई।
+
+
+## भाग 213 — संरक्षण कार्य — 23 दिसंबर 2026
+
+- Added `parts/PART-213.md` as a new Hindi educational composition covering incident response lifecycle, AI Agent threat categories, detection, severity, incident command, containment, eradication, digital forensics, chain of custody, AI/RAG traces, communications, recovery and post-incident review.
+- Added accessible SVG `assets/diagrams/part-213-incident-response-threat-detection-forensics.svg` with `role="img"`, title, description and `aria-labelledby`; embedded it using a repository-relative Markdown path.
+- Added Part 213 to `SERIES-INDEX.csv` and README; updated the incomplete archive notice to Parts 1–213.
+- References: NIST SP 800-61 Rev. 3 (April 2025), NIST SP 800-86, NIST CSF incident response resources and OWASP GenAI Security Project. This is a new educational composition, not a recovered verbatim transcript.
+- This does not prove SRI has a SOC/SIEM, incident response team, forensic readiness, security monitoring coverage, or that any SRI incident has or has not occurred.
+- No production deployment, Automission change, customer outreach, pricing or payment action was performed.
+- Final six-file GitHub re-fetch and nine-check verification, with actual blob SHAs, will be recorded after metadata updates.
