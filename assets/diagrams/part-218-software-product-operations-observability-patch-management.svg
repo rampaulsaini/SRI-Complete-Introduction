@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">सॉफ्टवेयर उत्पाद संचालन और विश्वसनीयता का चक्र</title>
+  <desc id="desc">उपयोगकर्ता अनुभव और सेवा संकेतों से metrics, logs और traces एकत्र होते हैं। SLI और SLO के आधार पर alerts बनते हैं। घटना प्रतिक्रिया, सुरक्षा patch, backup restore और सुधार चक्र सेवा को विश्वसनीय बनाए रखते हैं।</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f8fb}.panel{fill:#fff;stroke:#30445b;stroke-width:2}.blue{fill:#e8f1fb;stroke:#28639a;stroke-width:2}.green{fill:#e8f5ee;stroke:#347653;stroke-width:2}.gold{fill:#fff3d8;stroke:#9b6b13;stroke-width:2}.ink{fill:#17283b;font:700 22px sans-serif}.sub{fill:#344b62;font:17px sans-serif}.small{fill:#344b62;font:15px sans-serif}.arrow{fill:none;stroke:#50677f;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.head{fill:#17283b;font:700 30px sans-serif}
+    </style>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3 z" fill="#50677f"/></marker>
+  </defs>
+  <rect class="bg" width="1200" height="760" rx="22"/>
+  <text class="head" x="600" y="52" text-anchor="middle">Product Operations: Observe → Respond → Improve</text>
+  <rect class="panel" x="55" y="92" width="1090" height="105" rx="16"/>
+  <text class="ink" x="600" y="132" text-anchor="middle">उपयोगकर्ता अनुभव और सेवा</text>
+  <text class="sub" x="600" y="166" text-anchor="middle">Login · Search · Checkout · API · Customer support</text>
+  <path class="arrow" marker-end="url(#arr)" d="M600 197 V230"/>
+  <rect class="blue" x="70" y="235" width="315" height="130" rx="14"/>
+  <text class="ink" x="227" y="278" text-anchor="middle">Telemetry</text>
+  <text class="sub" x="227" y="312" text-anchor="middle">Metrics · Logs · Traces</text>
+  <text class="small" x="227" y="340" text-anchor="middle">OpenTelemetry / service signals</text>
+  <rect class="blue" x="442" y="235" width="315" height="130" rx="14"/>
+  <text class="ink" x="599" y="278" text-anchor="middle">Service Objectives</text>
+  <text class="sub" x="599" y="312" text-anchor="middle">SLI · SLO · Error budget</text>
+  <text class="small" x="599" y="340" text-anchor="middle">User impact and reliability trend</text>
+  <rect class="gold" x="814" y="235" width="315" height="130" rx="14"/>
+  <text class="ink" x="971" y="278" text-anchor="middle">Actionable Alerts</text>
+  <text class="sub" x="971" y="312" text-anchor="middle">Severity · Owner · Runbook</text>
+  <text class="small" x="971" y="340" text-anchor="middle">Low noise, clear next action</text>
+  <path class="arrow" marker-end="url(#arr)" d="M385 300 H434"/>
+  <path class="arrow" marker-end="url(#arr)" d="M757 300 H806"/>
+  <path class="arrow" marker-end="url(#arr)" d="M971 365 V405 H600 V430"/>
+  <rect class="green" x="70" y="435" width="315" height="135" rx="14"/>
+  <text class="ink" x="227" y="478" text-anchor="middle">Incident Response</text>
+  <text class="sub" x="227" y="512" text-anchor="middle">Detect · Triage · Mitigate</text>
+  <text class="small" x="227" y="542" text-anchor="middle">Resolve · Verify · Communicate</text>
+  <rect class="green" x="442" y="435" width="315" height="135" rx="14"/>
+  <text class="ink" x="599" y="478" text-anchor="middle">Safe Maintenance</text>
+  <text class="sub" x="599" y="512" text-anchor="middle">Patch · Dependency · Access</text>
+  <text class="small" x="599" y="542" text-anchor="middle">Backup · Restore · Capacity</text>
+  <rect class="green" x="814" y="435" width="315" height="135" rx="14"/>
+  <text class="ink" x="971" y="478" text-anchor="middle">Learning & Improvement</text>
+  <text class="sub" x="971" y="512" text-anchor="middle">Postmortem · Actions · Review</text>
+  <text class="small" x="971" y="542" text-anchor="middle">Support feedback · Lifecycle</text>
+  <path class="arrow" marker-end="url(#arr)" d="M385 502 H434"/>
+  <path class="arrow" marker-end="url(#arr)" d="M757 502 H806"/>
+  <path class="arrow" marker-end="url(#arr)" d="M971 570 V620 H227 V580"/>
+  <rect class="panel" x="70" y="625" width="1060" height="90" rx="14"/>
+  <text class="ink" x="600" y="662" text-anchor="middle">संचालन का प्रमाण</text>
+  <text class="sub" x="600" y="694" text-anchor="middle">Owner · Timestamp · Test evidence · Customer impact · Recovery record</text>
+</svg>
