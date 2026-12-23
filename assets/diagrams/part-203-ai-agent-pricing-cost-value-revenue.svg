@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
+<title id="title">AI Agent Product Pricing, Cost Analysis और Sustainable Revenue Model</title>
+<desc id="desc">लागत विश्लेषण से unit economics, contribution margin, break-even, customer value, market comparison, approved pricing और वास्तविक payment settlement तक का प्रवाह।</desc>
+<defs><style>text{font-family:Arial,sans-serif;fill:#172033}.h{font-size:30px;font-weight:700}.b{font-size:20px;font-weight:700}.s{font-size:16px}.box{fill:#f1f5fb;stroke:#40536c;stroke-width:2}.blue{fill:#e8f1ff;stroke:#315f9b;stroke-width:2}.green{fill:#e8f5ec;stroke:#28734a;stroke-width:2}.amber{fill:#fff3dc;stroke:#a36b13;stroke-width:2}.line{stroke:#40536c;stroke-width:3;fill:none;marker-end:url(#arr)}</style><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#40536c"/></marker></defs>
+<rect width="1200" height="850" fill="#fff"/>
+<text x="600" y="45" text-anchor="middle" class="h">From Cost Evidence to Sustainable Revenue</text>
+<rect x="390" y="72" width="420" height="58" rx="12" class="blue"/><text x="600" y="108" text-anchor="middle" class="b">1. Fixed + Variable Cost Analysis</text>
+<path d="M600 130 V151" class="line"/>
+<rect x="390" y="154" width="420" height="58" rx="12" class="box"/><text x="600" y="190" text-anchor="middle" class="b">2. Unit Economics + AI Usage Cost</text>
+<path d="M600 212 V233" class="line"/>
+<rect x="390" y="236" width="420" height="58" rx="12" class="amber"/><text x="600" y="272" text-anchor="middle" class="b">3. Contribution Margin + Break-Even</text>
+<path d="M600 294 V315" class="line"/>
+<rect x="390" y="318" width="420" height="58" rx="12" class="blue"/><text x="600" y="354" text-anchor="middle" class="b">4. Customer Value Evidence</text>
+<path d="M600 376 V397" class="line"/>
+<rect x="390" y="400" width="420" height="58" rx="12" class="box"/><text x="600" y="436" text-anchor="middle" class="b">5. Comparable Market Analysis</text>
+<path d="M600 458 V479" class="line"/>
+<rect x="390" y="482" width="420" height="58" rx="12" class="amber"/><text x="600" y="518" text-anchor="middle" class="b">6. Authorized Price + Terms</text>
+<path d="M600 540 V561" class="line"/>
+<rect x="390" y="564" width="420" height="58" rx="12" class="blue"/><text x="600" y="600" text-anchor="middle" class="b">7. Order + Invoice + Payment</text>
+<path d="M600 622 V643" class="line"/>
+<rect x="390" y="646" width="420" height="58" rx="12" class="green"/><text x="600" y="682" text-anchor="middle" class="b">8. Settlement Reconciliation</text>
+<path d="M600 704 V725" class="line"/>
+<rect x="390" y="728" width="420" height="58" rx="12" class="green"/><text x="600" y="764" text-anchor="middle" class="b">9. Net Contribution + Maintenance Reserve</text>
+<rect x="35" y="250" width="290" height="235" rx="14" class="amber"/>
+<text x="180" y="288" text-anchor="middle" class="b">Cost Floor</text>
+<text x="180" y="331" text-anchor="middle" class="s">Build + API + hosting</text>
+<text x="180" y="367" text-anchor="middle" class="s">Support + fees + tax</text>
+<text x="180" y="403" text-anchor="middle" class="s">Refund + maintenance</text>
+<text x="180" y="439" text-anchor="middle" class="s">Unknown cost ≠ zero</text>
+<path d="M325 367 H385" class="line"/>
+<rect x="875" y="250" width="290" height="235" rx="14" class="blue"/>
+<text x="1020" y="288" text-anchor="middle" class="b">Value Ceiling</text>
+<text x="1020" y="331" text-anchor="middle" class="s">Measured customer outcome</text>
+<text x="1020" y="367" text-anchor="middle" class="s">Time / error / risk impact</text>
+<text x="1020" y="403" text-anchor="middle" class="s">Comparable alternatives</text>
+<text x="1020" y="439" text-anchor="middle" class="s">Evidence before claims</text>
+<path d="M875 367 H815" class="line"/>
+<text x="600" y="824" text-anchor="middle" class="s">Listed price ≠ sale ≠ cash received ≠ net profit</text>
+</svg>
