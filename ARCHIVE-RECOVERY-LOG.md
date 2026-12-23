@@ -624,3 +624,14 @@ Retrieve the original complete texts for Parts 1–112 from their source convers
 
 
 - Part 196 final verification: six GitHub files re-fetched; all nine required checks passed. Article blob SHA: `53df2581b09025ee0e0f2e781a50aef1d068f51e`; SVG blob SHA: `659c0438a64ac8b8307066560b2f615cdda8460b`; index snapshot SHA: `6064fae679d427f1d3ad34b9ff63bb7fa2116a76`; README snapshot SHA: `2c31f1ee2010fdc524c9141bef4ca9a0cebc61c6`. Archive Status and Recovery Log were updated with this verification sequence. No production deployment or external communication was performed.
+
+
+## Part 197 — AI Agent Change Management, Version Control, Release Engineering and Safe Deployment Governance — 23 December 2026
+
+- Added `parts/PART-197.md` as a new Hindi educational composition covering change requests, configuration baselines, component versioning, risk review, automated evaluation, build provenance, branch protection, canary/blue-green/shadow releases, rollback and monitoring.
+- Added accessible SVG `assets/diagrams/part-197-ai-agent-change-management-safe-release.svg` and embedded it with a repository-relative Markdown image path.
+- Added Part 197 to `SERIES-INDEX.csv` and linked it from README; updated the incomplete archive notice to Parts 1–197.
+- References include NIST SP 800-128, NIST SP 800-53 Rev. 5, GitHub protected branches, Google SRE release guidance and SLSA provenance. This is a new educational composition, not a recovered original transcript.
+- This does not prove SRI has formal change approvals, branch protection, reproducible builds, signed provenance, canary deployment or tested rollback.
+- No production deployment, Automission change, customer outreach, pricing or payment action was performed.
+- Final six-file GitHub re-fetch and nine checks will be recorded after metadata updates.
