@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">Product Release Engineering: version से सुरक्षित deployment तक</title>
+  <desc id="desc">यह आरेख source change और versioning से build तथा test, staging approval, नियंत्रित rollout, production monitoring और rollback या सुधार तक release lifecycle दिखाता है। नीचे release evidence, security, data migration और AI Agent model तथा prompt versioning के नियंत्रण हैं।</desc>
+  <defs>
+    <style>
+      .bg{fill:#f5f8fb}.h{font:700 31px sans-serif;fill:#17364d}.sub{font:18px sans-serif;fill:#486477}
+      .c{fill:#fff;stroke:#527b96;stroke-width:2.5;rx:18}.t{font:700 19px sans-serif;fill:#173e59}.s{font:15px sans-serif;fill:#36596f}
+      .a{stroke:#315f7c;stroke-width:3;fill:none;marker-end:url(#arr)}.band{fill:#e4eef5;stroke:#85a5b9;stroke-width:2;rx:18}
+      .bt{font:700 20px sans-serif;fill:#244c67}.bs{font:16px sans-serif;fill:#3b5f76}
+    </style>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3z" fill="#315f7c"/></marker>
+  </defs>
+  <rect class="bg" width="1200" height="820" rx="24"/>
+  <text class="h" x="600" y="52" text-anchor="middle">Product Release Engineering</text>
+  <text class="sub" x="600" y="82" text-anchor="middle">पहचान → निर्माण → जाँच → स्वीकृति → rollout → प्रमाण</text>
+  <rect class="c" x="45" y="135" width="205" height="115"/>
+  <text class="t" x="147" y="176" text-anchor="middle">1. Change</text><text class="s" x="147" y="207" text-anchor="middle">Scope · Risk · Review</text>
+  <rect class="c" x="285" y="135" width="205" height="115"/>
+  <text class="t" x="387" y="176" text-anchor="middle">2. Version</text><text class="s" x="387" y="207" text-anchor="middle">Tag · Release notes</text>
+  <rect class="c" x="525" y="135" width="205" height="115"/>
+  <text class="t" x="627" y="176" text-anchor="middle">3. Build</text><text class="s" x="627" y="207" text-anchor="middle">Artifact · Checksum</text>
+  <rect class="c" x="765" y="135" width="205" height="115"/>
+  <text class="t" x="867" y="176" text-anchor="middle">4. Verify</text><text class="s" x="867" y="207" text-anchor="middle">Tests · SBOM · Security</text>
+  <rect class="c" x="1005" y="135" width="150" height="115"/>
+  <text class="t" x="1080" y="176" text-anchor="middle">5. Stage</text><text class="s" x="1080" y="207" text-anchor="middle">Smoke · Approval</text>
+  <path class="a" d="M250 192 H278"/><path class="a" d="M490 192 H518"/><path class="a" d="M730 192 H758"/><path class="a" d="M970 192 H998"/>
+  <rect class="c" x="105" y="330" width="275" height="125"/>
+  <text class="t" x="242" y="372" text-anchor="middle">6. Controlled rollout</text><text class="s" x="242" y="404" text-anchor="middle">Rolling · Blue-Green · Canary</text>
+  <rect class="c" x="460" y="330" width="275" height="125"/>
+  <text class="t" x="597" y="372" text-anchor="middle">7. Observe</text><text class="s" x="597" y="404" text-anchor="middle">Health · SLI · Errors · Users</text>
+  <rect class="c" x="815" y="330" width="275" height="125"/>
+  <text class="t" x="952" y="372" text-anchor="middle">8. Decide</text><text class="s" x="952" y="404" text-anchor="middle">Continue · Halt · Recover</text>
+  <path class="a" d="M1080 250 V290 H242 V322"/><path class="a" d="M380 392 H452"/><path class="a" d="M735 392 H807"/>
+  <path class="a" d="M952 455 V490 H597 V463"/>
+  <rect class="band" x="55" y="535" width="1090" height="220"/>
+  <text class="bt" x="600" y="575" text-anchor="middle">हर release के साथ नियंत्रित evidence</text>
+  <rect class="c" x="85" y="605" width="240" height="112"/>
+  <text class="t" x="205" y="645" text-anchor="middle">Traceability</text><text class="s" x="205" y="677" text-anchor="middle">Commit · Artifact · Owner</text>
+  <rect class="c" x="355" y="605" width="240" height="112"/>
+  <text class="t" x="475" y="645" text-anchor="middle">Security</text><text class="s" x="475" y="677" text-anchor="middle">Secrets · SBOM · Provenance</text>
+  <rect class="c" x="625" y="605" width="240" height="112"/>
+  <text class="t" x="745" y="645" text-anchor="middle">Recovery</text><text class="s" x="745" y="677" text-anchor="middle">Migration · Backup · Rollback</text>
+  <rect class="c" x="895" y="605" width="220" height="112"/>
+  <text class="t" x="1005" y="645" text-anchor="middle">AI components</text><text class="s" x="1005" y="677" text-anchor="middle">Model · Prompt · Eval set</text>
+</svg>
